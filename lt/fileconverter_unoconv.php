@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pathtounoconv'] = 'Kelias į unoconv dokumentų keitiklį';
-$string['pathtounoconv_help'] = 'Kelias į unoconv dokumentų konverterį. Tai vykdomasis failas, kurį galima konvertuoti  dokumentus iš vieno formato į kitą, kurį palaiko „LibreOffice“. Tai neprivaloma, bet jei nurodyta, Moodle naudos jį automatiškai konvertuodama iš vieno dokumento formato į kitą. Tai naudojama norint palaikyti platesnį įvesties failų spektrą, skirtą priskyrimo komentarų PDF funkcijai.';
+$string['pathtounoconv_help'] = 'Kelias į unoconv dokumentų keitiklį. Tai vykdomasis failas, galintis konvertuoti dokumentus iš vieno „LibreOffice“ palaikomo formato į kitą. Jis neprivalomas, bet, jei nurodytas, „Moodle“ jį naudos dokumentams automatiškai konvertuoti. Tai leidžia užduoties PDF anotavimo funkcijai palaikyti daugiau įvesties failų tipų.';
 $string['pluginname'] = 'Unoconv';
 $string['privacy:metadata'] = '„Unoconv“ dokumentų keitiklio papildinys nesaugo jokių asmeninių duomenų.';
 $string['test_unoconv'] = 'Testuoti unoconv kelią';

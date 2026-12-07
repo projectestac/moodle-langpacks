@@ -33,4 +33,4 @@ $string['contentbank:view'] = 'Ver repositorio del banco de contenido';
 $string['emptyfilelist'] = 'No hay archivos para mostrar';
 $string['pluginname'] = 'Banco de contenido';
 $string['pluginname_help'] = 'Archivos en banco de contenido';
-$string['privacy:metadata'] = 'El plugin del Repositorio del banco de contenido no almacena ni transmite ningún dato personal.';
+$string['privacy:metadata'] = 'La extensión de repositorio del banco de contenido no almacena ni transmite ningún dato personal.';

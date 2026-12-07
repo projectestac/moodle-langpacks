@@ -28,7 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['allowofflineattempts'] = 'Leisti bandyti atlikti testą neprisijungus, naudojant mobiliąją programėlę';
 $string['allowofflineattempts_help'] = 'Jei įjungta, programos mobiliesiems naudotojas gali atsisiųsti testą ir bandyti jį neprisijungęs.
 
-Pastaba: Neįmanoma bandyti atlikti testo neprisijungus, jei jam nustatytas laiko limitas, reikalingas tinklo adresas arba kai naudojamas bet koks klausimo elgesys, išskyrus atidėtą grįžtamąjį ryšį (su CBM arba be jo).';
+Pastaba: testo negalima bandyti atlikti neprisijungus, jei jam nustatytas laiko limitas, reikalingas tinklo adresas, naudojamas bet koks klausimo elgesys, išskyrus atidėtą grįžtamąjį ryšį (su CBM arba be jo), arba naršymas iš eilės.';
 $string['confirmdatasaved'] = 'Patvirtinu, kad mobiliajame įrenginyje neturiu neišsaugotų darbų.';
 $string['mobileapp'] = 'Mobilioji programėlė';
 $string['offlineattemptserror'] = 'Neįmanoma išbandyti testo neprisijungus prie interneto, jei jam nustatytas laiko limitas, jei reikia tinklo adreso, jei naudojama bet kokia kita klausimų elgsena, išskyrus atidėtą grįžtamąjį ryšį (su CBM arba be jo), arba jei naudojama nuosekli navigacija.';

@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['calendar_upcoming:addinstance'] = 'Engadir un novo bloque de próximos eventos';
-$string['calendar_upcoming:myaddinstance'] = 'Engadir novo bloque de actividades en vésperas ao Taboleiro';
+$string['calendar_upcoming:myaddinstance'] = 'Engadir un novo bloque de próximos eventos ao Taboleiro';
 $string['gotocalendar'] = 'Ir ao calendario...';
 $string['pluginname'] = 'Próximos eventos';
-$string['privacy:metadata'] = 'O bloque de eventos próximos só amosa os datos existentes no calendario.';
+$string['privacy:metadata'] = 'O bloque Próximos eventos só amosa datos existentes do calendario.';

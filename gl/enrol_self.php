@@ -25,12 +25,12 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['canntenrol'] = 'A matriculación esta desactivada ou inactiva';
+$string['canntenrol'] = 'A matriculación está desactivada ou inactiva';
 $string['canntenrolearly'] = 'Aínda non pode matricularse; a matriculación comeza o {$a}.';
-$string['canntenrollate'] = 'Xa non pode matricularse, a matriculación rematou o  {$a}.';
+$string['canntenrollate'] = 'Xa non pode matricularse, xa que a matriculación rematou o {$a}.';
 $string['cohortnonmemberinfo'] = 'Soamente os membros do círculo «{$a}» poden automatricularse.';
 $string['cohortonly'] = 'Soamente os membros do círculo';
-$string['cohortonly_help'] = 'A automatriculación pódese restrinxir aos membros dun único círculo especifico. Teña en conta que o cambio deste axuste non ten efecto sobre as matriculacións existentes.';
+$string['cohortonly_help'] = 'A automatriculación pódese restrinxir só aos membros dun círculo específico. Teña en conta que cambiar este axuste non afecta ás matriculacións existentes.';
 $string['confirmbulkdeleteenrolment'] = 'Confirma que quere eliminar estas matriculacións de usuarios?';
 $string['customwelcomemessage'] = 'Mensaxe de benvida personalizada';
 $string['customwelcomemessage_help'] = 'Pode engadirse unha mensaxe personalizada de benvida, en formato simple ou en formato automático do Moodle, incluídas as etiquetas HTML e as etiquetas multi-idioma.
@@ -41,8 +41,8 @@ Pódense incluír na mensaxe os seguintes marcadores de posición:
 * Ligazón á páxina de perfil do usuario {$a->profileurl}
 * Correo do usuario {$a->email}
 * Nome completo do usuario {$a->fullname}';
-$string['defaultrole'] = 'Asignación de rol predeterminado';
-$string['defaultrole_desc'] = 'Seleccionar o rol que se lle debería de asignar aos usuarios durante a automatriculación';
+$string['defaultrole'] = 'Asignación de rol predeterminada';
+$string['defaultrole_desc'] = 'Seleccione o rol que se debe asignar aos usuarios durante a automatriculación';
 $string['deleteselectedusers'] = 'Eliminar as matriculacións dos usuarios seleccionados';
 $string['editselectedusers'] = 'Editar as matriculacións dos usuarios seleccionados';
 $string['enrolenddate'] = 'Data final';
@@ -51,83 +51,84 @@ $string['enrolenddaterror'] = 'A data final de matriculación non pode ser anter
 $string['enrolme'] = 'Matricúlame';
 $string['enrolperiod'] = 'Duración da matrícula';
 $string['enrolperiod_desc'] = 'Duración de tempo predeterminada durante o que a matriculación é válida. De estabelecerse como cero, a duración será ilimitada de modo predeterminado.';
-$string['enrolperiod_help'] = 'Duración de tempo predeterminada durante a que a matriculación é válida, comezando dende o momento en que o usuario se matricula por si mesmo. De estar desactivada, a duración da matrícula é ilimitada.';
+$string['enrolperiod_help'] = 'O tempo durante o que é válida a matrícula, a partir do momento en que o usuario se matricula. Se está desactivado, a duración da matrícula será ilimitada.';
 $string['enrolstartdate'] = 'Data de inicio';
 $string['enrolstartdate_help'] = 'De estar activado, os usuarios poden matricularse a si mesmos soamente a partir desta data en diante.';
-$string['expiredaction'] = 'Acción na expiración da matriculación';
-$string['expiredaction_help'] = 'Seleccionar unha acción para realizar cando a matriculación dun usuario expire. Teña en conta que algúns datos de usuario e axustes púrganse do curso durante a desmatriculación do curso.';
-$string['expiryinactivemessageenrolledbody'] = 'Ola {$a->user}:
+$string['expiredaction'] = 'Acción ao caducar a matrícula';
+$string['expiredaction_help'] = 'Seleccione a acción que se realizará cando caduque a matrícula dun usuario. Teña en conta que ao dar de baixa un usuario dun curso elimínanse do curso algúns datos e axustes do usuario.';
+$string['expiryinactivemessageenrolledbody'] = 'Ola, {$a->user}:
 
-A matrícula no curso {$a->course} caduca o {$a->timeend} xa que non tes accedido ao mesmo nos últimos  {$a->inactivetime} días.
+A súa matrícula no curso {$a->course} caduca o {$a->timeend} porque non accedeu a el nos últimos {$a->inactivetime} días.
 
-Para manter a túa matrícula activa, inicia sesión e accede a <a href="{$a->url}">{$a->course}</a> antes do {$a->timeend}.';
-$string['expirymessageenrolledbody'] = 'Prezado/a {$a->user}:
+Para manter a súa matrícula activa, acceda a <a href="{$a->url}">{$a->course}</a> antes do {$a->timeend}.';
+$string['expiryinactivemessageenrolledsubject'] = 'A súa matrícula está a piques de caducar: {$a->course}';
+$string['expirymessageenrolledbody'] = 'Estimado/a {$a->user}:
 
-Esta é unha notificación de que a súa matriculación no curso «{$a->course}» está próxima a expirar o {$a->timeend}.
+Esta é unha notificación de que a súa matrícula no curso «{$a->course}» caducará o {$a->timeend}.
 
-Se necesita axuda, contacte con {$a->enroller}.';
-$string['expirymessageenrolledsubject'] = 'Notificación da expiración da automatrícula';
-$string['expirymessageenrollerbody'] = 'A matriculación no curso «{$a->course}» expirará no seguinte {$a->threshold} no caso dos seguintes usuarios:
+Se necesita axuda, póñase en contacto con {$a->enroller}.';
+$string['expirymessageenrolledsubject'] = 'Notificación de caducidade da automatriculación';
+$string['expirymessageenrollerbody'] = 'A automatriculación no curso «{$a->course}» caducará dentro de {$a->threshold} para os seguintes usuarios:
 
 {$a->users}
 
-Para estender a súa matriculación, vaia a {$a->extendurl}';
-$string['expirymessageenrollersubject'] = 'Notificación da expiración da automatrícula';
-$string['expirynotifyall'] = 'Matriculador e usuario matriculado';
-$string['expirynotifyenroller'] = 'Só o matriculador';
-$string['groupkey'] = 'Utilice chaves de matriculación de grupo';
-$string['groupkey_desc'] = 'Utilice chaves de matriculación de grupo de modo predeterminado.';
-$string['groupkey_help'] = 'Ademais de restrinxir o acceso ao curso soamente para aqueles que coñezan a chave, utilizar unha chave de matriculación de grupo significa que os usuarios se engadirán automaticamente ao grupo cando se matriculen no curso.
+Para ampliar a súa matrícula, vaia a {$a->extendurl}';
+$string['expirymessageenrollersubject'] = 'Notificación de caducidade da automatriculación';
+$string['expirynotifyall'] = 'Profesorado e usuario matriculado';
+$string['expirynotifyenroller'] = 'Só o profesorado';
+$string['groupkey'] = 'Usar chaves de matriculación de grupo';
+$string['groupkey_desc'] = 'Usar de xeito predeterminado as chaves de matriculación de grupo.';
+$string['groupkey_help'] = 'Ademais de restrinxir o acceso ao curso só a quen coñeza a chave, usar chaves de matriculación de grupo significa que os usuarios se engaden automaticamente aos grupos ao matricularse no curso.
 
-Nota: Debe especificar unha chave de matriculación no curso nos axustes de automatriculación así como as chaves de matriculación de grupo na configuración dos grupos.';
-$string['keyholder'] = 'Vostede debería ter recibida esta chave de matriculación de:';
-$string['longtimenosee'] = 'Desmatricular os inactivos tras';
-$string['longtimenosee_help'] = 'Se os usuarios non accederon a un curso durante un longo período, entón son desmatriculados automaticamente. Este parámetro especifica ese límite de tempo.';
+Nota: debe especificarse unha chave de matriculación do curso nos axustes da automatriculación, así como as chaves de matriculación de grupo nos axustes dos grupos.';
+$string['keyholder'] = 'Debería ter recibido esta chave de matriculación de:';
+$string['longtimenosee'] = 'Dar de baixa os inactivos despois de';
+$string['longtimenosee_help'] = 'Se os usuarios non acceden a un curso durante moito tempo, dáselles de baixa automaticamente. Este parámetro indica ese límite de tempo.';
 $string['maxenrolled'] = 'Máximo de usuarios matriculados';
 $string['maxenrolled_help'] = 'Especifica o número máximo de usuarios que se poden matricular por si mesmos. 0 significa sen límite.';
 $string['maxenrolledreached'] = 'Xa se acadou o número máximo de usuarios aos que se lles permite matricularse por si mesmos.';
-$string['messageprovider:expiry_notification'] = 'Notificacións de expiración da automatrículación';
-$string['newenrols'] = 'Permitir novas matriculacións';
+$string['messageprovider:expiry_notification'] = 'Notificacións de caducidade da automatriculación';
+$string['newenrols'] = 'Permitir novas automatriculacións';
 $string['newenrols_desc'] = 'Permitirlles aos usuarios matricularse por si mesmos en novos cursos de forma predeterminada.';
-$string['newenrols_help'] = 'Esta configuración determina cando un usuario se pode matricular neste curso.';
+$string['newenrols_help'] = 'Este axuste determina se un usuario se pode matricular neste curso.';
 $string['nopassword'] = 'Non se require chave de matriculación.';
 $string['password'] = 'Chave de matriculación';
-$string['password_help'] = 'Unha chave para matriculación permite que o acceso ao curso se restrinxa só para aqueles que coñecen a chave.
+$string['password_help'] = 'Unha chave de matriculación permite restrinxir o acceso ao curso só a quen coñeza a chave.
 
-Se o campo está en branco, calquera usuario pode matricularse no curso.
+Se o campo se deixa en branco, calquera usuario pode matricularse no curso.
 
-De se especificar unha chave, a calquera usuario que tente matricularse no curso pediráselle que forneza a chave. Vexa que un usuario soamente necesita fornecer a chave UNHA vez, ao matricularse no curso.';
-$string['passwordinvalid'] = 'Chave para matriculación incorrecta, ténteo outra vez';
-$string['passwordinvalidhint'] = 'A chave utilizada é incorrecta, ténteo outra vez<br />
-(Consello: Comeza por «{$a}»)';
-$string['passwordmatchesgroupkey'] = 'Enrolment key matches an existing group enrolment key';
+Se se especifica unha chave de matriculación, pediráselle a calquera usuario que tente matricularse no curso. Teña en conta que un usuario só ten que fornecer a chave de matriculación UNHA vez, ao matricularse no curso.';
+$string['passwordinvalid'] = 'Chave de matriculación incorrecta, ténteo de novo';
+$string['passwordinvalidhint'] = 'Esa chave de matriculación é incorrecta, ténteo de novo<br />
+(Unha pista: comeza por «{$a}»)';
+$string['passwordmatchesgroupkey'] = 'Esta chave de matriculación xa se usa como chave de matriculación dun grupo.';
 $string['pluginname'] = 'Automatriculación';
-$string['pluginname_desc'] = 'O engadido de automatriculación permítelle aos usuarios escoller en que cursos queren participar. Os cursos poden estar protexidos por unha chave de matriculación. Internamente a matriculación faise por medio do engadido de matriculación manual que ten que estar activado en tal curso.';
+$string['pluginname_desc'] = 'O complemento de automatriculación permite que os usuarios escollan en que cursos queren participar. Os cursos poden estar protexidos por unha chave de matriculación. Internamente, a matriculación faise mediante o complemento de matriculación manual, que debe estar activado no mesmo curso.';
 $string['privacy:metadata'] = 'O complemento de automatriculación non almacena ningún dato persoal.';
-$string['requirepassword'] = 'Require chave para matriculación';
-$string['requirepassword_desc'] = 'Require chave para matriculación nos novos cursos e evita a retirada da chave para matriculación dos cursos existentes.';
+$string['requirepassword'] = 'Requirir chave de matriculación';
+$string['requirepassword_desc'] = 'Requirir unha chave de matriculación nos novos cursos e impedir que se elimine a chave de matriculación dos cursos existentes.';
 $string['role'] = 'Rol asignado predeterminado';
-$string['self:config'] = 'Configurar instancias de automatrícula';
+$string['self:config'] = 'Configurar as instancias de automatriculación';
 $string['self:enrolself'] = 'Automatricularse no curso';
-$string['self:holdkey'] = 'Aparece coma o propietario da chave de automatriculación';
+$string['self:holdkey'] = 'Aparecer como titular da chave de automatriculación';
 $string['self:manage'] = 'Xestionar os usuarios matriculados';
-$string['self:unenrol'] = 'Desmatricular usuarios do curso';
-$string['self:unenrolself'] = 'Desmatricularse do curso';
+$string['self:unenrol'] = 'Dar de baixa usuarios do curso';
+$string['self:unenrolself'] = 'Darse de baixa do curso';
 $string['sendcoursewelcomemessage'] = 'Enviar mensaxe de benvida do curso';
-$string['sendcoursewelcomemessage_help'] = 'Cando un usuario se matricula nun curso, pode enviarse un correo de mensaxe de benvida. Se se envía dende o contacto do curso (como predeterminado o profesor) e máis dun usuario ten este rol, o correo será enviado dende o primeiro usuario para asignarlle o rol.';
-$string['sendexpirynotificationstask'] = 'Tarefas de enviar notificacións de expiración da automatrículación';
-$string['showhint'] = 'Amosar un consello';
-$string['showhint_desc'] = 'Amosar a primeira letra da chave de acceso como convidado';
-$string['status'] = 'Activar as matriculacións existentes';
+$string['sendcoursewelcomemessage_help'] = 'Cando un usuario se automatricula no curso, pódeselle enviar unha mensaxe de benvida por correo. Se se envía dende o contacto do curso (de xeito predeterminado, o profesorado) e hai máis dun usuario con ese rol, o correo envíase dende o primeiro usuario ao que se lle asignou o rol.';
+$string['sendexpirynotificationstask'] = 'Tarefa de envío de notificacións de caducidade da automatriculación';
+$string['showhint'] = 'Amosar unha pista';
+$string['showhint_desc'] = 'Amosar a primeira letra da chave de acceso de convidado.';
+$string['status'] = 'Manter activas as automatriculacións actuais';
 $string['status_desc'] = 'Activar o método de automatriculación nos novos cursos.';
-$string['status_help'] = 'Se está activado xunto con «Permitir novas matriculacións» desactivado, só os usuarios que se inscribiron previamente poden acceder ao curso. Se está desactivado, este método de automatriculación está efectivamente desactivado, xa que todas as automatriculacións existentes están suspendidas e os novos usuarios non poden matricularse.';
-$string['syncenrolmentstask'] = 'Sincronizar a tarefa de automatriculación';
-$string['unenrol'] = 'Desmatricular o usuario';
-$string['unenrolselfconfirm'] = 'Confirma que quere desmatricularse a si mesmo do curso «{$a}»?';
-$string['unenroluser'] = 'Confirma que quere desmatricular a «{$a->user}» do curso «{$a->course}»?';
-$string['unenrolusers'] = 'Desmatricular usuarios';
-$string['usepasswordpolicy'] = 'Utilizar a norma de contrasinais';
-$string['usepasswordpolicy_desc'] = 'Utilice a norma estándar de contrasinais para as chaves de matriculación.';
+$string['status_help'] = 'Se se estabelece en Non, os participantes que se matricularon a si mesmos no curso xa non terán acceso.';
+$string['syncenrolmentstask'] = 'Tarefa de sincronización das automatriculacións';
+$string['unenrol'] = 'Dar de baixa o usuario';
+$string['unenrolselfconfirm'] = 'Confirma que quere darse de baixa do curso «{$a}»?';
+$string['unenroluser'] = 'Confirma que quere dar de baixa a «{$a->user}» do curso «{$a->course}»?';
+$string['unenrolusers'] = 'Dar de baixa usuarios';
+$string['usepasswordpolicy'] = 'Usar a directiva de contrasinais';
+$string['usepasswordpolicy_desc'] = 'Usar a directiva de contrasinais estándar para as chaves de matriculación.';
 $string['welcometocourse'] = 'Benvido/a a {$a}';
 $string['welcometocoursetext'] = 'Benvido/a ao curso {$a->coursename}!
 

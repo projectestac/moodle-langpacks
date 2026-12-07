@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Web';
-$string['privacy:metadata'] = 'O engadido de mensaxería web non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de mensaxería web non almacena ningún dato persoal.';

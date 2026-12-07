@@ -38,3 +38,5 @@ $string['numsections2_help'] = 'Unha vez que o número de seccións no curso aca
 $string['pluginname'] = 'Ligazóns da sección';
 $string['privacy:metadata'] = 'O bloque de ligazóns da sección só amosa datos almacenados noutros lugares.';
 $string['section_links:addinstance'] = 'Engadir un novo bloque de ligazóns de sección';
+$string['showsectionname'] = 'Amosar o nome da sección';
+$string['showsectionname_help'] = 'Amosar o nome da sección ademais do número da sección';

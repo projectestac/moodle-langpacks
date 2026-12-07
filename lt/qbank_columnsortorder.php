@@ -25,25 +25,25 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['addcolumn'] = 'Pridėti stulpelį \'{$a}\'';
+$string['addcolumn'] = 'Pridėti stulpelį „{$a}“';
 $string['addcolumns'] = 'Pridėti stulpelius';
 $string['auto'] = 'Auto';
 $string['columnwidth'] = 'Stulpelio plotis (pikseliais)';
 $string['invalidwidth'] = 'Plotis turi būti ne mažesnis kaip {$a}.';
-$string['movecolumn'] = 'Perkelti stulpelį \'{$a}\'';
-$string['pluginname'] = 'Stulpelių rūšiavimo tvarka';
-$string['privacy:metadata:preference:colsize'] = 'Stulpelių rūšiavimo tvarkos klausimų banko papildinys išsaugo naudotojo pageidaujamus stulpelių dydžius.';
-$string['privacy:metadata:preference:enabledcol'] = 'Stulpelių rūšiavimo tvarkos klausimų banko papildinys išsaugo naudotojo pageidaujamą stulpelių tvarką.';
-$string['privacy:metadata:preference:hiddencols'] = 'Klausimų banko papildinys „Stulpelių rūšiavimo tvarka“ saugo naudotojo pageidaujamus slėpti stulpelius.';
+$string['movecolumn'] = 'Perkelti stulpelį „{$a}“';
+$string['pluginname'] = 'Stulpelių rikiavimo tvarka';
+$string['privacy:metadata:preference:colsize'] = 'Stulpelių rikiavimo tvarkos klausimų banko papildinys išsaugo naudotojo pageidaujamus stulpelių dydžius.';
+$string['privacy:metadata:preference:enabledcol'] = 'Stulpelių rikiavimo tvarkos klausimų banko papildinys išsaugo naudotojo pageidaujamą stulpelių tvarką.';
+$string['privacy:metadata:preference:hiddencols'] = 'Klausimų banko papildinys „Stulpelių rikiavimo tvarka“ saugo naudotojo pageidaujamus slėpti stulpelius.';
 $string['qbankcolumnname'] = '{$a}';
 $string['qbankcolumnsdisabled'] = 'Šiuo metu išjungti klausimų banko papildiniai:';
-$string['qbankcolumnsortorder'] = 'Stulpelių rūšiavimo tvarka';
+$string['qbankcolumnsortorder'] = 'Stulpelių rikiavimo tvarka';
 $string['qbankgotocolumnsort'] = 'Klausimų banko stulpelių tvarką galite pakeisti puslapyje {$a}.';
-$string['qbankgotomanageqbanks'] = 'Galite pašalinti stulpelį išjungdami įskiepį <a href=\'{$a}\'>Tvarkyti klausimų banko įskiepius</a>.';
+$string['qbankgotomanageqbanks'] = 'Galite pašalinti stulpelį išjungdami papildinį <a href=\'{$a}\'>Tvarkyti klausimų banko papildinius</a>.';
 $string['qbanksortdescription'] = 'Toliau išvardytų papildinių eiliškumas lemia klausimų banko stulpelių eiliškumą.';
-$string['removecolumn'] = 'Pašalinti stulpelį \'{$a}\'';
-$string['resetcolumns'] = 'Atstatyti stulpelius';
+$string['removecolumn'] = 'Pašalinti stulpelį „{$a}“';
+$string['resetcolumns'] = 'Iš naujo nustatyti stulpelius';
 $string['resize'] = 'Pakeisti dydį';
 $string['resizecolumn'] = 'Pakeiskite stulpelio dydį {$a}';
 $string['showhidecolumn'] = 'Rodyti/slėpti stulpelį';
-$string['width'] = '\'{$a}\' plotis pikseliais';
+$string['width'] = '„{$a}“ plotis pikseliais';

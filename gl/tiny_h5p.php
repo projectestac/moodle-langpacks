@@ -41,5 +41,5 @@ $string['instructions'] = 'Pode inserir contido H5P <strong>ben sexa</strong> in
 $string['invalidh5purl'] = 'URL incorrecto';
 $string['modaltitle'] = 'Inserir contido H5P';
 $string['noh5pcontent'] = 'Non se engadiu contido H5P';
-$string['pluginname'] = 'Inserir H5P «diminuto»';
+$string['pluginname'] = 'Inserir H5P';
 $string['privacy:metadata'] = 'O complemento de H5P para TinyMCE non almacena ningún dato persoal.';

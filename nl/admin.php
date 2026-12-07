@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['accessdenied'] = 'Toegang geweigerd';
-$string['accountlocked'] = 'Je account is geblokkeerd. Er is een ontgrendelingslink verzonden via e-mail.';
+$string['accountlocked'] = 'Je account is vergrendeld. Er is een ontgrendelingslink verzonden via e-mail.';
 $string['accounts'] = 'Gebruikers';
 $string['accountunlocked'] = 'Je account is succesvol ontgrendeld. Je kunt nu inloggen.';
 $string['addcategory'] = 'Categorie toevoegen';
@@ -73,7 +73,7 @@ $string['allowuserblockhiding'] = 'Gebruikers mogen blokken verbergen';
 $string['allowusermailcharset'] = 'Gebruikers mogen tekenset kiezen';
 $string['allowuserswitchrolestheycantassign'] = 'Gebruikers zonder het recht om rollen toe te wijzen toelaten om de rol wijzigen schakelaar op de cursuspagina te gebruiken';
 $string['allowuserthemes'] = 'Gebruikersthema\'s toestaan';
-$string['alternativefullnameformat'] = 'Alternatieve format voor volledige naam';
+$string['alternativefullnameformat'] = 'Alternatieve opmaak voor volledige naam';
 $string['alternativefullnameformat_desc'] = 'Hier bepaal je hoe de namen van gebruikers worden getoond aan gebruikers die de mogelijkheid \'viewfullnames\' hebben (standaard voor gebruikers die manager, leraar of leraar zonder bewerken zijn). De mogelijke plaatshouders zijn dezelfde als die gebruikt kunnen worden voor de \'Volledige naam opmaak"-instelling.';
 $string['always'] = 'Altijd';
 $string['appearance'] = 'Uiterlijk';
@@ -290,7 +290,7 @@ $string['configenablestats'] = 'Als je hier \'ja\' kiest, zal de cron van Moodle
 $string['configenabletrusttext'] = 'Moodle zal altijd tekst, afkomstig van gebruikers, grondig opschonen. Zo worden gevaarlijke scripts, media enz., die een beveiligingsrisico kunnen zijn, verwijderd. Het vertrouwde inhoudsysteem is een manier om het voor bepaalde gebruikers toch mogelijk te maken om geavanceerde functies in hun cursusmateriaal te gebruiken. Om dit systeem in te schakelen, moet je eerst hier de instelling inschakelen en dan het Vertrouwde Inhoud-recht toekennen aan een specifieke Moodle rol. Teksten die gemaakt of geüpload worden door gebruikers met die rol, zullen als vertrouwd gemarkeerd worden en zullen niet opgeschoond worden voor ze getoond worden.';
 $string['configenablewebservices'] = 'Webservices maken het mogelijk dat andere systemen, zoals de Mobile app, aanmelden in deze Moodle-installatie en acties uitvoeren. Voor extra veiligheid moet dit uitgeschakeld worden tenzij je de Moodle app gebruikt of een externe tool/service die integratie via webservices vereist.';
 $string['configenablewsdocumentation'] = 'Schakel het automatisch genereren van web services documentatie in. Een gebruiker kan toegang krijgen tot zijn eigen documentatie op zijn beveiligingssleutelpagina {$a}. Dit toont enkel de documentatie voor de ingeschakelde protocols.';
-$string['configerrorlevel'] = 'Kies hoeveel PHP-waarschuwingen je wilt dat Moodle laat zien. \'Normaal\' is meestal de beste keuze.';
+$string['configerrorlevel'] = 'Kies hoeveel PHP-waarschuwingen je wilt dat Moodle toont. \'Normaal\' is meestal de beste keuze.';
 $string['configexportlookahead'] = 'Aantal dagen vooruit kijken tijdens export';
 $string['configexportlookback'] = 'Aantal dagen terug kijken tijdens export';
 $string['configextendedusernamechars'] = 'Indien ingeschakeld mogen gebruikersnamen ieder teken bevatten behalve hoofdletters. Anders zijn enkel alfanumerieke tekens met kleine letters, underscore (_), koppelteken (-), punt (.) en apenstaartje (@) toegestaan.';
@@ -404,7 +404,7 @@ $string['configsessioncookiepath'] = 'Als het nodig is dat je de standaardlocati
 $string['configsessiontimeout'] = 'Als mensen die ingelogd zijn op deze site voor een lange tijd niets doen (ze laden geen nieuwe pagina\'s) worden ze automatisch uitgelogd (hun sessie is beëindigd). Deze variabele geeft aan hoe lang deze tijd moet zijn.';
 $string['configsessiontimeoutwarning'] = 'Als ingelogde gebruikers op deze site lange tijd inactief zijn (zonder pagina\'s te laden), worden ze gewaarschuwd dat hun sessie op het punt staat te eindigen. Deze variabele geeft aan hoe lang deze tijd moet zijn.';
 $string['configsessiontimeoutwarningcheck'] = 'De waarschuwing voor de time-out van de sessie moet korter zijn dan de time-out van de sessie';
-$string['configshowcommentscount'] = 'Toon aantal commentaren. Het zal één extra query kosten om commentaarlinks te tonen';
+$string['configshowcommentscount'] = 'Toon aantal commentaren. Het zal één extra query kosten om opmerkingenlinks te tonen';
 $string['configshowicalsource'] = 'Toon broninformatie voor iCal-gebeurtenissen.';
 $string['configshowsiteparticipantslist'] = 'Al deze site leerlingen en site leraren zullen op de site deelnemerslijst getoond worden. Wie heeft het recht om deze lijs te zien?';
 $string['configsitedefaultlicense'] = 'Standaard site licentie';
@@ -450,7 +450,7 @@ $string['confirmation'] = 'Bevestiging';
 $string['confirmationpending'] = 'In afwachting van bevestiging';
 $string['confirmcontextlock'] = '{$a->contextname} is momenteel niet vergrendeld. Als je deze vergrendelt, worden verdere wijzigingen voorkomen. Weet je zeker dat je wilt doorgaan?';
 $string['confirmcontextunlock'] = '{$a->contextname} is momenteel vergrendeld. Als je het niet vergrendelt, kunnen gebruikers wijzigingen aanbrengen. Weet je zeker dat je wilt doorgaan ??';
-$string['confirmdeletecomments'] = 'Weet je zeker dat je de geselecteerde notities wil verwijderen?';
+$string['confirmdeletecomments'] = 'Weet je zeker dat je de geselecteerde opmerkingen wil verwijderen?';
 $string['confirmed'] = 'Bevestigd';
 $string['contactsitesupport'] = 'Contacteer site-ondersteuning';
 $string['contenttypeuninstalling'] = 'Er wordt inhoud van {$a->count}  ondersteund door {$a->type}. Ze worden verwijderd. Weet je zeker dat je verder wilt gaan?';
@@ -534,7 +534,7 @@ $string['debugsqltrace'] = 'Toon de oorsprong van SQL-aanroepen';
 $string['debugsqltrace1'] = 'Toon slechts één oproepende lijn';
 $string['debugsqltrace100'] = 'Toon volledige stacktracering';
 $string['debugsqltrace2'] = 'Toon 2 regels stacktracering';
-$string['debugsqltrace_desc'] = 'Indien ingeschakeld, wordt een gedeeltelijke of volledige PHP-stacktrace als commentaar toegevoegd aan de SQL als opmerking.';
+$string['debugsqltrace_desc'] = 'Indien ingeschakeld, wordt een gedeeltelijke of volledige PHP-stacktrace als opmerkiing toegevoegd aan de SQL als opmerking.';
 $string['debugstringids'] = 'Toon oorsprong van taalstrings';
 $string['debugstringids_desc'] = 'Wanneer deze optie is ingeschakeld, dan zal de string-component en de string-id naast elke string getoond worden wanneer je de parameter ?strings=1 toevoegt aan de URL.';
 $string['debugtemplateinfo'] = 'Toon sjablooninformatie';
@@ -560,7 +560,7 @@ $string['devicedetectregexexpression'] = 'Regular expressions';
 $string['devicedetectregexvalue'] = 'Teruggegeven waarde';
 $string['devicetype'] = 'Toesteltype';
 $string['devlibdirpresent'] = 'Mappen met ontwikkelbibliotheken, vooral  <em>/vendor</em> en <em>/node_modules</em>, mogen niet op publieke sites staan. Zie het <a href="{$a->moreinfourl}">beveiligingsrapport</a> voor meer details.';
-$string['disabled'] = 'Uitgezet';
+$string['disabled'] = 'Uitgeschakeld';
 $string['disableplugin'] = '{$a} uitschakelen';
 $string['disableuserimages'] = 'Schakel gebruikersfoto\'s uit';
 $string['displayerrorswarning'] = 'Het inschakelen van de PHP-instelling <em>display_errors</em> is niet aangewezen op productie-sites omdat sommige foutmeldingen gevoelige informatie over de server kunnen vrijgeven.';
@@ -815,7 +815,7 @@ $string['invalidthemepreset'] = 'Het gekozen vooraf ingestelde bestand is niet c
 $string['invaliduserchangeme'] = 'De gebruikersnaam "changeme" kan niet als gebruikersnaam gebruikt worden. Kies een andere.';
 $string['ipblocked'] = 'Deze site is nu niet beschikbaar.';
 $string['ipblocker'] = 'IP blokkeren';
-$string['ipblockersyntax'] = 'Zet elk item op één lijn. Geldige items zijn volledige IP-adressen (zoals <b>192.168.0.1</b>, die overeenkomen met één enkele machine; gedeeltelijke IP-adressen (zoals <b>192.168</b>) die overeenkomen met alle IP-adressen die met die nummers beginnen: of CIDR notatie van IP-adressen (zoals <b>231.3.56.10/20</b>) waar een bereik van toepassing is op het laatste deel van het adres. Domeinnamen (zoals voorbeeld.com) worden niet ondersteund. Lege regels worden genegeerd en tekst die volgt na een \'#"-teken wordt genegeerd.';
+$string['ipblockersyntax'] = 'Zet elk item op één lijn. Geldige items zijn volledige IP-adressen (zoals <b>192.168.0.1</b>, die overeenkomen met één enkele machine; gedeeltelijke IP-adressen (zoals <b>192.168</b>) die overeenkomen met alle IP-adressen die met die nummers beginnen: of CIDR notatie van IP-adressen (zoals <b>231.3.56.10/20</b>) of waar een bereik van toepassing is op het laatste deel van het adres (zoals <b>231.3.56.10-20</b>) . Domeinnamen (zoals voorbeeld.com) worden niet ondersteund. Lege regels worden genegeerd en tekst die volgt na een \'#"-teken wordt genegeerd.';
 $string['iplookup'] = 'IP-adres opzoeken';
 $string['iplookupgeoplugin'] = 'De <a href="https://www.geoplugin.com">geoPlugin</a> service wordt gebruikt om geografische informatie op te zoeken. Voor meer accurate resultaten kun je beter een lokale kopie van de MaxMind GeoIP City databank installeren.';
 $string['iplookupinfo'] = 'Standaard gebruikt Moodle de gratis online NetGeo server om de plaats van IP-adressen op te zoeken. Deze databank wordt niet meer onderhouden en kan foute data weergeven.
@@ -851,12 +851,12 @@ $string['localetext'] = 'Locale voor de site';
 $string['localstringcustomization'] = 'Taalpakket aanpassen voor lokaal gebruik';
 $string['location'] = 'Plaats';
 $string['locationsettings'] = 'Locatie-instellingen';
-$string['locked'] = 'Geblokkeerd';
+$string['locked'] = 'Vergrendeld';
 $string['lockoutduration'] = 'Duur geblokkeerde account';
-$string['lockoutduration_desc'] = 'De geblokkeerde account wordt automatisch terug vrijgegeven na deze tijd.';
+$string['lockoutduration_desc'] = 'De vergrendelde account wordt automatisch terug vrijgegeven na deze tijd.';
 $string['lockoutemailbody'] = 'Beste {$a->firstname},
 
-Je account  met gebruikersnaam {$a->username} op server {$a->sitename} is geblokkeerd na meerdere mislukte pogingen om aan te melden.
+Je account  met gebruikersnaam {$a->username} op server {$a->sitename} is vergrendeld na meerdere mislukte pogingen om aan te melden.
 
 Om je account onmiddellijk vrij te geven ga je naar volgend adres:
 
@@ -865,7 +865,7 @@ Om je account onmiddellijk vrij te geven ga je naar volgend adres:
 
 Als je meer hulp nodig hebt, neem dan contact op met je site-beheerder.
 {$a->admin}';
-$string['lockoutemailsubject'] = 'Je account op {$a} is geblokkeerd';
+$string['lockoutemailsubject'] = 'Je account op {$a} is vergrendeld';
 $string['lockouterrorunlock'] = 'Ongeldige deblokkeerinformatie gegeven.';
 $string['lockoutthreshold'] = 'Duur blokkering account';
 $string['lockoutthreshold_desc'] = 'Kies het aantal mislukte loginpogingen waardoor een account geblokkeerd zal worden. Deze functie kan misbruikt worden voor denial of service-aanvallen.';
@@ -1125,7 +1125,7 @@ $string['profilefields'] = 'Profielvelden';
 $string['profilefieldsize'] = 'Schermgrootte';
 $string['profileforceunique'] = 'Moeten de gegevens uniek zijn?';
 $string['profileinvaliddata'] = 'Ongeldige waarde';
-$string['profilelocked'] = 'Is dit veld geblokkeerd?';
+$string['profilelocked'] = 'Is dit veld vergrendeld?';
 $string['profilemenudefaultnotinoptions'] = 'De standaardwaarde is niet één van deze opties';
 $string['profilemenunooptions'] = 'Geen menuopties voorzien';
 $string['profilemenuoptions'] = 'Menuopties (één per lijn)';
@@ -1590,7 +1590,7 @@ $string['updatenotifybuilds'] = 'Stuur melding bij nieuwe versies';
 $string['updatenotifybuilds_desc'] = 'Indien ingeschakeld wordt de beschikbaarheid van een update van de Moodle-code als er een nieuwe build van de huidige versie beschikbaar is. Builds zijn voortdurende verbeteringen van een bepaalde Moodleversie. Ze worden gewoonlijk elke week gebouwd; Indien uitgeschakeld wordt als beschikbare update alleen gerapporteerd als er een nieuwe Moodleversie beschikbaar is. Controles voor plugins worden niet beïnvloed door deze instelling.';
 $string['upgradeerror'] = 'Onbekende fout bij het upgraden van {$a->plugin} naar versie {$a->version}. Kan niet verder gaan.';
 $string['upgradeforumread'] = 'Vanaf Moodle 1.5 kun je bijhouden of forumberichten al gelezen zijn of niet.<br /> Om deze functie te kunnen gebruiken moet je <a href="{$a}">je tabellen upgraden</a>.';
-$string['upgradeforumreadinfo'] = 'Vanaf Moodle 1.5 kun je bijhouden of forumberichten al gelezen zijn of niet.<br /> Om deze functie te kunnen gebruiken moet je je tabellen upgraden met alle niet gelezen/gelezen informatie voor de bestaande berichten. Afhankelijk van de grootte van je site kan dit lang duren (uren) en kan je databank behoorlijk belasten. Het is dus aangeraden dit te doen tijdens een rustige periode. Je site zal blijven werken tijdens deze upgrade en je gebruikers zullen er weinig hinder van ondervinden. Als je dit proces start moet je het laten aflopen (laat je browser-venster open). Geen paniek als je het proces toch zou stoppen door je venster te sluiten: je kunt terug opnieuw beginnen .<br /><br />Wil je het upgrade-proces nu starten?';
+$string['upgradeforumreadinfo'] = 'Vanaf Moodle 1.5 kun je bijhouden of forumberichten al gelezen zijn of niet.  Om deze functie te kunnen gebruiken moet je je tabellen upgraden met alle niet gelezen/gelezen informatie voor de bestaande berichten. Afhankelijk van de grootte van je site kan dit lang duren (uren) en kan je databank behoorlijk belasten. Het is dus aangeraden dit te doen tijdens een rustige periode. Je site zal blijven werken tijdens deze upgrade en je gebruikers zullen er weinig hinder van ondervinden. Als je dit proces start moet je het laten aflopen (laat je browser-venster open). Geen paniek als je het proces toch zou stoppen door je venster te sluiten: je kunt terug opnieuw beginnen .<br /><br />Wil je het upgrade-proces nu starten?';
 $string['upgradekeyreq'] = 'Upgrade-sleutel vereist';
 $string['upgradekeyset'] = 'Upgrade-sleutel (leeg laten om er geen in te stellen)';
 $string['upgradelogs'] = 'Om volledige functionaliteit te verkrijgen, moeten je oude logbestanden geüpgraded worden. <a href="{$a}">Meer informatie</a>';
@@ -1651,7 +1651,7 @@ $string['usermanagement'] = 'Gebruikersbeheer';
 $string['userpolicies'] = 'Gebruikersregels';
 $string['userpreference'] = 'Gebruikersvoorkeur';
 $string['userquota'] = 'Ruimte voor privé-bestanden';
-$string['userquota_desc'] = 'Het maximale hoeveelheid data die een gebruiker in zijn privé-bestanden kan opslaan.';
+$string['userquota_desc'] = 'Het maximale hoeveelheid data die een gebruiker in zijn privé-bestanden kan bewaren.';
 $string['users'] = 'Gebruikers';
 $string['usesitenameforsitepages'] = 'Gebruik site naam voor site pagina\'s';
 $string['usetags'] = 'Tags functionaliteit inschakelen';

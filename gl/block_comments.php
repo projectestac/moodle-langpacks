@@ -28,4 +28,4 @@ defined('MOODLE_INTERNAL') || die();
 $string['comments:addinstance'] = 'Engadir un novo bloque de comentarios';
 $string['comments:myaddinstance'] = 'Engadir un novo bloque de comentarios ao Taboleiro';
 $string['pluginname'] = 'Comentarios';
-$string['privacy:metadata:core_comment'] = 'Engadiuse un rexistro de comentarios.';
+$string['privacy:metadata:core_comment'] = 'Un rexistro dos comentarios engadidos.';

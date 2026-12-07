@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['both'] = 'Interno e externo';
 $string['cachedef_folder'] = 'ID de ficheiros de Google para cartafoles na conta do sistema';
-$string['configplugin'] = 'Configurar o engadido Google Drive';
+$string['configplugin'] = 'Configurar o complemento Google Drive';
 $string['defaultreturntype'] = 'Tipo de retorno predeterminado';
 $string['docsformat'] = 'Formato de importación predeterminado de documento';
 $string['drawingformat'] = 'Formato de importación predeterminado de debuxo';
@@ -43,7 +43,7 @@ $string['oauth2serviceslink'] = '<a href="{$a}" title="Link to OAuth 2 services 
 $string['owner'] = 'Propiedade de: {$a}';
 $string['pluginname'] = 'Google Drive';
 $string['presentationformat'] = 'Formato de importación predeterminado de presentación';
-$string['privacy:metadata:repository_googledocs'] = 'O engadido de repositorio de Google Drive almacena as preferencias do usuario e transmite os datos do usuario de Moodle ao sistema remoto.';
+$string['privacy:metadata:repository_googledocs'] = 'O complemento de repositorio de Google Drive almacena as preferencias do usuario e transmite os datos do usuario de Moodle ao sistema remoto.';
 $string['privacy:metadata:repository_googledocs:email'] = 'O correo do usuario do repositorio de Google Drive.';
 $string['privacy:metadata:repository_googledocs:searchtext'] = 'A consulta de busca de texto de usuario do repositorio Google Drive.';
 $string['searchfor'] = 'Resultados da busca para:';

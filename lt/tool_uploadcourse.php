@@ -79,15 +79,15 @@ $string['csvdelimiter'] = 'CSV skyriklis';
 $string['csvdelimiter_help'] = 'Simbolis, atskiriantis kiekvieno įrašo duomenų seriją.';
 $string['csvfileerror'] = 'Kažkas negerai su CSV failo formatu. Patikrinkite, ar sutampa antraščių ir stulpelių skaičius ir ar teisingas skyriklis bei failo kodavimas. {$a}';
 $string['csvline'] = 'Linija';
-$string['customfieldinvalid'] = 'Tinkintas laukas „{$a}“ yra tuščias arba jame yra neteisingų duomenų';
+$string['customfieldinvalid'] = 'Pasirinktinis laukas „{$a}“ yra tuščias arba jame yra neteisingų duomenų';
 $string['defaultvalues'] = 'Numatytosios kurso reikšmės';
 $string['defaultvaluescustomfieldcategory'] = 'Numatytosios „{$a}“ vertės';
 $string['downloadcontentnotallowed'] = 'Kurso turinio atsisiuntimo konfigūravimas neleidžiamas';
 $string['encoding'] = 'Kodavimas';
 $string['encoding_help'] = 'CSV failo kodavimas.';
 $string['errorcannotcreateorupdateenrolment'] = 'Negalima sukurti arba atnaujinti registracijos metodo „{$a}“';
-$string['errorcannotdeleteenrolment'] = 'Negalima ištrinti registracijos metodo \'{$a}\'';
-$string['errorcannotdisableenrolment'] = 'Negalima išjungti registracijos metodo \'{$a}\'';
+$string['errorcannotdeleteenrolment'] = 'Negalima ištrinti registracijos metodo „{$a}“';
+$string['errorcannotdisableenrolment'] = 'Negalima išjungti registracijos metodo „{$a}“';
 $string['errorunsupportedmethod'] = 'Įregistravimo metodas „{$a}“ nepalaikomas įkeliant csv';
 $string['errorwhiledeletingcourse'] = 'Klaida naikinant kursą';
 $string['errorwhilerestoringcourse'] = 'Klaida atkuriant kursą';
@@ -102,7 +102,7 @@ $string['invalidcsvfile'] = 'Netinkamas įvesties CSV failas';
 $string['invaliddownloadcontent'] = 'Netinkamas kurso turinio vertės atsisiuntimas';
 $string['invalidencoding'] = 'Netinkama koduotė';
 $string['invalideupdatemode'] = 'Pasirinktas netinkamas atnaujinimo režimas';
-$string['invalidfullnametoolong'] = 'Vardo lauke yra tik {$a} simboliai';
+$string['invalidfullnametoolong'] = 'Viso pavadinimo laukas yra apribotas iki {$a} simbolių';
 $string['invalidmode'] = 'Pasirinktas netinkamas režimas';
 $string['invalidroles'] = 'Neteisingi vaidmenų pavadinimai: {$a}';
 $string['invalidshortname'] = 'Neteisingas trumpas pavadinimas';
@@ -110,7 +110,7 @@ $string['invalidshortnametoolong'] = 'Trumpojo pavadinimo laukas yra apribotas i
 $string['invalidvisibilitymode'] = 'Netinkamas matomas režimas';
 $string['missingmandatoryfields'] = 'Trūksta privalomų laukų vertės: {$a}';
 $string['missingshortnamenotemplate'] = 'Trūksta trumpojo pavadinimo ir trumpojo pavadinimo šablonas nenustatytas';
-$string['mode'] = 'Atnaujinimo režimas';
+$string['mode'] = 'Įkėlimo režimas';
 $string['mode_help'] = 'Tai leidžia nurodyti, ar galima kurti ir (arba) atnaujinti kursus.';
 $string['nochanges'] = 'Jokių pakeitimų';
 $string['pluginname'] = 'Kurso įkėlimas';
@@ -141,6 +141,6 @@ $string['uploadcourses_help'] = 'Kursus galima įkelti tekstiniu failu. Failo fo
 * Kiekvienoje failo eilutėje yra vienas įrašas
 * Kiekvienas įrašas yra duomenų serija, atskirta pasirinktu skyrikliu
 * Pirmajame įraše yra laukų pavadinimų sąrašas, apibrėžiantis likusio failo formatą
-* Privalomi laukų pavadinimai yra trumpasis vardas, pilnas vardas ir kategorija';
+* Privalomi laukų pavadinimai: shortname, fullname ir category';
 $string['uploadcoursespreview'] = 'Įkeltų kursų peržiūra';
 $string['uploadcoursesresult'] = 'Įkeltų kursų rezultatai';

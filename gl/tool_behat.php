@@ -41,7 +41,7 @@ $string['newstepsinfo'] = 'Lea {$a} para ver información sobre como engadir nov
 $string['newtestsinfo'] = 'Lea {$a} para ver información sobre como escribir novas probas';
 $string['nostepsdefinitions'] = 'Non hai definicións de pasos que coincidan con estos filtros';
 $string['pluginname'] = 'Proba de aceptación';
-$string['privacy:metadata'] = 'O engadido de Proba de aceptación non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de Proba de aceptación non almacena ningún dato persoal.';
 $string['stepsdefinitionscomponent'] = 'Área';
 $string['stepsdefinitionscontains'] = 'Contén';
 $string['stepsdefinitionsfilters'] = 'Definicións de pasos';
@@ -49,6 +49,7 @@ $string['stepsdefinitionstype'] = 'Tipo';
 $string['theninfo'] = 'Entón. Revisando para asegurar que os resultados sexan os agardados';
 $string['unknownexceptioninfo'] = 'Produciuse un problema con Selenium ou co seu navegador. Asegúrese de que está usando a versión máis recente de Selenium. Erro:';
 $string['viewsteps'] = 'Filtro';
+$string['warndirrootconfigfound'] = 'Atopouse un ficheiro de configuración en {$a}. Este ficheiro non se actualiza automaticamente e pode quedar desfasado. Recomendámoslle eliminalo.';
 $string['wheninfo'] = 'Cando. Accións que provocan unha actividade';
 $string['wrongbehatsetup'] = 'Algo está mal nos axustes de behat, polo que as definicións dos pasos non poden listarse: <b>{$a->errormsg}</b><br/><br/>Revise que :<ul>
 <li>$CFG->behat_dataroot, $CFG->behat_prefix e $CFG->behat_wwwroot estean estabelecidos en config.php con diferentes valores a $CFG->dataroot, $CFG->prefix e $CFG->wwwroot.</li>

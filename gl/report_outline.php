@@ -37,4 +37,4 @@ $string['page-report-outline-index'] = 'Informe do esquema do curso';
 $string['page-report-outline-user'] = 'Informe esquemático do curso do usuario';
 $string['page-report-outline-x'] = 'Calquera informe esquemático';
 $string['pluginname'] = 'Informe de actividade';
-$string['privacy:metadata'] = 'O engadido de informe de actividade non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de informe de actividade non almacena ningún dato persoal.';

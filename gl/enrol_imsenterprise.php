@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['aftersaving...'] = 'Unha vez gardadas os seus axustes, poderá desexar';
-$string['allowunenrol'] = 'Permitir datos IMS para <strong>desmatricular</strong> alumnos/profesores';
+$string['allowunenrol'] = 'Permitir que os datos IMS dean de baixa alumnado e profesorado';
 $string['allowunenrol_desc'] = 'De estar activado, as matriculacións retiraranse cando se especifique nos datos de empresa.';
 $string['basicsettings'] = 'Axustes básicos';
 $string['categoryidnumber'] = 'Permitir «idnumber» por categoría';
@@ -35,18 +35,20 @@ $string['categoryseparator'] = 'Carácter separador de categoría';
 $string['categoryseparator_desc'] = 'Requírese cando está activado o «idnumber de categoría». Carácter para separar o nome da categoría e o «idnumber».';
 $string['coursesettings'] = 'Opcións dos datos do curso';
 $string['createnewcategories'] = 'Crear novas (agochadas) categorías de cursos se non as atopa en Moodle';
-$string['createnewcategories_desc'] = 'Se o elemento <org><orgunit> está presente en datos de entrada dun curso, o seu contido utilizarase para especificar unha categoría se o curso se está creando a partir de cero. O engadido NON reclasificará os cursos existentes.
+$string['createnewcategories_desc'] = 'Se o elemento <org><orgunit> está presente en datos de entrada dun curso, o seu contido utilizarase para especificar unha categoría se o curso se está creando a partir de cero. O complemento NON reclasificará os cursos existentes.
 
 Se non existe ningunha categoría co nome desexado, daquela crearase unha categoría agochada.';
 $string['createnewcourses'] = 'Crear novos cursos (agochados) se non os atopa en Moodle';
-$string['createnewcourses_desc'] = 'Se está activado, o engadido de IMS Enterprise pode crear novos cursos de calquera que atope nos datos do IMS pero non na base de datos de Moodle. Todos os cursos creados de novas están en principio agochados.';
+$string['createnewcourses_desc'] = 'Se está activado, o complemento de IMS Enterprise pode crear novos cursos de calquera que atope nos datos do IMS pero non na base de datos de Moodle. Todos os cursos creados de novas están en principio agochados.';
 $string['createnewusers'] = 'Crear contas para usuarios aínda non rexistrados en Moodle';
 $string['createnewusers_desc'] = 'Os datos de matriculación de IMS Enterprise normalmente describen un conxunto de usuarios. Se está activado, as contas poden crearse para calquera dos usuarios que non se atopan na base de datos de Moodle.
 
-Búscase os usuarios primeiro polo seu «idnumber», e secundariamente polo seu nome de usuario de Moodle. Os contrasinais non os importa o engadido IMS Enterprise. O uso dun engadido de autenticación recoméndase para a identificación de usuarios.';
+Búscase os usuarios primeiro polo seu «idnumber», e secundariamente polo seu nome de usuario de Moodle. Os contrasinais non os importa o complemento IMS Enterprise. O uso dun complemento de autenticación recoméndase para a identificación de usuarios.';
 $string['cronfrequency'] = 'Frecuencia do procesamento';
 $string['deleteusers'] = 'Eliminar contas de usuario cando son especificadas en datos IMS';
 $string['deleteusers_desc'] = 'Se está activado, os datos de matriculación de IMS Enterprise poden especificar a eliminación das contas de usuario (se o sinalador «recstatus» se define como 3, que representa a eliminación dunha conta). Como é estándar no Moodle, o rexistro do usuario non se elimina realmente da base de datos de Moodle, pero estabelécese un marca para sinalar a conta como eliminada.';
+$string['disableenrolmentandremoveallroles'] = 'Suspender a matrícula e quitar os roles';
+$string['disableenrolonly'] = 'Só suspender a matrícula';
 $string['doitnow'] = 'executar unha importación IMS Enterprise agora mesmo';
 $string['emptyattribute'] = 'Deixalo baleiro';
 $string['filelockedmail'] = 'O ficheiro de texto que está a utilizar para as matriculacións baseadas nos ficheiros IMS ({$a}) non pode ser eliminado polo proceso cron. Normalmente, isto significa que os permisos non son apropiados. Sinale os permisos para que Moodle poida eliminar o ficheiro, no caso contrario poderá ser procesado repetidamente.';
@@ -66,11 +68,13 @@ $string['messageprovider:imsenterprise_enrolment'] = 'Mensaxes de matriculación
 $string['miscsettings'] = 'Varios';
 $string['nestedcategories'] = 'Permitir categorías aniñadas';
 $string['nestedcategories_desc'] = 'Se está activado, IMS Enterprise creará categorías aniñadas';
+$string['noaction'] = 'Ningunha acción';
 $string['pluginname'] = 'Ficheiro IMS Enterprise';
 $string['pluginname_desc'] = 'Este método buscará repetidamente e procesará un ficheiro de texto especialmente formatado na localización que especifique. O ficheiro debe seguir as especificacións de IMS Enterprise e conter a persoa, grupo e os elementos XML de membro.';
-$string['privacy:metadata'] = 'O engadido de matriculación por ficheiro IMS Enterprise non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de matriculación por ficheiro IMS Enterprise non almacena ningún dato persoal.';
 $string['processphoto'] = 'Engadir datos da fotografía do usuario para o perfil';
 $string['processphotowarning'] = 'Advertencia: Ao procesar unha imaxe é probábel que sexa engadida unha carga significativa ao servidor. Non é recomendábel que active esta opción se hai un grande número de alumnos para ser procesados.';
+$string['removeenrolmentandallroles'] = 'Eliminar a matrícula e os roles';
 $string['restricttarget'] = 'Só procesa datos se se especifica o seguinte destino';
 $string['restricttarget_desc'] = 'Un ficheiro de datos de IMS Enterprise podería ser destinado a varios «destinos», distintos ou sistemas diferentes dentro dunha escola/universidade. É posíbel especificar no ficheiro do Enterprise que os datos están preparados para un ou máis sistemas de destino, nomeándoos en etiquetas <target> contidas na etiqueta <properties>.
 
@@ -88,8 +92,10 @@ $string['sourcedidfallback_desc'] = 'Nos datos do IMS, o campo <sourcedid> campo
 Algúns sistemas de información dos alumnos fallan ao emitir o <userid> campo. Se este é o caso, ten que activar este axuste para permitir o uso do <sourcedid> como o ID de usuario Moodle. Se non, deixe esta opción desactivada.';
 $string['truncatecoursecodes'] = 'Truncar os códigos do curso para este período';
 $string['truncatecoursecodes_desc'] = 'Nalgunhas situacións pode ter códigos de curso que desexa truncar a un tamaño determinado antes do procesamento. De ser o caso, introduza o número de caracteres nesta caixa. Doutra maneira deixe a caixa en branco e non se producirá ningún truncamento.';
+$string['unenrolaction'] = 'Acción ao dar de baixa';
+$string['unenrolaction_desc'] = 'A acción que se fará cando se dea de baixa un usuario dun curso (só se aplica se está activado o axuste de baixa de enriba).';
 $string['updatecourses'] = 'Actualizar o curso';
-$string['updatecourses_desc'] = 'Se está activado, o engadido de matriculación de IMS Enterprise pode actualizar os nomes completo e curto (se o sinal «recstatus» está definida en 2, o que representa unha actualización).';
+$string['updatecourses_desc'] = 'Se está activado, o complemento de matriculación de IMS Enterprise pode actualizar os nomes completo e curto (se o sinal «recstatus» está definida en 2, o que representa unha actualización).';
 $string['updateusers'] = 'Actualizar as contas de usuario cando son especificadas en datos IMS';
 $string['updateusers_desc'] = 'Se está activado, os datos de matriculación de IMS Enterprise poden especificar cambios nas contas de usuario (se o sinal «recstatus» está definida en 2, o que representa unha actualización).';
 $string['usecapitafix'] = 'Marque esta caixa se utiliza «Capita» (o seu formato XML está algo errado)';

@@ -38,4 +38,4 @@ $string['instructions'] = 'Podes inserir contido H5P <strong>ben</strong> escrib
 $string['invalidh5purl'] = 'URL non válido';
 $string['noh5pcontent'] = 'Non se engadiu contido H5P';
 $string['pluginname'] = 'Inserir H5P';
-$string['privacy:metadata'] = 'O engadido atto_h5p non garda información persoal algunha';
+$string['privacy:metadata'] = 'O complemento atto_h5p non garda información persoal algunha';

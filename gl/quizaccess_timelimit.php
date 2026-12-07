@@ -28,5 +28,5 @@ defined('MOODLE_INTERNAL') || die();
 $string['confirmstart'] = 'O seu intento terá un límite de tempo de {$a}. Cando comece, o temporizador comezará a contarse e non se pode parar. Debe rematar o seu intento antes de que se esgote. Confirma que quere comezar agora?';
 $string['confirmstartheader'] = 'Límite de tempo';
 $string['pluginname'] = 'Regra de acceso á proba para límite de tempo';
-$string['privacy:metadata'] = 'O engadido de regra de acceso á proba para límite de tempo non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de regra de acceso á proba para límite de tempo non almacena ningún dato persoal.';
 $string['quiztimelimit'] = 'Límite de tempo: {$a}';

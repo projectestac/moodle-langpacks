@@ -33,4 +33,4 @@ $string['printbook'] = 'Imprimir libro';
 $string['printchapter'] = 'Imprimir este capítulo';
 $string['printdate'] = 'Data';
 $string['printedby'] = 'Impreso por';
-$string['privacy:metadata'] = 'O engadido de impresión de libros  non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de impresión de libros  non almacena ningún dato persoal.';

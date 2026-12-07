@@ -37,7 +37,7 @@ $string['callbackclassinvalid'] = 'A clase «callback» especificada era incorre
 $string['callercouldnotpackage'] = 'Produciuse un erro no empaquetado dos datos para exportar: o error orixinal foi {$a}';
 $string['cannotsetvisible'] = 'Non é posíbel estabelecer este a visíbel, o complemento foi desactivado totalmente por mor dunha mala configuración.';
 $string['commonportfoliosettings'] = 'Configuración común do portafolios';
-$string['commonsettingsdesc'] = '<p>A cantidade de tempo que se considere que empregue unha transferencia «Moderada» ou «Alta» determina se o usuario poderá agardar ou non para que se complete a transferencia.</p><p>Os tamaños ata o limiar «Moderado» procésanse inmediatamente sen preguntarlle ao usuario, e as transferencias de «Moderado» e «Alto» determinan que se ofreza a opción pero se advirta que levará bastante tempo.</p><p>Adicionalmente, algúns engadidos de portafolios poden ignorar esta opción por completo e forzar a que tódalas transferencias se poñan en lista de espera.</p>';
+$string['commonsettingsdesc'] = '<p>A cantidade de tempo que se considere que empregue unha transferencia «Moderada» ou «Alta» determina se o usuario poderá agardar ou non para que se complete a transferencia.</p><p>Os tamaños ata o limiar «Moderado» procésanse inmediatamente sen preguntarlle ao usuario, e as transferencias de «Moderado» e «Alto» determinan que se ofreza a opción pero se advirta que levará bastante tempo.</p><p>Adicionalmente, algúns complementos de portafolios poden ignorar esta opción por completo e forzar a que tódalas transferencias se poñan en lista de espera.</p>';
 $string['configexport'] = 'Configurar os datos exportados';
 $string['configplugin'] = 'Configurar o complemento de portafolios';
 $string['configure'] = 'Configurar';
@@ -62,7 +62,7 @@ $string['exportcomplete'] = 'Completouse a exportación do portafolios!';
 $string['exportedpreviously'] = 'Exportacións previas';
 $string['exportexceptionnoexporter'] = 'Produciuse una excepción_exportación_portafolios cunha sesión activa mais sen obxecto exportador';
 $string['exportexpired'] = 'Expirou o tempo da exportación do portafolios!';
-$string['exportexpireddesc'] = 'Tentou repetir a exportación dalgunha información, ou comezar unha exportación baleira. Para facer isto correctamente, debe regresar á localización orixinal e comezar de novo. Isto a veces sucede cando usa o botón de regresar após completar unha exportación ou ao poñer un marcador (bookmark) nun URL incorrecto.';
+$string['exportexpireddesc'] = 'Tentou repetir a exportación dalgunha información, ou comezar unha exportación baleira. Para facer isto correctamente, debe regresar á localización orixinal e comezar de novo. Isto a veces sucede cando usa o botón de regresar despois de completar unha exportación ou ao poñer un marcador (bookmark) nun URL incorrecto.';
 $string['exporting'] = 'Exportando ao portafolios';
 $string['exportingcontentfrom'] = 'Exportando o contido de {$a}';
 $string['exportingcontentto'] = 'Exportando o contido {$a}';
@@ -91,7 +91,7 @@ $string['highfilesizethreshold'] = 'Maior tamaño do ficheiro a transferir';
 $string['highfilesizethresholddesc'] = 'Tamaños de ficheiros maiores que este limiar considerase que levan moito tempo para transferirse';
 $string['insanebody'] = 'Ola! Está recibindo esta mensaxe como administrador do sitio {$a->sitename}.
 
-Algunhas instancias do engadido de portafolios foron desactivadas automaticamente por estar mal configuradas. Isto significa que os usuarios actualmente non poden exportar contidos a estes portafolios.
+Algunhas instancias do complemento de portafolios foron desactivadas automaticamente por estar mal configuradas. Isto significa que os usuarios actualmente non poden exportar contidos a estes portafolios.
 
 A lista de portafolios que foron desactivados é:
 
@@ -99,11 +99,11 @@ A lista de portafolios que foron desactivados é:
 
 Isto debe corrixirse o máis cedo posíbel, visitando {$a->fixurl}.';
 $string['insanebodyhtml'] = '<p>Ola! Está recibindo esta mensaxe como administrador do sitio {$a->sitename}.</p>
-<p>Algunhas instancias do engadido de portafolios foron desactivadas automaticamente por estar mal configuradas. Isto significa que os usuarios actualmente non poden exportar contidos a estes portafolios.</p>
+<p>Algunhas instancias do complemento de portafolios foron desactivadas automaticamente por estar mal configuradas. Isto significa que os usuarios actualmente non poden exportar contidos a estes portafolios.</p>
 <p>A lista de portafolios que foron desactivados é:</p>
 {$a->htmllist}
 <p>Isto debe corrixirse o máis cedo posíbel, visitando as <a href="{$a->fixurl}">páxinas de configuración dos portafolios</a></p>';
-$string['insanebodysmall'] = 'Ola! Está recibindo esta mensaxe como administrador do sitio {$a->sitename}. Algunhas instancias do engadido de portafolios foron desactivadas automaticamente por estar mal configuradas. Isto significa que os usuarios actualmente non poden exportar contidos a estes portafolios. Isto debe corrixirse o máis cedo posíbel, visitando {$a->fixurl}.';
+$string['insanebodysmall'] = 'Ola! Está recibindo esta mensaxe como administrador do sitio {$a->sitename}. Algunhas instancias do complemento de portafolios foron desactivadas automaticamente por estar mal configuradas. Isto significa que os usuarios actualmente non poden exportar contidos a estes portafolios. Isto debe corrixirse o máis cedo posíbel, visitando {$a->fixurl}.';
 $string['insanesubject'] = 'Algunhas instancias de portafolios foron desactivadas automaticamente';
 $string['instancedeleted'] = 'O portafolios foi eliminado correctamente';
 $string['instanceismisconfigured'] = 'A instancia de portafolios está mal configurada e foi omitida. O erro foi: {$a}';
@@ -112,7 +112,7 @@ $string['instancenotsaved'] = 'Produciuse un fallo ao gardar o portafolios';
 $string['instancesaved'] = 'O portafolios foi gardado correctamente';
 $string['intro'] = 'O contido que creou vostede, como os envíos de tarefas, publicacións no foro e entradas no blog, poden exportarse cara un portafolios ou descargarse.<br>
 Calquera portafolios que non queira usar pode agocharse, para que non apareza na lista como unha opción á que exportar contidos.';
-$string['invalidaddformat'] = 'Formato de engadido incorrecto pasado a «portfolio_add_button». ({$a}) Debe ser un de «PORTFOLIO_ADD_XXX»';
+$string['invalidaddformat'] = 'Pasouse un formato de botón incorrecto a «portfolio_add_button» ({$a}). Debe ser un dos «PORTFOLIO_ADD_XXX»';
 $string['invalidbuttonproperty'] = 'Non foi posíbel atopara esa propiedade ({$a}) de «portfolio_button»';
 $string['invalidconfigproperty'] = 'Non foi posíbel atopara esa propiedade da configuración ({$a->property} de {$a->class})';
 $string['invalidexportproperty'] = 'Non foi posíbel atopara esa propiedade de exportación da configuración ({$a->property} de {$a->class})';
@@ -138,7 +138,7 @@ $string['logs'] = 'Rexistros das transferencias';
 $string['logsummary'] = 'Transferencias anteriores satisfactorias';
 $string['manageportfolios'] = 'Administrar os portafolios';
 $string['manageyourportfolios'] = 'Administrar os seus portafolios';
-$string['mimecheckfail'] = 'O engadido de portafolios {$a->plugin} non admite ese mimetype {$a->mimetype}';
+$string['mimecheckfail'] = 'O complemento de portafolios {$a->plugin} non admite ese mimetype {$a->mimetype}';
 $string['missingcallbackarg'] = 'Falta o argumento callback {$a->arg} para a clase {$a->class}';
 $string['moderatedbsizethreshold'] = 'Tamaño «Moderado» da base de datos a transferir';
 $string['moderatedbsizethresholddesc'] = 'Número de rexistros na base de datos cos que se considerará que a transferencia leva demasiado tempo';
@@ -166,7 +166,7 @@ $string['off'] = 'Activado mais agochado';
 $string['on'] = 'Activado e visíbel';
 $string['plugin'] = 'Complemento do portafolios';
 $string['plugincouldnotpackage'] = 'Produciuse un erro no empaquetado dos datos para exportar: o error orixinal foi {$a}';
-$string['pluginismisconfigured'] = 'O engadido de portafolios está mal configurada e foi omitido. O erro foi: {$a}';
+$string['pluginismisconfigured'] = 'O complemento de portafolios está mal configurada e foi omitido. O erro foi: {$a}';
 $string['portfolio'] = 'Portafolios';
 $string['portfolios'] = 'Portafolios';
 $string['privacy:metadata'] = 'O subsistema de portafolios actúa como unha canle, pasando solicitudes de complementos a varios complementos de portafolios.';
@@ -178,7 +178,7 @@ $string['privacy:metadata:portfolio_log:caller_class'] = 'Nome da clase usada pa
 $string['privacy:metadata:portfolio_log:caller_component'] = 'Nome do compoñente responsábel da exportación';
 $string['privacy:metadata:portfolio_log:time'] = 'Tempo de transferencia (no caso dunha transferencia en cola este é o momento en que a transferencia real correu, non cando o usuario a iniciou)';
 $string['privacy:metadata:portfolio_log:userid'] = 'Usuario que exportou o contido';
-$string['privacy:metadata:portfolio_tempdata'] = 'Almacena datos temporais para as exportacións de carteira, limpado por cron após un día';
+$string['privacy:metadata:portfolio_tempdata'] = 'Almacena datos temporais para as exportacións de carteira, limpado por cron despois dun día';
 $string['privacy:metadata:portfolio_tempdata:data'] = 'Exportar datos';
 $string['privacy:metadata:portfolio_tempdata:expirytime'] = 'Hora de caducidade deste rexistro';
 $string['privacy:metadata:portfolio_tempdata:instance'] = 'Se está a usar a instancia de complemento de portafolios';
@@ -193,7 +193,7 @@ $string['selectedformat'] = 'Seleccionar o formato de exportación';
 $string['selectedwait'] = 'Seleccionar agardar?';
 $string['selectplugin'] = 'Seleccione o destino';
 $string['showhide'] = 'Amosar / agochar';
-$string['singleinstancenomultiallowed'] = 'Só está dispoñíbel unha instancia do engadido de portafolios e non admite realizar múltiples exportacións por sesión, e agora mesmo hai unha exportación activa na sesión usando este engadido';
+$string['singleinstancenomultiallowed'] = 'Só está dispoñíbel unha instancia do complemento de portafolios e non admite realizar múltiples exportacións por sesión, e agora mesmo hai unha exportación activa na sesión usando este complemento';
 $string['somepluginsdisabled'] = 'Algúns complementos de portafolios foron desactivados por estaren mal configurados ou teren as seguintes dependencias mal configuradas:';
 $string['sure'] = 'Confirma que quere eliminar «{$a}»? Esta acción no se poderá desfacer.';
 $string['thirdpartyexception'] = 'Produciuse unha excepción dun terceiro durante a exportación do portafolios ({$a}). Foi atrapado e volveu facelo, mais isto debe arranxarse.';

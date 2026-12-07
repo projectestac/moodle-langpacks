@@ -25,5 +25,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['color_black'] = 'Negro';
+$string['color_blue'] = 'Azul';
+$string['color_green'] = 'Verde';
+$string['color_red'] = 'Vermello';
+$string['color_white'] = 'Branco';
+$string['color_yellow'] = 'Amarelo';
 $string['pluginname'] = 'Cor do fondo';
-$string['privacy:metadata'] = 'O engadido atto_backcolor non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento atto_backcolor non almacena ningún dato persoal.';

@@ -26,12 +26,12 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['cachedef_previous_cache'] = 'Previa a información dunha dependencia dunha actividade';
-$string['description'] = 'Esixir aos estudantes que completen (ou non completen) outra actividade.';
+$string['description'] = 'Esixir ao alumnado que complete (ou non complete) outra actividade.';
 $string['error_selectcmid'] = 'Debe seleccionar unha actividade para a condición de finalización.';
 $string['error_selectcmidpassfail'] = 'Debes seleccionar unha actividade coa condición de finalización de "Requirir nota".';
 $string['label_cm'] = 'Actividade ou recurso';
 $string['label_completion'] = 'Estado de realización obrigatorio';
-$string['missing'] = '(Falta actividade)';
+$string['missing'] = '(Falta a actividade)';
 $string['option_complete'] = 'debe estar marcado como completo';
 $string['option_fail'] = 'debe completarse coa nota de suspenso';
 $string['option_incomplete'] = 'non debe estar marcado como completo';

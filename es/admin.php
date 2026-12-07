@@ -60,12 +60,12 @@ $string['allowediplist'] = 'Lista de IP permitidas';
 $string['allowemailaddresses'] = 'Dominios de Email permitidos';
 $string['allowemojipicker'] = 'Selector de Emoji';
 $string['allowframembedding'] = 'Permitir incrustación de marco';
-$string['allowframembedding_help'] = 'En caso de habilitarse, este sitio puede ser incrustado en frames de sitios externos, como se recomienda al usar el plugin de matriculación "Publicar como herramienta LTI". No se recomienda activar la incrustración de frames HTML por razones de seguridad.';
+$string['allowframembedding_help'] = 'En caso de habilitarse, este sitio puede ser incrustado en un marco en un sistema remoto, como se recomienda al usar la extensión de matriculación \'Publicar como herramienta LTI\'. De lo contrario, se recomienda dejar deshabilitada la incrustación de marcos por razones de seguridad. Tenga en cuenta que para la aplicación móvil este ajuste se ignora y la incrustación de marcos siempre está permitida.';
 $string['allowguestmymoodle'] = 'Permitir el acceso de invitados al Área Personal';
 $string['allowindexing'] = 'Permitir indexado por motores de búsqueda';
 $string['allowindexing_desc'] = 'Esto determina si se permite a los motores de búsqueda indexar su sitio. "Todas las páginas" permitirá que los motores de búsqueda busquen en todas las páginas del sitio, incluidas las de inicio de sesión y registro, lo que significa que las páginas que cuentan con la condición de forzar acceso activado, también serán indexadas. Para evitar el riesgo de spam en relación a estas páginas de registro en las búsquedas, utilice "Todas las páginas, excepto las de inicio de sesión y registro". "Ninguna página" les dirá a los motores de búsqueda que no indexen nada. Tenga en cuenta que esto es solo una etiqueta en el encabezado del sitio. Depende del motor de búsqueda respetar la etiqueta.';
 $string['allowindexingeverywhere'] = 'Todas las páginas';
-$string['allowindexingexceptlogin'] = 'Todas las páginas, excepto las de inicio de sesión y registro';
+$string['allowindexingexceptlogin'] = 'Todas las páginas, excepto las de inicio de sesión y creación de cuenta';
 $string['allowindexingnowhere'] = 'Ninguna página';
 $string['allowobjectembed'] = 'Permitir marcas EMBED y OBJECT';
 $string['allowthemechangeonurl'] = 'Permitir cambios de tema en la URL';
@@ -74,7 +74,7 @@ $string['allowusermailcharset'] = 'Permitir al usuario cambiar el conjunto de ca
 $string['allowuserswitchrolestheycantassign'] = 'Permitir a los usuarios sin el permiso para asignar roles cambiar de rol.';
 $string['allowuserthemes'] = 'Permitir estilos al usuario';
 $string['alternativefullnameformat'] = 'Formato del nombre completo alternativo';
-$string['alternativefullnameformat_desc'] = 'Define como se muestran los nombres a los usuarios que tienen activada la capacidad "viewfullnames" (por defecto, disponible en usuarios con roles de gestor, profesor o profesor sin permisos de edición). Los marcadores que pueden ser usados vienen determinados por el parámetro \'Formato de nombre completo\'.';
+$string['alternativefullnameformat_desc'] = 'Esto define cómo se muestran los nombres a los usuarios con el permiso "viewfullnames" (por defecto, los usuarios con el rol de gestor, profesor o profesor sin permiso de edición). Los marcadores de posición que se pueden utilizar son los mismos que para el ajuste "Formato de nombre completo".';
 $string['always'] = 'Siempre';
 $string['appearance'] = 'Apariencia';
 $string['aspellpath'] = 'Ruta a aspell';
@@ -197,7 +197,7 @@ $string['configallowemailaddresses'] = 'Si desea restringir todas las direccione
 $string['configallowemojipicker'] = 'El selector de emoji permite a los usuarios seleccionar emojis, como caras sonrientes,  para añadir a mensajes y otros campos de texto a través de un botón selector de emoji en la barra de herramientas de Atto.';
 $string['configallowemojipickerincompatible'] = 'La configuración actual de su base de datos no es compatible con emojis. Para habilitar el selector de emoji, deberá <a href="https://docs.moodle.org/en/MySQL_full_unicode_support">Actutualice su Base de Datos para soporte completo de caracteres unicode</a>.';
 $string['configallowguestmymoodle'] = 'Si se habilita, los invitados podrán acceder al Área Personal. De lo contrario, los invitados serán redirigidos a la página principal del sitio.';
-$string['configallowobjectembed'] = 'Como medida de seguridad, los usuarios con rol de estudiante no pueden incrustar multimedia dentro de textos usando las etiquetas EMBED y OBJECT en HTML, aunque sí se puede mostrar multimedia usando el filtro multimedia plugins. Active esta opción si desea permitir dichas marcas.';
+$string['configallowobjectembed'] = 'Por seguridad, los usuarios con el rol de estudiante no tienen permitido incrustar multimedia dentro de textos usando las etiquetas EMBED y OBJECT en HTML, aunque sí se puede mostrar contenido multimedia usando el filtro Extensiones multimedia. Si desea permitir estas etiquetas, habilite esta opción.';
 $string['configallowoverride'] = 'Puede permitir a las personas que tengan los roles de la izquierda anular algunos de los roles de la columna';
 $string['configallowoverride2'] = 'Para cada rol en la columna de la izquierda, seleccione qué roles pueden establecer anulaciones.<br />Los usuarios también deben tener la capacidad moodle/role:override o moodle/role:safeoverride.';
 $string['configallowswitch'] = 'Para cada rol en la columna de la izquierda, seleccione a qué roles pueden cambiar.<br />Los usuarios también deben tener la capacidad moodle/role:switchroles.';
@@ -208,7 +208,7 @@ $string['configallowuserswitchrolestheycantassign'] = 'Por defecto es necesario 
 $string['configallowuserthemes'] = 'Si se activa esta opción, los usuarios podrán elegir sus propios temas. Los temas de los usuarios anulan los temas del sitio (pero no los temas del curso)';
 $string['configallowview'] = 'Para cada rol en la columna de la izquierda, seleccione los roles que pueden ver, buscar y filtrar.';
 $string['configallusersaresitestudents'] = 'Para actividades de la página principal del sitio, ¿deberían TODOS los usuarios ser considerados como estudiantes? Si la respuesta es "Sí", cualquier usuario con una cuenta podrá participar como estudiante en estas actividades. Si la respuesta es "No", sólo los usuarios que ya participan en al menos un curso podrán participar en las actividades de la página principal. Sólo los administradores y profesores especialmente asignados pueden actuar como profesores en las actividades de la página principal del sitio.';
-$string['configauthenticationplugins'] = 'Por favor, seleccione los \'plugins\' de identificación que desea utilizar y dispóngalos en orden de fallo.';
+$string['configauthenticationplugins'] = 'Seleccione las extensiones de autenticación que desea utilizar y dispóngalas en orden de respaldo.';
 $string['configautolang'] = 'Detectar idioma por defecto desde el ajuste del navegador. Si está deshabilitado, se utiliza el idioma por defecto del sitio.';
 $string['configautolangusercreation'] = 'Si está activado, cuando una cuenta de un usuario es creada automáticamente en su primer acceso (usando LDAP o autenticación OAuth2), el idioma del navegador será utilizado para fijar el idioma del perfil. De otra forma, se utilizará el idioma del sitio para el perfil del usuario.';
 $string['configautologinguests'] = '¿Deberá permitirse a los visitantes automáticamente el acceso como invitados cuando entran a los cursos con acceso de invitado?';
@@ -220,7 +220,7 @@ $string['configcountry'] = 'Si selecciona un país, dicho país quedará como va
 $string['configcoursegraceperiodafter'] = 'Clasificar cursos pasados como en progreso por este número de días después de la fecha de fin del curso.';
 $string['configcoursegraceperiodbefore'] = 'Clasificar cursos futuros como en progreso por este número de días antes de la fecha de inicio del curso.';
 $string['configcourseoverviewfilesext'] = 'Una lista separada por comas de extensiones permitidas de archivos de imágenes del curso.';
-$string['configcourseoverviewfileslimit'] = 'El número de archivos que pueden ser mostrados junto al resumen del curso en la página de lista de cursos. El primer archivo añadido es usado como la imagen del curso en la vista general del curso en los Tableros de los usuarios; los archivos adicionales son mostrados solamente en la página de la lista de cursos.';
+$string['configcourseoverviewfileslimit'] = 'El número máximo de archivos que pueden mostrarse junto al resumen del curso en la página de lista de cursos. El primer archivo de imagen añadido se utiliza como imagen del curso en la vista general del curso en el Área personal de los usuarios; los archivos adicionales se muestran únicamente en la página de la lista de cursos.';
 $string['configcourserequestnotify'] = 'Escriba el nombre de usuario a quien se enviará una notificación cuando se solicite un nuevo curso';
 $string['configcourserequestnotify2'] = 'Usuarios a quienes se notificará cuando un campo es requerido. En esta lista figuran únicamente los usuarios que pueden aprobar las solicitudes de curso.';
 $string['configcoursesperpage'] = 'Introduzca el número de cursos a mostrar por página en un listado de cursos.';
@@ -296,9 +296,9 @@ $string['configfrontpage'] = 'Los elementos seleccionados arriba se mostrarán e
 $string['configfrontpagecourselimit'] = 'Número máximo de cursos';
 $string['configfrontpagecourselimithelp'] = 'Número máximo de cursos que se mostrará en la página principal del sitio en los listados de cursos.';
 $string['configfrontpageloggedin'] = 'Los elementos seleccionados se mostrarán en la portada del sitio cuando un usuario se identifica.';
-$string['configfullnamedisplay'] = 'Esta opción define cómo se verán los nombres cuando se muestren completos. Por defecto, "idioma", redirige a la cadena de caracteres "mostrarnombrecompleto (fullnamedisplay)" en el idioma a escoger. Algunos idiomas siguen un método de visualización del nombre diferente.
+$string['configfullnamedisplay'] = 'Esta opción define cómo se muestran los nombres cuando aparecen completos. El valor por defecto, "language", delega esta decisión a la cadena "fullnamedisplay" del paquete de idioma actual. Algunos idiomas tienen convenciones diferentes para mostrar los nombres.
 
-Para la mayoría de los sitios que usen un solo idioma, el ajuste más eficiente es el valor por defecto ("Nombre + Apellido"), pero puede elegir ocultar los apellidos. Los marcadores de posición que se pueden utilizar son: nombre, apellido, nombrefonético, apellidofonético, segundonombre, nombrealternativo (firstname, lastname, firstnamephonetic, lastnamephonetic, middlename, alternatename).';
+Para la mayoría de los sitios monolingües el ajuste más eficiente es "firstname lastname", pero puede elegir ocultar los apellidos por completo. Los marcadores de posición que se pueden utilizar son: firstname, lastname, firstnamephonetic, lastnamephonetic, middlename, y alternatename.';
 $string['configgeoipfile'] = 'Ubicación del archivo binario GeoIP City. Este archivo no forma parte de la distribución de Moodle y debe obtenerse de forma independiente en <a href="https://www.maxmind.com/">MaxMind</a>. Puede adquirir una versión comercial u optar por la versión gratuita.  Necesitará registrarse para descargar el archivo de base de datos City, lo que puede hacer en <a href="https://dev.maxmind.com/geoip/geoip2/geolite2/" >https://dev.maxmind.com/geoip/geoip2/geolite2/</a>. Una vez hecho el registro, descargue el archivo y extráigalo en el directorio "{$a}" de su servidor.';
 $string['configgetremoteaddrconf'] = 'Si su servidor está detrás de un proxy reverso, puede usar esta opción para especificar en qué cabeceras HTTP se puede confiar que contengan la dirección IP remota. Las cabeceras se leen por orden, usando la primera que esté disponible.';
 $string['configgradebookroles'] = 'Esta opción le permite controlar quién aparece en el libro de calificaciones. Los usuarios necesitan tener al menos uno de estos roles en un curso para poder aparecer en el libro de calificaciones de ese curso.';
@@ -311,7 +311,7 @@ $string['configidnumber'] = 'Esta opción especifica si (a) No se pide a los usu
 $string['configintro'] = 'En esta página puede especificar un número de variables de configuración que ayudan a Moodle a trabajar adecuadamente en su servidor. Que esto no le preocupe demasiado: los valores por defecto funcionarán bien y, en todo caso, siempre podrá volver a esta página y cambiar los ajustes.';
 $string['configintroadmin'] = 'En esta página debería configurar su cuenta de administrador principal, que le dará un control absoluto sobre el sitio. Asegúrese de que usa un nombre de usuario y contraseña seguros, así como una dirección de correo electrónico válida. Más adelante podrá crear más cuentas de administrador.';
 $string['configintrosite'] = 'Esta página le permite configurar la página principal del sitio y dar un nombre a su nuevo sitio. Puede volver aquí más adelante y cambiar estos ajustes en cualquier momento usando los menús de Administración.';
-$string['configiplookup'] = 'Cuando usted hace clic en una dirección IP (e.g., 34.12.222.93), como sucede en los registros, se mostrará un mapa con la mejor aproximación posible de la ubicación de la IP. Para hacer esto, existen diferentes \'plugins\' entre los que puede elegir, y cada uno de ellos tiene ventajas e inconvenientes.';
+$string['configiplookup'] = 'Cuando hace clic en una dirección IP (como 34.12.222.93), por ejemplo en los registros, se le muestra un mapa con la mejor aproximación de dónde se encuentra esa IP. Existen diferentes extensiones para esto entre las que puede elegir; cada una tiene ventajas e inconvenientes.';
 $string['configkeeptagnamecase'] = 'Marque esta opción si desea que los nombres de marca conserven el \'casing\' original tal como fue introducido por los usuarios que los crearon.';
 $string['configlang'] = 'Elija un idioma por defecto para el sitio completo. Los usuarios pueden más tarde elegir otra opción en el menú de idiomas o en su perfil personal.';
 $string['configlanglist'] = 'Si se deja en blanco, todos los idiomas instalados en el sitio se mostrarán en el menú de idioma. De manera alternativa, el menú de idioma puede simplificarse introduciendo una lista de códigos de idioma separados por comas como por ejemplo "en,de,fr". Si se desea se puede especificar un nombre diferente para el paquete de idioma utilizando el siguiente formato: código de idioma | nombre de idioma. Por ejemplo: en_kids | English, de_kids | Deutsch.';
@@ -367,7 +367,7 @@ $string['configproxyport'] = 'Si este servidor necesita usar un ordenador proxy,
 $string['configproxytype'] = 'Tipo de proxy web (se requiere extensión PHP5 y cURL para apoyo SOCKS5).';
 $string['configproxyuser'] = 'Nombre de usuario necesario para acceder a internet a través del proxy; dejar vacío en caso contrario (se requiere extensión PHP cURL).';
 $string['configrecaptchaprivatekey'] = 'Cadena de caracteres (Clave secreta) usada para comunicarse entre su servidor Moodle y el servidor recaptcha.net. Obtenga una para este sitio visitando <a target="_blank" href="https://www.google.com/recaptcha">Google reCAPTCHA</a>.';
-$string['configrecaptchapublickey'] = 'Cadena de caracteres (Clave del sitio) usados para mostrar el elemento reCAPTCHA en el formulario de acceso. Las claves ReCAPTCHA se obtienen en <a target="_blank" href="https://www.google.com/recaptcha">Google reCAPTCHA</a>.';
+$string['configrecaptchapublickey'] = 'Cadena de caracteres (Clave del sitio) usados para mostrar el elemento reCAPTCHA en el formulario de creación de cuenta. Las claves ReCAPTCHA se obtienen en <a target="_blank" href="https://www.google.com/recaptcha">Google reCAPTCHA</a>.';
 $string['configrequestedstudentname'] = 'Término utilizado para \'estudiante\' en los cursos solicitados';
 $string['configrequestedstudentsname'] = 'Término utilizado para \'estudiantes\' en los cursos solicitados';
 $string['configrequestedteachername'] = 'Término utilizado para \'profesor\' en los cursos solicitados';
@@ -606,7 +606,7 @@ $string['enableblogs'] = 'Habilitar blogs';
 $string['enablecalendarexport'] = 'Habilitar exportación de calendario';
 $string['enablecomments'] = 'Habilitar comentarios';
 $string['enablecommunicationsubsystem'] = 'Habilitar proveedores de comunicación';
-$string['enablecommunicationsubsystem_desc'] = 'Permitir proveedores de comunicación como Matrix para que profesores y estudiantes puedan comunicarse con mayor facilidad. Usted puede gestionar estas integraciones en <a href="settings.php?section=managecommunicationproviders">Plugins</a>.';
+$string['enablecommunicationsubsystem_desc'] = 'Permitir la integración con proveedores de comunicación como Matrix para que profesores y estudiantes puedan comunicarse más fácilmente. Puede gestionar estas integraciones en <a href="settings.php?section=managecommunicationproviders">Extensiones</a>.';
 $string['enablecourserelativedates'] = 'Habilitar fechas de curso relativas';
 $string['enablecourserelativedates_desc'] = 'Permitir a los cursos ser configurados para mostrar fechas relativas a la fecha de inicio del usuario dentro del curso.';
 $string['enablecourserequests'] = 'Habilitar solicitudes de curso';
@@ -658,10 +658,10 @@ $string['environmentsettingok'] = 'detectado ajuste recomendado';
 $string['environmentshouldfixcustomcheck'] = 'debería habilitarse para obtener mejores resultados';
 $string['environmentshouldfixsetting'] = 'El ajuste PHP debe cambiarse.';
 $string['environmentxmlerror'] = 'Error leyendo la información sobre el entorno ({$a->error_code})';
-$string['errordeletingconfig'] = 'Ha ocurrido un error al eliminar los registros de configuración del plugin \'{$a}\'.';
+$string['errordeletingconfig'] = 'Ha ocurrido un error al eliminar los registros de configuración de la extensión \'{$a}\'.';
 $string['errorsetting'] = 'No pudo guardarse el ajuste:';
 $string['errorwithsettings'] = 'Algunos ajustes no se han cambiado debido a un error:';
-$string['eventshandlersinuse'] = 'Los siguientes plugins de tu sistema están usando manejadores obsoletos para la API Events 1: "{$a}". Por favor, actualícelos para utilizar la API Events 2. Consulte https://docs.moodle.org/dev/Events_API#Event_dispatching_and_observers.';
+$string['eventshandlersinuse'] = 'Las siguientes extensiones en su sistema están usando manejadores en desuso de la API Events 1: \'{$a}\'. Actualícelas para usar la API Events 2. Consulte https://docs.moodle.org/dev/Events_API#Event_dispatching_and_observers.';
 $string['everyonewhocan'] = 'Todos los que puedan \'{$a}\'';
 $string['exceptions'] = 'excepciones';
 $string['execpathnotallowed'] = 'La configuración de rutas locales y rutas hacia ejecutables está deshabilitada en config.php';
@@ -736,7 +736,7 @@ $string['groupenrolmentkeypolicy'] = 'Política de matriculación de grupos';
 $string['groupenrolmentkeypolicy_desc'] = 'Si está habilitado, las claves de inscripción de grupo se compararán con la política de contraseñas como se especifica en la configuración anterior.';
 $string['grouping_customfield'] = 'Campos personalizados del agrupamiento';
 $string['guestroleid'] = 'Rol para invitado';
-$string['guestroleid_help'] = 'Este rol se le asigna automáticamente a los invitados. También se asigna, temporalmente, por medio del plugin de matriculación de invitados a los usuarios que no están inscritos en un curso.';
+$string['guestroleid_help'] = 'Este rol se asigna automáticamente al usuario invitado. También se asigna temporalmente a los usuarios no matriculados que entran al curso mediante la extensión de matriculación de invitados.';
 $string['h5pgetcontenttypestask'] = 'Descargar tipos de contenido disponibles desde h5p.org';
 $string['helpadminseesall'] = 'En el calendario del sitio, ¿los administradores ven y filtran eventos de todos los calendarios de cursos o solo de los cursos en los que están inscritos? Independientemente de la opción elegida, los administradores siempre podrán administrar los eventos para cada calendario de cursos navegando primero al curso y luego accediendo directamente al calendario de cursos.';
 $string['helpcalendarcustomexport'] = 'Habilitar la opción de periodo personalizado en las exportaciones del calendario. Las opciones de exportación del calendario deben estar activas para que sea efectivo.';
@@ -780,8 +780,8 @@ $string['httpsecurity'] = 'Seguridad HTTP';
 $string['iconvrequired'] = 'Es necesario instalar la extensión ICONV';
 $string['igbinary322buggyversion'] = 'La extensión php-igbinary instalada en el sitio puede ocasionar problemas cuando se ejecuta con PHP 7.2. Se recomienda actualizar a php-igbinary 3.2.5 o posterior, o alternativamente actualizar a PHP 7.3 o posterior.';
 $string['ignore'] = 'Ignorar';
-$string['importantupdates_content'] = '<p>En Moodle 5.0, las actividades de Chat y Encuestas Predefinidas dejarán de estar en el core de Moodle. Estarán disponibles en el <a href="https://moodle.org/plugins/">directorio de plugins de Moodle</a>.</p>
-<p>Si usted deseara seguir usando la actividad Chat o Encuestas Predefinidas en su sitio, usted deberá instalarlas como plugins antes de subir a la versión Moodle 5.0.</p>';
+$string['importantupdates_content'] = '<p>En Moodle 5.0, las actividades de Chat y Encuestas predefinidas se eliminan del núcleo de Moodle. Están disponibles como extensiones en el <a href="https://moodle.org/plugins/">directorio de extensiones de Moodle</a>.</p>
+<p>Si desea seguir usando Chat o Encuestas predefinidas en su sitio, puede instalarlas como extensiones al actualizar a Moodle 5.0.</p>';
 $string['importantupdates_title'] = 'Actualización importante sobre las actividades Chat y Encuestas Predefinidas';
 $string['includemoduleuserdata'] = 'Incluir datos del usuario del módulo';
 $string['incompatibleblocks'] = 'Bloques imcompatibles';
@@ -801,7 +801,7 @@ $string['ipblocked'] = 'Actualmente este sitio no está disponible.';
 $string['ipblocker'] = 'Bloqueador de IP';
 $string['ipblockersyntax'] = 'Ponga cada entrada en una línea. Las entradas válidas son la dirección IP completa (como <b>192.168.10.1</b>) que coincide con un solo host; o dirección parcial (como <b>192.168</b>) que coincida con cualquier dirección que comience con esos números; o notación CIDR (como <b>231.54.211.0/20</b>); o un rango de direcciones IP (como <b>231.3.56.10-20</b>) donde el rango se aplica a la última parte de la dirección. Los nombres de dominio de texto (como \'ejemplo.com\') no son compatibles. Las líneas en blanco y el texto que sigue al carácter "#" se ignoran.';
 $string['iplookup'] = 'Búsqueda de dirección IP';
-$string['iplookupgeoplugin'] = 'El servicio <a href="https://www.geoplugin.com">geoPlugin</a> se emplea actualmente para buscar información geográfica. Para tener resultados más exactos le recomendamos instalar una copia local de la base de datos MaxMind GeoLite.';
+$string['iplookupgeoplugin'] = 'El servicio <a href="https://www.geoplugin.com">geoPlugin</a> se emplea actualmente para buscar información geográfica. Para obtener resultados más precisos, recomendamos instalar una copia local de la base de datos MaxMind GeoIP City.';
 $string['iplookupinfo'] = 'Se usa el servidor gratuito en línea NetGeo para buscar la ubicación de las direcciones IP. Esta base de datos ya no se mantiene, y puede devolver información errónea.
 Se recomienda instalar una copia local de la base de datos GeoIP, desde MaxMind.<br />
 Si se da una clave Google Maps API V3, se verá la localización mediante Google Maps. Necesita una cuenta de Google y solicitar una clave Google Maps API. Si no se da clave Google Maps API V3, la localización de la dirección IP se mostrará mediante OpenStreetMap.';
@@ -864,7 +864,7 @@ $string['loginpageautofocus'] = 'Formulario de página de enfoque automático de
 $string['loginpageautofocus_help'] = 'Al activar esta opción se mejora la usabilidad de la página de identificación de usuario, pero el enfoque automático de campos puede ser considerado como un problema de accesibilidad.';
 $string['loglifetime'] = 'Mantener registros para';
 $string['logo'] = 'Logotipo';
-$string['logo_desc'] = 'Un logotipo completo que se usará como decoración por algunos temas (como por ejemplo, los temas del núcleo de Moodle). Esta imagen puede ser de bastante alta resolución porque será escalada para usarse (y será cacheada para un mejor desempeño). Los logos que son más anchos que altos usualmente dan mejores resultados.';
+$string['logo_desc'] = 'Un logotipo completo que algunos temas (como los temas estándar de Moodle) utilizarán como decoración. Esta imagen puede tener una resolución bastante alta, ya que se reducirá su escala para su uso (y se almacenará en caché para mejorar el rendimiento). Los logotipos más anchos que altos suelen dar mejores resultados.';
 $string['logocompact'] = 'Logotipo compacto';
 $string['logocompact_desc'] = 'Una versión compacta del mismo logotipo de arriba, como por ejemplo, un emblema, escudo o icono. La imagen debe de ser clara, aun en tamaños pequeños.';
 $string['logossettings'] = 'Logotipos';
@@ -885,10 +885,10 @@ $string['managecustomfields'] = 'Administrar tipos de campos personalizados';
 $string['manageformats'] = 'Gestionar formatos de curso';
 $string['manageformatsgotosettings'] = 'El formato por defecto puede cambiarse en {$a}';
 $string['managelang'] = 'Administrar';
-$string['manageqbanks'] = 'Administrar los complementos del banco de preguntas';
+$string['manageqbanks'] = 'Administrar las extensiones del banco de preguntas';
 $string['manageqbehaviours'] = 'Gestionar comportamientos de preguntas.';
 $string['manageqtypes'] = 'Administrar tipos de preguntas';
-$string['marketplaceavailablenotice'] = 'Mostrar y descargar plugins en <a href="{$a}" target="_blank" rel="noopener noreferrer">Moodle Marketplace <i class="fa fa-external-link" role="img" aria-label="Se abre en ventana nueva" title="Se abre en ventana nueva"></i></a>.';
+$string['marketplaceavailablenotice'] = 'Explorar y descargar extensiones en <a href="{$a}" target="_blank" rel="noopener noreferrer">Moodle Marketplace <i class="fa fa-external-link" role="img" aria-label="Se abre en una ventana nueva" title="Se abre en una ventana nueva"></i></a>.';
 $string['maturity100'] = 'Beta';
 $string['maturity150'] = 'Candidato a versión final';
 $string['maturity200'] = 'Versión estable';
@@ -941,8 +941,8 @@ $string['mnetrestore_extusers_mismatch'] = '<strong>Nota:</strong> Esta copia de
 $string['mnetrestore_extusers_noadmin'] = '<strong> Nota: </strong> Este archivo de copia de seguridad parece venir de otra instalación de Moodle y contiene cuentas de usuario de  Moodle Network. No tiene permiso para ejecutar este tipo de restauración. Póngase en contacto con el administrador del sitio o bien,  restaure este curso sin ningún tipo de información de usuario (módulos, archivos ...)';
 $string['mnetrestore_extusers_switchuserauth'] = 'El usuario remoto de Moodle Network {$a->username} (proveniente de {$a->mnethosturl}) ha cambiado a usuario identificado {$a->auth} local.';
 $string['mobilenotconfiguredwarning'] = 'Moodle para móviles no está habilitado.';
-$string['modassignmentinuse'] = 'Su sitio todavía está usando el plugin de Tarea 2.2. Antes de actualizar usted necesita 1) respaldar cualquier actividad de Tarea 2.2 que quiera conservar y restaurarlas como actividades de Tarea, y 2) eliminar todos los datos de Tarea 2.2 de la base de datos.';
-$string['modassignmentsubpluginsexist'] = 'Podrían estar presentes subplugins de Tarea 2.2. La carpeta mod/assignment y  todos sus subplugins necesitan ser eliminados antes de la actualización.';
+$string['modassignmentinuse'] = 'Su sitio todavía está usando la extensión Tarea 2.2. Antes de actualizar, debe 1) hacer una copia de seguridad de cualquier actividad de Tarea 2.2 que quiera conservar y restaurarla como actividad de Tarea, y 2) eliminar todos los datos de Tarea 2.2 de la base de datos.';
+$string['modassignmentsubpluginsexist'] = 'Podrían estar presentes subextensiones de Tarea 2.2. La carpeta mod/assignment y todas sus subextensiones deben eliminarse antes de la actualización.';
 $string['modeditdefaults'] = 'Valores predeterminados para la configuración de la actividad';
 $string['modsettings'] = 'Gestionar actividades';
 $string['modulesecurity'] = 'Seguridad del módulo';
@@ -954,7 +954,7 @@ $string['moodlebrandedapp'] = 'App Moodle de marca';
 $string['moodlebrandedapp_help'] = '<p>La App Moodle de marca tiene toda la funcionalidad de nuestra App móvil gratuita para Moodle combinada con las características de su marca personalizada propia.</p>
 <a href="https://moodle.com/branded-app">Acerca de la App Moodle de marca</a>';
 $string['moodlebrandedappreference'] = 'Alternativamente, obtenga una  <a href="https://moodle.com/branded-app/">Branded Moodle app (App Moodle de marca)</a> con su propio estilo personalizable.';
-$string['moodlenetremovalwarning'] = 'El servicio MoodleNet cerrará el 20 de abril de 2026. Si desea continuar usando MoodleNet en su situio, instale el plugin MoodleNet desde <a href="https://github.com/moodlehq/moodle-tool_moodlenet" target="_blank">el repositorio Moodle HQ GitHub<i class="fa fa-external-link" role="img" aria-label="Sse abre en ventana nueva" title="Se abre en ventana nueva"></i></a> y conéctelo a una instancia de MoodleNet autoalojada. A continuación, el campo de perfil de ID de MoodleNet se eliminará. Por favor, migre esos datos si los está usando para otros propósitos.';
+$string['moodlenetremovalwarning'] = 'El servicio MoodleNet cerrará el 20 de abril de 2026. Si desea continuar usando MoodleNet en su sitio, instale la extensión MoodleNet desde el <a href="https://github.com/moodlehq/moodle-tool_moodlenet" target="_blank">repositorio de Moodle HQ en GitHub <i class="fa fa-external-link" role="img" aria-label="Se abre en una ventana nueva" title="Se abre en ventana nueva"></i></a> y conéctelo a una instancia de MoodleNet autoalojada. A continuación, se eliminará el campo de perfil de ID de MoodleNet; migre esos datos si los está usando para otros propósitos.';
 $string['moodlepartners'] = 'Moodle Partners (Socios Moodle)';
 $string['moodlepartners_help'] = '<p>Los Moodle Partners (Socios Moodle) son proveedores de servicio que están certificados por Moodle HQ para proporcionar servicios de alta calidad para el entorno de aprendizaje en línea de su organización.</p>
 <a href="https://moodle.com/about-partners/">Acerca de nuestros Socios</a><br />
@@ -1008,7 +1008,7 @@ $string['notifyloginthreshold'] = 'Umbral para notificaciones email';
 $string['notloggedinroleid'] = 'Rol de los visitantes';
 $string['numberofmissingstrings'] = 'Número de cadenas sin traducir: {$a}';
 $string['numberofstrings'] = 'Número total de cadenas: {$a->strings}<br />Ausentes: {$a->missing} ({$a->missingpercent}&nbsp;%)';
-$string['oauthrefreshtokenexpired'] = 'El token de refresco para un servicio OAuth 2 {$a->issuer} en su sitio {$a->siteurl} ha expirado. Esto limitará la funcionalidad de cualquiera de los plugins que usan este servicio. Para solucionarlo, visite la página de configuración Servicios OAuth 2 y haga click en el icono "Conectar cuenta del sistema" en la fila de la tabla de este servicio. Asegúrese de iniciar sesión usando la misma cuenta de servicio para el sistema OAuth cada vez.';
+$string['oauthrefreshtokenexpired'] = 'El token de actualización para un servicio OAuth 2 {$a->issuer} en su sitio {$a->siteurl} ha expirado. Esto limitará la funcionalidad de cualquier extensión que use este servicio. Para solucionarlo, vaya a la página de configuración Servicios OAuth 2 y haga clic en el icono "Conectar cuenta del sistema" en la fila de la tabla de este servicio. Asegúrese de iniciar sesión usando la misma cuenta de servicio para el sistema OAuth cada vez.';
 $string['oauthrefreshtokenexpiredshort'] = 'El símbolo para refrescar OAuth ha expirado para {$a->issuer} en su sitio {$a->siteurl}.';
 $string['onlynoreply'] = 'Únicamente cuando se utilice la dirección de no-responder';
 $string['opcacherecommended'] = 'PHP opcode caché mejora el rendimiento y reduce los requisitos de memoria, se recomienda la extensión OPcache, totalmente compatible.';
@@ -1032,7 +1032,7 @@ $string['passwordpolicy'] = 'Política de contraseñas';
 $string['passwordpolicycheckonlogin'] = 'Comprobar contraseña al iniciar sesión';
 $string['passwordresettime'] = 'Tiempo máximo para validar una solicitud de restablecimiento de contraseña';
 $string['passwordreuselimit'] = 'Límite de rotación de contraseñas';
-$string['passwordreuselimit_desc'] = 'Número de veces que un usuario puede cambiar su contraseña antes de que se le permita reutilizar una contraseña. Los hashes de las contraseñas utilizadas anteriormente son almacenados en una tabla de la base de datos local. Esta opción puede no ser compatible con algunos plugins de autentificación externos.';
+$string['passwordreuselimit_desc'] = 'Número de veces que un usuario debe cambiar su contraseña antes de que se le permita reutilizar una contraseña. Los hashes de las contraseñas utilizadas anteriormente se almacenan en una tabla de la base de datos local. Esta opción puede no ser compatible con algunas extensiones de autenticación externas.';
 $string['pathtodot'] = 'Ruta a dot';
 $string['pathtodot_help'] = 'La ruta al ejecutable de dot. En Linux es algo similar a /usr/bin/dot. En Windows es algo como C:\\Program Files (x86)\\Graphviz2.38\\bin\\dot.exe. En Mac es algo como /opt/local/bin/dot. Para ser capaz de generar gráficos a partir de ficheros DOT necesita tener instalado el ejecutable de dot (de las utilidades Graphviz) y apuntar al mismo desde aquí. Tenga en cuenta que por ahora solo lo usan las características de perfilado (Desarrollo->Perfilado) incorporadas en Moodle.';
 $string['pathtodu'] = 'Ruta a du';
@@ -1072,8 +1072,8 @@ $string['pluginschecktodo'] = '¡Debe resolver todos los requerimientos sobre ex
 $string['pluginsoverview'] = 'Vista general de extensiones';
 $string['pluginsoverviewsee'] = 'Vea la página <a href="{$a->url}"> Vista general de extensiones</a> para más detalles';
 $string['policysettings'] = 'Configuraciones de Política';
-$string['privacy:metadata'] = 'El complemento de Administración no almacena ningún de dato personal.';
-$string['privacyandpolicies'] = 'Privacidad y Políticas';
+$string['privacy:metadata'] = 'La extensión de Administración no almacena ningún dato personal.';
+$string['privacyandpolicies'] = 'Privacidad y políticas';
 $string['privacysettings'] = 'Opciones de privacidad';
 $string['profilecategory'] = 'Categoría';
 $string['profilecategoryname'] = 'Nombre de la categoría (debe ser único)';
@@ -1121,7 +1121,7 @@ $string['profilesforenrolledusersonly'] = 'Perfiles sólo para usuarios matricul
 $string['profileshortname'] = 'Nombre corto (debe ser único)';
 $string['profileshortnameinvalid'] = 'Este nombre corto solo puede contener caracteres alfanuméricos (letras y números) o guión bajo (_).';
 $string['profileshortnamenotunique'] = 'Este nombre corto ya está en uso';
-$string['profilesignup'] = '¿Mostrar en la página para inscribirse?';
+$string['profilesignup'] = '¿Mostrar en la página de creación de cuenta?';
 $string['profilespecificsettings'] = 'Ajustes específicos';
 $string['profilevisible'] = '¿Quién puede ver este campo?';
 $string['profilevisible_help'] = '* No visible: para datos privados que solo pueden ver los administradores y gerentes
@@ -1359,7 +1359,7 @@ $string['smtpmaxbulk'] = 'Límite de sesión SMTP';
 $string['smtppass'] = 'Contraseña SMTP';
 $string['smtpsecure'] = 'Seguridad SMTP';
 $string['smtpuser'] = 'Nombre de usuario SMTP';
-$string['soaprecommended'] = 'La instalación de la extensión SOAP es útil para los servicios web y para algunos plugins.';
+$string['soaprecommended'] = 'Instalar la extensión opcional SOAP es útil para los servicios web y para algunas extensiones.';
 $string['sort_fullname'] = 'Nombre completo del curso';
 $string['sort_idnumber'] = 'Número ID del curso';
 $string['sort_shortname'] = 'Nombre corto del curso';
@@ -1423,7 +1423,7 @@ $string['task_logtostdout_desc'] = 'Cuando se están ejecutando trabajos y la sa
 $string['task_result'] = 'Resultado';
 $string['task_result:failed'] = 'Fallo';
 $string['task_scheduled_concurrency_limit'] = 'Límite de concurrencia de tareas programadas';
-$string['task_scheduled_concurrency_limit_desc'] = 'El número de tareas programas permitidas para que corran concurrentemente. Si el límite es alto entonces el servidor podría experimentar una alta carga que afecte el desempeño. Una configuración de 0 deshabilitará completamente el procesamiento de trabajos programados.';
+$string['task_scheduled_concurrency_limit_desc'] = 'El número de ejecutores de tareas programadas que pueden funcionar de forma simultánea. Si el límite es alto, el servidor puede experimentar una carga elevada que afecte al rendimiento. Un valor de 0 deshabilitará por completo el procesamiento de las tareas programadas.';
 $string['task_scheduled_max_runtime'] = 'Tiempo de vida de una tarea programada';
 $string['task_scheduled_max_runtime_desc'] = 'La edad de una tarea programado antes de que sea liberada.';
 $string['task_starttime'] = 'Hora de comienzo';
@@ -1463,8 +1463,8 @@ $string['taskh5pcleanup'] = 'Limpieza de ficheros H5P no utilizados';
 $string['tasklegacycron'] = 'Procesamiento heredado de extensiones';
 $string['tasklockcleanuptask'] = 'Limpiar los metadatos de las tareas ad hoc';
 $string['tasklogcleanup'] = 'Limpieza de logs de tareas';
-$string['tasklogging'] = 'Configuración de logs de tareas';
-$string['tasklogs'] = 'Logs de tareas';
+$string['tasklogging'] = 'Configuración del registro de tareas';
+$string['tasklogs'] = 'Registros de tareas';
 $string['taskmessagingcleanup'] = 'Procesamiento en segundo plano de la mensajería';
 $string['taskpasswordresetcleanup'] = 'Limpiar intentos de restablecimiento de contraseña';
 $string['taskplagiarismcron'] = 'Procesamiento en segundo plano para cron heredado en las extensiones de plagio';
@@ -1588,23 +1588,23 @@ $string['upgradepluginsinfo_link'] = 'admin/upgradepluginsinfo';
 $string['upgradesettings'] = 'Nuevos ajustes';
 $string['upgradesettingsintro'] = 'Las configuraciones que se muestran a continuación se agregaron durante su última actualización de Moodle. Realice los cambios necesarios en los valores predeterminados y luego haga clic en el botón \'Guardar cambios\' en la parte inferior de esta página.';
 $string['upgradestalefiles'] = 'Se ha detectado una mezcla de versiones de Moodle . La actualización no puede continuar.';
-$string['upgradestalefilesinfo'] = 'El proceso de actualización de Moodle se ha detenido debido a los scripts PHP a partir de al menos dos versiones principales de Moodle se han detectado en el directorio Moodle.
+$string['upgradestalefilesinfo'] = 'El proceso de actualización de Moodle se ha detenido porque se han detectado scripts PHP de al menos dos versiones principales de Moodle en el directorio de Moodle.
 
-Esto puede causar problemas significativos después, por lo que a fin de continuar debe asegurarse de que el directorio Moodle contiene sólo los archivos para una única versión de Moodle.
+Esto puede causar problemas importantes más adelante, por lo que para continuar debe asegurarse de que el directorio de Moodle contenga solo archivos de una única versión de Moodle.
 
-El método recomendado para limpiar su directorio Moodle es el siguiente:
+La forma recomendada de limpiar su directorio de Moodle es la siguiente:
 
-* Cambiar el nombre del directorio actual de Moodle "moodle_old"
-* Crear un nuevo directorio Moodle que contiene sólo los archivos desde un paquete de descarga estándar de Moodle, o desde el repositorio Git Moodle
-* Mover el archivo config.php original y plugins no estándar desde el directorio "moodle_old" al nuevo directorio Moodle
+* cambie el nombre del directorio actual de Moodle a "moodle_old"
+* cree un nuevo directorio de Moodle que contenga solo archivos de un paquete de descarga estándar de Moodle o del repositorio Git de Moodle
+* mueva el archivo config.php original y cualquier extensión no estándar desde el directorio "moodle_old" al nuevo directorio de Moodle
 
-Cuando usted tiene un directorio Moodle limpio, volver a cargar esta página para reanudar el proceso de actualización de Moodle.
+Cuando tenga un directorio de Moodle limpio, vuelva a cargar esta página para reanudar el proceso de actualización de Moodle.
 
-Esta advertencia es a menudo causada por descomprimir un paquete estándar de Moodle sobre una versión anterior de Moodle. Si bien esto está bien para mejoras de menor importancia, se desaconseja para las principales actualizaciones de Moodle.
+Esta advertencia suele producirse al descomprimir un paquete estándar de Moodle sobre una versión anterior de Moodle. Aunque esto es válido para actualizaciones menores, se desaconseja encarecidamente para actualizaciones principales de Moodle.
 
-Esta advertencia también puede ser causada por un pago y envío o actualización incompleta operación del repositorio Git, en cuyo caso es posible que sólo tenga que esperar a que se complete la operación, o tal vez ejecute el comando de limpieza apropiado y vuelva a intentar la operación.
+Esta advertencia también puede deberse a una operación de descarga (checkout) o actualización incompleta desde el repositorio Git, en cuyo caso es posible que solo tenga que esperar a que se complete la operación, o bien ejecutar el comando de limpieza adecuado y reintentar la operación.
 
-Puede encontrar más información en la documentación de actualización en <a href="{$a}"> {$ a} </a>.';
+Puede encontrar más información en la documentación de actualización en <a href="{$a}">{$a}</a>.';
 $string['upgradestart'] = 'Actualizar base de datos Moodle ahora';
 $string['upgradesure'] = 'Sus archivos Moodle han sido modificados, y usted está a punto de actualizar automáticamente su servidor a esta versión:<br /><br /><strong>
 {$a}</strong><br /><br />
@@ -1614,7 +1614,7 @@ $string['upgradetimedout'] = 'Se acabó el tiempo de actualización; por favor, 
 $string['upgradingdata'] = 'Actualizando los datos';
 $string['upgradinglogs'] = 'Actualizando los registros';
 $string['upgradingversion'] = 'Actualizando la versión';
-$string['upwards'] = 'arriba';
+$string['upwards'] = 'o superior';
 $string['useblogassociations'] = 'Habilitar asociaciones';
 $string['user'] = 'Usuario';
 $string['userbulk'] = 'Acciones de usuario masivas';

@@ -854,7 +854,6 @@ $string['presetbutton'] = 'Définir le préréglage de thème dans Boost';
 $string['presetheading'] = 'Préréglages du thème';
 $string['presetheading_desc'] = 'Les préréglages de thèmes peuvent être utilisés pour transformer radicalement l‘apparence du thème. Boost Union ne ré-implémente pas ce paramètre. Si vous souhaitez utiliser les préréglages de thème, fixez ce paramètre directement dans Boost. Boost Union en héritera et utilisera donc le préréglage sélectionné.';
 $string['primarynavigationheading'] = 'Navigation principale';
-$string['privacy:metadata'] = 'Le thème Boost Union n’enregistre aucune donnée personnelle sur un utilisateur.';
 $string['recentlyaccesseditemsheading'] = 'Blocage des éléments récemment consultés';
 $string['recentlyaccesseditemstintenabled'] = 'Colorer les icônes d’activité des éléments récemment consultés';
 $string['recentlyaccesseditemstintenabled_desc'] = 'Avec ce paramètre, vous pouvez colorer les icônes d’activité dans le bloc des éléments récemment consultés en fonction des objectifs de l’activité. Par défaut, le noyau de Moodle les affiche sous forme d’icônes noires.';

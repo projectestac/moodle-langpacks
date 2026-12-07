@@ -28,15 +28,15 @@ defined('MOODLE_INTERNAL') || die();
 $string['additionalmodules'] = 'Actividades adicionales';
 $string['additionalmodules_help'] = 'Seleccionar más actividades que implementan la función course_backend_generator_create_activity para incluirlas en el curso de prueba.';
 $string['bigfile'] = 'Fichero grande {$a}';
-$string['courseexplanation'] = 'Esta herramienta crea cursos de prueba estándar que incluyen muchas secciones, actividades , y archivos.
+$string['courseexplanation'] = 'Esta herramienta crea cursos de prueba estándar que incluyen muchas secciones, actividades y archivos.
 
-Esto está dirigido a proporcionar una medida estandarizada para revisar la confiablilidad y desempeño de varios componentes del sistema (tales como copia de seguridad y restauración).
+Su finalidad es proporcionar una medida estandarizada para comprobar la fiabilidad y el rendimiento de varios componentes del sistema (como la copia de seguridad y la restauración).
 
-Esta prueba es importante porque previamente han habido muchos casos en donde, al encontrarse con casos de uso en la vida real (por ejemplo, cursos con 1000 actividades), el sistema no funciona.
+Esta prueba es importante porque anteriormente ha habido muchos casos en los que, ante situaciones de uso reales (por ejemplo, un curso con 1000 actividades), el sistema deja de funcionar.
 
-Los cursos creados con esta característica pueden ocupar una gran cantidad de espacio en la base de datos y el sistema de archivos (decenas de gigabytes). Necesitará eliminar los cursos (y esperar varias pasadas de limpieza) para liberar de nuevo este espacio.
+Los cursos creados con esta función pueden ocupar una gran cantidad de espacio en la base de datos y en el sistema de archivos (decenas de gigabytes). Tendrá que eliminar los cursos (y esperar a que se ejecuten varias tareas de limpieza) para volver a liberar ese espacio.
 
-**No use esta característica en un sistema en producción**. Úselo solamente en un servidor para desarrollo. (Para prevenir uso accidental, esta característica está deshabilitada a menos que también haya seleccionado el nivel de depuración DESARROLLADOR (DEVELOPER debugging level) .';
+**No utilice esta función en un sistema en producción**. Utilícela únicamente en un servidor de desarrollo. (Para evitar un uso accidental, esta función está deshabilitada a menos que también haya seleccionado el nivel de depuración DESARROLLADOR).';
 $string['coursesize_0'] = 'XS (~10KB; creado en ~1 segundo)';
 $string['coursesize_1'] = 'S (~10MB; creado en ~30 segundos)';
 $string['coursesize_2'] = 'M (~100MB; creado en ~2 minutos)';

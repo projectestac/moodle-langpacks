@@ -28,20 +28,42 @@ defined('MOODLE_INTERNAL') || die();
 $string['allowdeletes'] = 'Permitir eliminar';
 $string['allowrenames'] = 'Permitir renomear';
 $string['allowsuspends'] = 'Permitir suspender e activar as contas';
-$string['assignedsysrole'] = 'Asignado o rol de sistema';
+$string['assignedsysrole'] = 'Asignouse o rol do sistema {$a}';
+$string['clidefault'] = 'Predeterminado:';
+$string['clierrorargument'] = 'O valor do argumento --{$a->name} non é válido. Valores permitidos: {$a->values}';
+$string['clifile'] = 'Ruta ao ficheiro CSV cos datos dos usuarios. Obrigatorio.';
+$string['clifilenotreadable'] = 'O ficheiro {$a} non existe ou non se pode ler';
+$string['clihelp'] = 'Amosar esta axuda.';
+$string['climissingargument'] = 'O argumento --{$a} é obrigatorio';
+$string['clititle'] = 'Ferramenta de liña de ordes para cargar usuarios.';
+$string['clivalidationerror'] = 'Erro de validación:';
 $string['csvdelimiter'] = 'Delimitador CSV';
 $string['defaultvalues'] = 'Valores predeterminados';
 $string['deleteerrors'] = 'Eliminar erros';
+$string['duplicateemail'] = 'Detectáronse varios usuarios co enderezo de correo {$a}';
 $string['encoding'] = 'Codificación';
 $string['errormnetadd'] = 'Non é posíbel engadir usuarios remotos';
+$string['errorprefix'] = 'Erro:';
 $string['errors'] = 'Erros';
+$string['examplecsv'] = 'Ficheiro de texto de exemplo';
+$string['examplecsv_help'] = 'Para usar o ficheiro de texto de exemplo, descárgueo e ábrao cun editor de texto ou de follas de cálculo. Deixe a primeira liña sen cambios, edite as liñas seguintes (rexistros) e engada os datos dos seus usuarios, con máis liñas se fai falta. Garde o ficheiro como CSV e cárgueo.
+
+O ficheiro de texto de exemplo tamén se pode usar para facer probas, xa que pode ver os datos dos usuarios antes de crear as contas e cancelar a acción.';
+$string['infoprefix'] = 'Información:';
+$string['invalidtheme'] = 'O tema «{$a}» non está instalado e non se terá en conta.';
+$string['invalidupdatetype'] = 'Esta opción non se pode seleccionar co tipo de carga escollido.';
 $string['invaliduserdata'] = 'Detectáronse datos incorrectos do usuario {$a} e foron limpados automaticamente.';
+$string['invaliduserdatavalues'] = 'Atopáronse datos incorrectos ({$a->values}) do usuario {$a->username}. Estes datos corrixíronse ou elimináronse.';
+$string['linex'] = 'Liña {$a}';
+$string['matchemail'] = 'Coincidir polo enderezo de correo';
 $string['nochanges'] = 'Sen cambios';
-$string['pluginname'] = 'Enviar usuarios';
+$string['notheme'] = 'Non hai ningún tema definido para este usuario.';
+$string['pluginname'] = 'Carga de usuarios';
+$string['privacy:metadata'] = 'O complemento Carga de usuarios non almacena ningún dato persoal.';
 $string['renameerrors'] = 'Erros ao renomear';
 $string['requiredtemplate'] = 'Requirido. Aquí pode utilizar sintaxe de modelo (%l = lastname, %f = firstname, %u = username). Consulte a axuda para ver detalles e exemplos.';
 $string['rowpreviewnum'] = 'Vista previa das filas';
-$string['unassignedsysrole'] = 'Sen asignar o rol de sistema';
+$string['unassignedsysrole'] = 'Quitouse o rol do sistema {$a}';
 $string['uploadpicture_baduserfield'] = 'O atributo de usuario especificado non é correcto. Ténteo de novo.';
 $string['uploadpicture_cannotmovezip'] = 'Non é posíbel mover o arquivo zip a un directorio temporal.';
 $string['uploadpicture_cannotprocessdir'] = 'Non é posíbel procesar arquivos que no fosen descomprimidos.';
@@ -53,16 +75,16 @@ $string['uploadpicture_userfield'] = 'Atributo do usuario a utilizar para facelo
 $string['uploadpicture_usernotfound'] = 'O usuario co «{$a->userfield}» valor de «{$a->uservalue}» non existe. Foi omitido.';
 $string['uploadpicture_userskipped'] = 'Omitiuse o usuario {$a} (xa ten unha imaxe).';
 $string['uploadpicture_userupdated'] = 'Imaxe actualizada para o usuario {$a}.';
-$string['uploadpictures'] = 'Enviar imaxes do usuario';
+$string['uploadpictures'] = 'Cargar imaxes dos usuarios';
 $string['uploadpictures_help'] = 'As imaxes dos usuarios poden cargarse masivamente mediante un arquivo zip. Estes arquivos debe ser nomeados en atención ao «atributo do usuario» escollido (username, idnumber, id) por exemplo usuario1234.jpg para un usuario co nome_de_usuario (username) usuario1234.';
-$string['uploaduser:uploaduserpictures'] = 'Enviar imaxes do usuario';
+$string['uploaduser:uploaduserpictures'] = 'Cargar imaxes dos usuarios';
 $string['uploadusers'] = 'Cargar usuarios';
-$string['uploadusers_help'] = 'Para enviar os usuarios (e, opcionalmente, matriculalos en cursos) pode facerse por medio dun ficheiro de texto. O formato debe ser o seguinte:
+$string['uploadusers_help'] = 'Os usuarios pódense cargar (e, opcionalmente, matricular en cursos) mediante un ficheiro de texto. O formato do ficheiro debe ser o seguinte:
 
-* Cada liña conten só un rexistro.
-* Cada rexistro é unha serie de datos separados por comas (ou por calquera outro delimitador)
-* El primeiro rexistro conten unha lista de nomes de campo que definen o formato do resto do ficheiro
-* Os nomes de campo necesarios son nome de usuario (username), contrasinal (password), nome propio (firstname), apelido (lastname) e correo (email)';
+* Cada liña do ficheiro contén un rexistro
+* Cada rexistro é unha serie de datos separados polo separador seleccionado
+* O primeiro rexistro contén unha lista de nomes de campo que definen o formato do resto do ficheiro
+* Os nomes de campo obrigatorios son username, password, firstname, lastname e email';
 $string['uploadusers_link'] = 'admin/tool/uploaduser/index';
 $string['uploaduserspreview'] = 'Vista previa do envío de usuarios';
 $string['uploadusersresult'] = 'Resultados do envío de usuarios';
@@ -76,6 +98,7 @@ $string['usersrenamed'] = 'Usuarios renomeados';
 $string['usersskipped'] = 'Omitidos os usuarios';
 $string['usersupdated'] = 'Usuarios actualizados';
 $string['usersweakpassword'] = 'Usuarios con contrasinal feble';
+$string['userthemesnotallowed'] = 'Os temas de usuario non están activados, así que non se terán en conta os que inclúa o ficheiro de usuarios.';
 $string['uubulk'] = 'Seleccionar para accións masivas con usuarios';
 $string['uubulkall'] = 'Tódolos usuarios';
 $string['uubulknew'] = 'Novos usuarios';
@@ -96,7 +119,7 @@ $string['uupasswordold'] = 'Xa existe un contrasinal deste usuario';
 $string['uustandardusernames'] = 'Estandarizar os nomes de usuario';
 $string['uuupdateall'] = 'Substituír polo ficheiro e valores predeterminados';
 $string['uuupdatefromfile'] = 'Substituír polo ficheiro';
-$string['uuupdatemissing'] = 'Enches os datos ausentes desde un ficheiro e valores predeterminados';
+$string['uuupdatemissing'] = 'Completar os datos que faltan co ficheiro e cos valores predeterminados';
 $string['uuupdatetype'] = 'Detalles de usuario existente';
 $string['uuusernametemplate'] = 'Modelo de nome de usuario';
 $string['warningprefix'] = 'Advertencia:';

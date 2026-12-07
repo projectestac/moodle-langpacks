@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['dataformat'] = 'Táboa HTML';
-$string['privacy:metadata'] = 'O engadido de formato de datos táboa HTML non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato de datos táboa HTML non almacena ningún dato persoal.';
 $string['shortname'] = 'HTML';

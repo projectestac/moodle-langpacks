@@ -25,12 +25,13 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['contenthash'] = 'Turinio šifras';
 $string['eventfileaddedtodraftarea'] = 'Failas įtrauktas į juodraščio sritį';
 $string['eventfiledeletedfromdraftarea'] = 'Failas ištrintas iš juodraščio srities';
 $string['privacy:metadata:core_userkey'] = 'Sugeneruojamas ir saugomas privatus prieigos raktas. Šis prieigos raktas gali būti naudojamas norint pasiekti Moodle failus, nereikalaujant prisijungti.';
 $string['privacy:metadata:file_conversion:usermodified'] = 'Naudotojas, kuris pradėjo failo konvertavimą.';
 $string['privacy:metadata:file_conversions'] = 'Naudotojo atliktų failo konvertavimų įrašas';
-$string['privacy:metadata:files'] = 'Įrašai apie naudotojo atnaujintus ar pasidalintus failus';
+$string['privacy:metadata:files'] = 'Naudotojų įkeltų ar bendrinamų failų įrašai';
 $string['privacy:metadata:files:author'] = 'Failo turinio autorius';
 $string['privacy:metadata:files:contenthash'] = 'Failo turinio maiša';
 $string['privacy:metadata:files:filename'] = 'Failo pavadinimas failų srityje';
@@ -42,13 +43,23 @@ $string['privacy:metadata:files:source'] = 'Failo šaltinis';
 $string['privacy:metadata:files:timecreated'] = 'Laikas, kai failas sukurtas';
 $string['privacy:metadata:files:timemodified'] = 'Laikas, kai failas paskutinį kartą buvo keistas';
 $string['privacy:metadata:files:userid'] = 'Naudotojas, kursi sukūrė failą';
+$string['redactor'] = 'Failų duomenų šalinimas';
 $string['redactor:exifremover'] = 'EXIF pašalinimas';
+$string['redactor:exifremover:emptyremovetags'] = 'Šalinamos žymės negali būti tuščios!';
 $string['redactor:exifremover:enabled'] = 'Įjungti EXIF pašalinimo funkciją';
+$string['redactor:exifremover:enabled_desc'] = 'Pagal numatytuosius nustatymus EXIF šalinimo įrankis palaiko tik JPG failus ir naudoja PHP GD arba, jei sukonfigūruotas, ExifTool.
+Naudojant PHP GD šiam tikslui, gali pablogėti paveikslėlio kokybė.
+
+Norėdami pagerinti EXIF šalinimo įrankio našumą, toliau sukonfigūruokite ExifTool nustatymus.
+
+Daugiau informacijos apie ExifTool diegimą rasite {$a->link}';
+$string['redactor:exifremover:failedprocessexiftool'] = 'Redaguoti nepavyko: nepavyko apdoroti failo naudojant ExifTool!';
+$string['redactor:exifremover:failedprocessgd'] = 'Redaguoti nepavyko: nepavyko apdoroti failo naudojant PHP gd!';
 $string['redactor:exifremover:heading'] = 'ExifTool';
 $string['redactor:exifremover:mimetype'] = 'Palaikomi MIME tipai';
 $string['redactor:exifremover:mimetype_desc'] = 'Norėdami pridėti naujų MIME tipų, įsitikinkite, kad jie įtraukti į <a href="./tool/filetypes/index.php">Failų tipai</a>.';
-$string['redactor:exifremover:removetags'] = 'EXIF žymos, kurios bus pašalintos.';
-$string['redactor:exifremover:removetags_desc'] = 'EXIF žymos, kurias reikia pašalinti.';
+$string['redactor:exifremover:removetags'] = 'EXIF žymės, kurios bus pašalintos.';
+$string['redactor:exifremover:removetags_desc'] = 'EXIF žymės, kurias reikia pašalinti.';
 $string['redactor:exifremover:tag:all'] = 'Visi';
 $string['redactor:exifremover:tag:gps'] = 'Tik GPS';
 $string['redactor:exifremover:tooldoesnotexist'] = 'Redaguoti nepavyko: ExifTool neegzistuoja!';

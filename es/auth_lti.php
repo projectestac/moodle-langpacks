@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['accountcreatedsuccess'] = 'Su cuenta ha sido creada y ahora está lista para utilizarse.';
 $string['accountlinkedsuccess'] = 'Su cuenta existente se ha vinculado con éxito.';
-$string['auth_ltidescription'] = 'El plugin de autenticación LTI junto con el complemento de matrícula \'Publicar como herramienta LTI\' permite a los usuarios remotos acceder a los cursos y actividades seleccionados. Dicho de otro modo, Moodle funciona como un proveedor de herramientas LTI.';
+$string['auth_ltidescription'] = 'La extensión de autenticación LTI, junto con la extensión de matriculación \'Publicar como herramienta LTI\', permite a los usuarios remotos acceder a los cursos y actividades seleccionados. Dicho de otro modo, Moodle funciona como un proveedor de herramientas LTI.';
 $string['cannotcreateaccounts'] = 'La creación de cuentas está actualmente prohibida en este sitio.';
 $string['createaccount'] = 'Crear cuenta';
 $string['createaccountforme'] = 'Crear una cuenta para mí';

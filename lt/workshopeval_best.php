@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['comparison'] = 'Įvertinimų palyginimas';
-$string['comparison_help'] = 'Šis parametras nurodo, kaip griežtai turėtų būti lyginami įvertinimai. Kuo griežtesnis palyginimas, tuo panašesni turi būti įvertimai, kad būtų galima gauti aukštą įvertį.';
+$string['comparison_help'] = 'Šis parametras nurodo, kaip griežtai turėtų būti lyginami įvertinimai. Kuo griežtesnis palyginimas, tuo panašesni turi būti įvertimai, kad būtų galima gauti aukštą įvertinimą.';
 $string['comparisonlevel1'] = 'labai griežta';
 $string['comparisonlevel3'] = 'griežta';
 $string['comparisonlevel5'] = 'nešališka';

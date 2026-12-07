@@ -26,10 +26,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['configplugin'] = 'Configuración do repositorio de ficheiros legados do curso';
-$string['coursefiles:view'] = 'Empregar o engadido do repositorio de ficheiros do curso';
-$string['emptyfilelist'] = 'Non hai ficheiros que amosar.';
-$string['notitle'] = 'sen-título';
+$string['coursefiles:view'] = 'Usar o complemento de repositorio de ficheiros do curso';
+$string['emptyfilelist'] = 'Non hai ficheiros que amosar';
+$string['notitle'] = 'sen título';
 $string['pluginname'] = 'Ficheiros legados do curso';
 $string['pluginname_help'] = 'Ficheiros legados do curso';
-$string['privacy:metadata'] = 'O engadido de repositorio de ficheiros legados do curso non almacena ou transmite datos persoais.';
-$string['remember'] = 'Lémbreme';
+$string['privacy:metadata'] = 'O complemento de repositorio de ficheiros legados do curso non garda nin transmite ningún dato persoal.';
+$string['remember'] = 'Lembrarme';

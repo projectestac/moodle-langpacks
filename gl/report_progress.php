@@ -25,6 +25,13 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['activityorder'] = 'Orde das actividades';
+$string['activitysection'] = 'Sección';
+$string['allactivitiesandresources'] = 'Todas as actividades e recursos';
+$string['alphabetical'] = 'Alfabética';
+$string['include'] = 'Incluír';
+$string['no_filter_by_section'] = 'Non filtrar por sección';
+$string['orderincourse'] = 'Orde no curso';
 $string['page-report-progress-index'] = 'Informe de completado da actividade';
 $string['page-report-progress-user'] = 'Informe de completado da actividade do usuario';
 $string['page-report-progress-x'] = 'Calquera informe de completado da actividade';

@@ -39,19 +39,16 @@ $string['createnewcategories_desc'] = 'Als het  &lt;org&gt;&lt;orgunit&gt;  elem
 
 Als er geen categorie met de gewenste naam bestaat, dan zal er een verborgencategorie aangemaakt worden.';
 $string['createnewcourses'] = 'Maak nieuwe (verborgen) cursussen indien niet gevonden in Moodle';
-$string['createnewcourses_desc'] = '<p>De IMS Enterprise aanmeldingsplugin kan nieuwe cursussen maken als die ze vind in de IMS-gegevens en niet in de databank van Moodle en als je de optie ingeschakeld hebt.</p>
-
-<p>Cursussen worden eerst gezocht op hun "IDnummer" - een alfanummeriek veld in de course tabel van Moodle, dat gebruikt kan worden om de cursus te identificeren in een Leerling Informatie Systeem bijvoorbeeld. Als dat niet gevonden wordt, dan wordt de course tabel doorzocht naar de "Korte beschrijving", die in Moodle gebruikt wordt voor het broodkruimelpad enz. (Bijde velden kunnen identiek zijn) Enkel wanneer dat zoeken mislukt, kan de plugin optioneel een nieuwe cursus creëren.</p>
-<p>Alle nieuw gegenereerde cursussen worden VERBORGEN gecreëerd. Dit om te verhinderen dat leerlingen ronddwalen in een lege cursus waarvan de leraar misschien zelfs niet weet dat die bestaat.</p>';
+$string['createnewcourses_desc'] = 'Indien ingeschakeld kan de IMS Enterprise aanmeldingsplugin nieuwe cursussen maken als die ze vind in de IMS-gegevens en niet in de databank van Moodle. Alle nieuw aangemaakte cursussen zijn initieel verborgen.';
 $string['createnewusers'] = 'Maak gebruikersaccounts voor gebruikers die nog niet geregistreerd zijn in Moodle';
 $string['createnewusers_desc'] = 'IMS Enterprise aanmeldingsgegevens beschrijven een set gebruikers. Als deze instelling ingeschakeld wordt, dan kunnen accounts die niet in de databank van Moodle gevonden worden, automatisch aangemaakt worden.
 
 Gebruikers worden eerst gezocht op "idnummer", en dan op Moodle gebruikersnaam. Wachtwoorden worden niet geïmporteerd door de IMS Enterprise plugin. We raden aan om authenticatieplugin te gebruiken om gebruikers te authenticeren.';
 $string['cronfrequency'] = 'Frequentie van verwerken';
 $string['deleteusers'] = 'Verwijder gebruikersaccounts indien gespecifieerd in IMS data';
-$string['deleteusers_desc'] = '<p>Met IMS Enterprise aanmeldingsgegevens kun je het verwijderen van gebruikersaccounts aangeven (als de "recstatus"-vlag op 3 gezet wordt, wat staat voor het verwijderen van een account), als deze instelling aangezet wordt.</p>
+$string['deleteusers_desc'] = 'Indien ingeschakeld kun je met IMS Enterprise aanmeldingsgegevens het verwijderen van gebruikersaccounts aangeven (als de "recstatus"-vlag op 3 gezet wordt, wat staat voor het verwijderen van een account).
 
-<p>Zoals het in Moodle standaard is, wordt de gebruikersrecord niet verwijderd, maar wordt er een vlag gezet om aan te geven dat de account verwijderd is.</p>';
+Zoals het in Moodle standaard is, wordt de gebruikersrecord niet verwijderd, maar wordt er een vlag gezet om aan te geven dat de account verwijderd is.';
 $string['disableenrolmentandremoveallroles'] = 'Aanmeldingen schorsen en rollen verwijderen';
 $string['disableenrolonly'] = 'Aanmelding enkel schorsen';
 $string['doitnow'] = 'Doe nu een IMS Enterprise import';
@@ -81,11 +78,10 @@ $string['processphoto'] = 'Voeg een gebruikersfoto toe aan het profiel';
 $string['processphotowarning'] = 'Waarschuwing: bewerken van afbeeldingen kan je server behoorlijk belasten. Aangeraden wordt om deze optie niet te gebruiken wanneer je grote aantallen leerlingen wil verwerken.';
 $string['removeenrolmentandallroles'] = 'Verwijder aanmelding en rollen';
 $string['restricttarget'] = 'Verwerk alleen datea als volgend doel ie opgegeven';
-$string['restricttarget_desc'] = '<p>Een IMS Enterprise data bestand kan voor meerdere doelen gemaakt worden, bijvoorbeeld verschillende  ELO\'s of verschillende andere systemen binnen een school of universiteit. Het is mogelijk om in het bestand te specifiëren dat de data voor één of meer doelsystemen opgesteld zijn door ze te noemen in &lt;target&gt; tags binnen de &lt;properties&gt; tag.</p>
+$string['restricttarget_desc'] = 'Een IMS Enterprise data bestand kan voor meerdere doelen gemaakt worden, bijvoorbeeld verschillende  ELO\'s of verschillende andere systemen binnen een school of universiteit. Het is mogelijk om in het bestand te specificeren dat de data voor één of meer doelsystemen opgesteld zijn door ze te noemen in &lt;target&gt; tags binnen de &lt;properties&gt; tag.
 
-<p>In de meeste gevallen moet je je geen zorgen hierover maken. Laat de config-instelling leeg en Moodle zal het gegevensbestand verwerken, of er nu een doel is opgegeven of niet.
-Anders geef je de exacte naam op in de &lt;target&gt; tag.
-</p>';
+In het algemeen moet je je geen zorgen hierover maken. Laat de instelling leeg en Moodle zal het gegevensbestand verwerken, of er nu een doel is opgegeven of niet.
+Anders geef je de exacte naam op in de &lt;target&gt; tag.';
 $string['roles'] = 'Rollen';
 $string['settingfullname'] = 'IMS beschrijvingstag voor de volledige naam van de cursus';
 $string['settingfullnamedescription'] = 'De volledige naam is een vereist cursusveld. Je moet de geselecteerde beschrijvings-tag definiëren in je IMS Enterprise-bestand';
@@ -93,12 +89,12 @@ $string['settingshortname'] = 'IMS beschrijvings-tag voor de korte cursusnaam';
 $string['settingshortnamedescription'] = 'De korte naam is een vereist cursusveld, dus je moet de geselecteerde beschrijvingstag definiëren in je IMS Enterprise-bestand';
 $string['settingsummary'] = 'IMS beschrijvingstag voor de cursussamenvatting';
 $string['settingsummarydescription'] = 'Dit is een optioneel veld. Selecteer \'laat dit leeg" als je geen cursussamenvatting wil geven.';
-$string['sourcedidfallback'] = 'Gebruik het \'sourcedid\' als gebruikersid als het \'gebruikersID\'-veld niet gevonden kan worden';
+$string['sourcedidfallback'] = 'Gebruik het \'sourcedid\' als gebruikers-ID als het \'gebruikersID\'-veld niet gevonden kan worden';
 $string['sourcedidfallback_desc'] = 'IN IMS-gegevens stelt het veld  <sourcedid> de ID-code voor voor een persoon zoals gebruikt in het bronsysteem. Het veld <userid> is een apart veld dat de ID-code moet bevatten die de gebruiker nodig heeft om in te loggen. In veel gevallen zullen beide codes gelijk zijn, maar niet altijd.
 
 Sommige leerlinginformatiesystemen kunnen geen veld <userid> leveren. Als dit het geval is, dan moet je deze instelling inschakelen om het veld <sourcedid> te gebruiken als Moodle gebruikersnaam. Als dit niet nodig is, schakel deze instelling dan niet in.';
 $string['truncatecoursecodes'] = 'Verkort cursuscodes tot deze lengte';
-$string['truncatecoursecodes_desc'] = '<p>In sommige situaties wil je misschien de cursuscodes afkorten tot een bepaalde lengte voor je ze verwerkt. Indien je dat wil, geeft je hier het aantal karakters op. Anders laat je dit tekstvak leeg en zal er niet afgekort worden.</p>';
+$string['truncatecoursecodes_desc'] = 'In sommige situaties wil je misschien de cursuscodes afkorten tot een bepaalde lengte voor je ze verwerkt. Indien je dat wil, geeft je hier het aantal karakters op. Anders laat je dit tekstvak leeg en zal er niet afgekort worden.';
 $string['unenrolaction'] = 'Actie bij afmelden';
 $string['unenrolaction_desc'] = 'Actie die moet ondernomen worden wanneer een gebruiker afgemeld wordt van een cursus (enkel toegepast wanneer de afmelding instelling hierboven actief is).';
 $string['updatecourses'] = 'Cursussen aanpassen';
@@ -106,6 +102,6 @@ $string['updatecourses_desc'] = 'Indien ingeschakeld kan de IMS Enterprise aanme
 $string['updateusers'] = 'Gebruikersaccounts met specifieke IMS-gegevens aanpassen';
 $string['updateusers_desc'] = 'Indien ingeschakeld kan IMS aanmeldgegevens wijzigingen uitvoeren aan gebruikersaccounts (als de "recstatus"-vlag op 2 gezet is, wat staat voor een update).';
 $string['usecapitafix'] = 'Zet hier een vinkje als je Capita gebruikt (hun XML-formaat wijkt een klein beetje af)';
-$string['usecapitafix_desc'] = '<p>Het leerlinggegevenssysteem door Capita gemaakt, heeft een kleine fout in zijn XML output. Als je Capita gebruikt, zou je deze optie moeten activeren - anders plaats je geen vinkje.</p>';
+$string['usecapitafix_desc'] = 'Het leerlingengegevenssysteem door Capita gemaakt, heeft een kleine fout in zijn XML output. Als je Capita gebruikt, zou je deze optie moeten activeren - anders plaats je geen vinkje.';
 $string['usersettings'] = 'Opties voor gebruikersgegevens';
 $string['zeroisnotruncation'] = '0 betekent niet verkorten';

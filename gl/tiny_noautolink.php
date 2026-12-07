@@ -31,5 +31,5 @@ $string['helplinktext'] = 'Sen axudante de ligazón automática';
 $string['infoaddsuccess'] = 'Engadida a prevención de ligazóns automáticas.';
 $string['infoemptyselection'] = 'Seleccione un URL e ténteo de novo.';
 $string['inforemovesuccess'] = 'Retirouse a prevención de ligazón automática.';
-$string['pluginname'] = 'Sen ligazón automática «diminuto»';
+$string['pluginname'] = 'Sen ligazón automática';
 $string['privacy:metadata'] = 'O complemento de Sen ligazón automática «diminuto» (tiny_noautolink) non almacena ningún dato persoal.';

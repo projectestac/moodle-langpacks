@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['deletequestion'] = 'Ištrinti pasirinktą klausimą';
 $string['pluginname'] = 'Ištrinti klausimą';
-$string['privacy:metadata'] = 'Ištrinti klausimą klausimų banko papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Klausimų banko papildinys „Ištrinti klausimą“ nesaugo jokių asmeninių duomenų.';

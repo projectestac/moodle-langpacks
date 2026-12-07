@@ -30,4 +30,4 @@ $string['displaycategories_help'] = 'Mostrar la categoría del curso en los elem
 $string['nocourses'] = 'No hay cursos recientes';
 $string['pluginname'] = 'Cursos a los que se ha accedido recientemente';
 $string['privacy:metadata'] = 'El bloque de cursos a los que se ha accedido recientemente no almacena ningún dato personal.';
-$string['recentlyaccessedcourses:myaddinstance'] = 'Añadir un nuevo bloque de Cursos a los que se ha accedido recientemente al Tablero';
+$string['recentlyaccessedcourses:myaddinstance'] = 'Añadir un nuevo bloque de Cursos a los que se ha accedido recientemente al Área personal';

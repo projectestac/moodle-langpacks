@@ -64,7 +64,7 @@ add, student, 21, CF101, 1091115000, 1091215000
 $string['privacy:metadata:enrol_flatfile'] = '„Flat file“ (CSV) registracijos papildinys gali saugoti asmeninius duomenis, susijusius su būsimomis registracijomis, lentelėje enrol_flatfile.';
 $string['privacy:metadata:enrol_flatfile:action'] = 'Nurodyta data numatomas registracijos veiksmas';
 $string['privacy:metadata:enrol_flatfile:courseid'] = 'Kurso ID, su kuriuo susijusi registracija';
-$string['privacy:metadata:enrol_flatfile:roleid'] = 'Vaidmens, kurį reikia priskirti arba nepriskirti, ID';
+$string['privacy:metadata:enrol_flatfile:roleid'] = 'Vaidmens, kurį reikia priskirti arba kurio priskyrimą reikia panaikinti, ID';
 $string['privacy:metadata:enrol_flatfile:timeend'] = 'Laikas, kada baigiasi registracija';
 $string['privacy:metadata:enrol_flatfile:timemodified'] = 'Laikas, kai keičiama registracija';
 $string['privacy:metadata:enrol_flatfile:timestart'] = 'Laikas, kada prasideda registracija';

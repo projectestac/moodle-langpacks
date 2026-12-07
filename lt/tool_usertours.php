@@ -34,7 +34,7 @@ $string['backdrop_help'] = 'Galima naudoti foną paryškinti puslapio dalį, kur
 Pastaba: fonai yra nesuderinami su kai kuriomis puslapio dalimis, pavyzdžiui, naršymo juosta.';
 $string['below'] = 'Apačioje';
 $string['block'] = 'Blokas';
-$string['block_named'] = 'Blokas pavadintas \'{$a}\'';
+$string['block_named'] = 'Blokas pavadintas „{$a}“';
 $string['cachedef_stepdata'] = 'Naudotojų turo žingsnių sąrašas';
 $string['cachedef_tourdata'] = 'Sąrašas įgalintų naudotojo turų informacijos, kuri yra teikiama kiekviename puslapyje.';
 $string['confirmstepremovalquestion'] = 'Ar Jūs tikrai norite pašalinti šį žingsnį?';
@@ -43,7 +43,7 @@ $string['confirmtourremovalquestion'] = 'Ar Jūs tikrai norite pašalinti šį t
 $string['confirmtourremovaltitle'] = 'Patvirtinti turo pašalinimą';
 $string['content'] = 'Turinys';
 $string['content_heading'] = 'Turinys';
-$string['content_help'] = 'Jei reikia, veiksmą aprašantis turinys gali būti pridėtas kaip paprastas tekstas, įtrauktas į kelių kalbų žymas (skirtas naudoti su kelių kalbų turinio filtru).';
+$string['content_help'] = 'Jei reikia, veiksmą aprašantis turinys gali būti pridėtas kaip paprastas tekstas, įtrauktas į kelių kalbų žymes (skirtas naudoti su kelių kalbų turinio filtru).';
 $string['content_type'] = 'Turinio tipas';
 $string['content_type_help'] = '* Rankinis – turinys įvedamas naudojant teksto rengyklę
 * Kalbos eilutės ID – formato eilutės identifikatorius,komponentas (be tarpų po kablelio)';
@@ -56,29 +56,29 @@ $string['delay_help'] = 'Pasirinktinai galima nurodyti parinkti uždelsimą prie
 
 Šis uždelsimas yra milisekundėmis.';
 $string['description'] = 'Aprašymas';
-$string['description_help'] = 'Jei reikia, kelionės turas gali būti pridėtas kaip paprastas tekstas, įtrauktas į kelių kalbų žymas (naudoti su kelių kalbų turinio filtru).
+$string['description_help'] = 'Jei reikia, turo aprašymas gali būti pridėtas kaip paprastas tekstas, įtrauktas į kelių kalbų žymes (naudoti su kelių kalbų turinio filtru).
 
 Arba kalbos eilutės ID gali būti įvestas į formato identifikatorių,komponentą (be skliaustų ar tarpų po kablelio).';
 $string['displaystepnumbers'] = 'Rodyti žingsnių numerius';
-$string['displaystepnumbers_help'] = 'Ar rodyti žingsnių skaičių, pvz. 1/4, 2/4 ir tt. naudotojo turo trukmei nurodyti.';
+$string['displaystepnumbers_help'] = 'Ar rodyti žingsnių numerius, pvz., 1/4, 2/4 ir t. t., kad būtų matyti naudotojo turo ilgis.';
 $string['done'] = 'Atlikta';
 $string['duplicatetour'] = 'Pasikartojantis turas';
 $string['duplicatetour_name'] = '{$a} (kopija)';
-$string['editstep'] = 'Redaguojamas "{$a}"';
+$string['editstep'] = 'Redaguojamas „{$a}“';
 $string['enabled'] = 'Įjungta';
 $string['endonesteptour'] = 'Supratau';
 $string['endtour'] = 'Turo pabaiga';
-$string['endtourlabel'] = 'Turo pabaigos mygtuko etiketė';
-$string['endtourlabel_help'] = 'Pasirinktinai galite nurodyti pasirinktinę turo pabaigos mygtuko etiketę. Numatytoji etiketė yra „Supratau“, jei tai yra vienas žingsnis, o „Baigti turą“ – kelių etapų turams.
+$string['endtourlabel'] = 'Turo pabaigos mygtuko žyma';
+$string['endtourlabel_help'] = 'Pasirinktinai galite nurodyti pasirinktinę turo pabaigos mygtuko žymą. Numatytoji žyma yra „Supratau“, jei tai yra vienas žingsnis, o „Baigti turą“ – kelių etapų turams.
 
 Arba kalbos eilutės ID gali būti įvestas į formato identifikatorių,komponentą (be skliaustų ar tarpų po kablelio).';
 $string['event_step_shown'] = 'Parodytas žingsnis';
 $string['event_tour_ended'] = 'Turas baigėsi';
-$string['event_tour_reset'] = 'Turo atstatymas';
+$string['event_tour_reset'] = 'Turo nustatymas iš naujo';
 $string['event_tour_started'] = 'Turas pradedamas';
 $string['exporttour'] = 'Turo eksportavimas';
 $string['filter_accessdate'] = 'Prieigos data';
-$string['filter_accessdate_enabled'] = 'Įgalinti prieigos datai filtrą';
+$string['filter_accessdate_enabled'] = 'Įjungti prieigos datai filtrą';
 $string['filter_accessdate_enabled_help'] = 'Rodyti turą tik naujiems naudotojams arba naudotojams, kurie neseniai prisijungė prie svetainės.';
 $string['filter_category'] = 'Kategorija';
 $string['filter_category_help'] = 'Rodyti turą puslapyje, kuris susietas su pasirinktos kategorijos kursu.';
@@ -93,8 +93,8 @@ $string['filter_date_first_login'] = 'Pirmoji naudotojo prieigos data';
 $string['filter_date_last_login'] = 'Paskutinė naudotojo prieigos data';
 $string['filter_header'] = 'Turo filtrai';
 $string['filter_help'] = 'Pasirinkite sąlygas, kuriomis bus rodomas turas. Visų filtrų sąlygos turi būti išpildytos turui, kuris bus rodomas naudotojui.';
-$string['filter_role'] = 'Rolė';
-$string['filter_role_help'] = 'Turas gali būti apribotas naudotojams su pasirinktais vaidmenimis turinyje, kuriame turas bus rodomas. Pavyzdžiui, apribojant "Mano pagrindinis" turą naudotojams su besimokančiojo vaidmeniu neveiks, jei naudotojai turi besimokančiojo vaidmenį kurse (kaip dažnai būna). "Mano pagrindinis" turas gali būti ribojamas tik naudotojams su sistemos vaidmeniu.';
+$string['filter_role'] = 'Vaidmuo';
+$string['filter_role_help'] = 'Turas gali būti apribotas naudotojams su pasirinktais vaidmenimis turinyje, kuriame turas bus rodomas. Pavyzdžiui, apribojant „Mano pagrindinis“ turą naudotojams su besimokančiojo vaidmeniu neveiks, jei naudotojai turi besimokančiojo vaidmenį kurse (kaip dažnai būna). „Mano pagrindinis“ turas gali būti ribojamas tik naudotojams su sistemos vaidmeniu.';
 $string['filter_theme'] = 'Tema';
 $string['filter_theme_help'] = 'Rodyti turą, kai naudotojas naudoja vieną iš pasirinktų temų.';
 $string['importtour'] = 'Turo importavimas';
@@ -107,7 +107,7 @@ $string['movestepup'] = 'Perkelti žingsnį';
 $string['movetourdown'] = 'Perkelti turą žemyn';
 $string['movetourup'] = 'Perkelti turą aukštyn';
 $string['name'] = 'Pavadinimas';
-$string['name_help'] = 'Jei reikia, turo pavadinimas gali būti pridėtas kaip paprastas tekstas, įtrauktas į kelių kalbų žymas (skirtas naudoti su kelių kalbų turinio filtru).
+$string['name_help'] = 'Jei reikia, turo pavadinimas gali būti pridėtas kaip paprastas tekstas, įtrauktas į kelių kalbų žymes (skirtas naudoti su kelių kalbų turinio filtru).
 
 Arba kalbos eilutės ID gali būti įvestas į formato identifikatorių,komponentą (be skliaustų ar tarpų po kablelio).';
 $string['newstep'] = 'Naujas žingsnis';
@@ -129,7 +129,7 @@ Pavyzdžiui, kelios reikšmės yra:
 * /mod/forum/view.php% - atitinka diskusijų sąrašą
 * /user/profile.php% - atitinka naudotojo profilio puslapį
 
-Jei norite, kad būtų rodomas turas svetainės pagrindiniame puslapyje, galima naudoti reikšmę: "FRONTPAGE".';
+Jei norite, kad būtų rodomas turas svetainės pagrindiniame puslapyje, galima naudoti reikšmę: „FRONTPAGE“.';
 $string['pausetour'] = 'Pauzė';
 $string['placement'] = 'Įterpimo vieta';
 $string['placement_help'] = 'Žingsnis gali būti patalpintas viršuje, apačioje, kairėje arba dešinėje tikslo. Viršuje arba apačioje yra rekomenduojama, nes geriau yra pritaikomas mobiliųjų ekrane.
@@ -142,7 +142,7 @@ $string['privacy:request:preference:completed'] = 'Paskutinį kartą naudotojo t
 $string['privacy:request:preference:requested'] = 'Paskutinį kartą paprašėte naudotojo turo „{$a->name}“ {$a->time}';
 $string['reflex'] = 'Tęsti spustelėjimu';
 $string['reflex_help'] = 'Pereinama prie kito veiksmo, kai spustelimas tikslas.';
-$string['resettouronpage'] = 'Atstatyti naudotojo turą šiame puslapyje';
+$string['resettouronpage'] = 'Iš naujo nustatyti naudotojo turą šiame puslapyje';
 $string['resumetour'] = 'Tęsti';
 $string['right'] = 'Dešinėje';
 $string['select_block'] = 'Pasirinkti bloką';
@@ -169,13 +169,13 @@ $string['targettype_help'] = 'Kiekvienas žingsnis yra susietas su puslapio dali
 * CSS parinkiklis- skirtas tiksliai apibrėžti tikslinę sritį naudojant CSS
 * Ekrano puslapio viduryje - žingsniui, kurio nereikia susieti su konkrečia puslapio dalimi';
 $string['title'] = 'Antraštė';
-$string['title_help'] = 'Žingsnio pavadinimas gali būti pridedamas kaip paprastas tekstas, pridedant daugiakalbystės žymę (naudojant kelių kalbų turinio filtrą), jeigu reikia.
+$string['title_help'] = 'Žingsnio antraštė gali būti pridedama kaip paprastas tekstas, pridedant daugiakalbystės žymę (naudojant kelių kalbų turinio filtrą), jeigu reikia.
 
 Arba kalbos eilutės ID gali būti įrašytas tokiu formatu: kintamasis,komponentas (be skliaustų ar tarpo po kablelio).';
 $string['tour1_content_addingblocks'] = 'Gerai pagalvokite apie bet kokių blokų įtraukimą į puslapius. Blokai nerodomi Moodle mobiliojoje programėlėje, todėl paprastai paprastai geriau įsitikinkti, kad svetainė veikia gerai be jokių blokų.';
 $string['tour1_content_blockregion'] = 'Čia vis dar yra blokų sritis. Rekomenduojame visiškai pašalinti Naršymo ir Valdymo blokus, nes jų visos funkcijos Boost temoje yra kitur.';
 $string['tour1_content_customisation'] = 'Norėdami tinkinti savo svetainės išvaizdą ir svetainės pagrindinį puslapį, naudokite šios antraštės kampe esantį nustatymų meniu. Pabandykite įjungti redagavimą dabar.';
-$string['tour1_content_end'] = 'Tai naudotojo turo pabaiga. Jis nebus rodomas vėl, nebent iš naujo jį atstatysite naudojant nuorodą apačioje. Kaip administratorius, taip pat galite sukurti savo turus kaip šis!';
+$string['tour1_content_end'] = 'Tai naudotojo turo pabaiga. Jis nebus rodomas vėl, nebent jį nustatysite iš naujo naudodami nuorodą poraštėje. Kaip administratorius, taip pat galite sukurti savo turus kaip šis!';
 $string['tour1_content_navigation'] = 'Pagrindinis meniu dabar yra šiame išskleidžiamajame meniu. Turinys atnaujinamas priklausomai nuo to, kur esate svetainėje. Viršuje mygtuką naudokite paslėpti arba rodyti meniu.';
 $string['tour1_content_welcome'] = 'Sveiki, čia Boost tema. Jei atnaujinote ankstesnę versiją, galite peržiūrėti keletą skirtumų, parodančių kas atrodo šiek tiek kitaip šioje temoje.';
 $string['tour1_title_addingblocks'] = 'Įtraukiami blokai';
@@ -184,10 +184,10 @@ $string['tour1_title_customisation'] = 'Pritaikymas';
 $string['tour1_title_end'] = 'Turo pabaiga';
 $string['tour1_title_navigation'] = 'Naršymas';
 $string['tour1_title_welcome'] = 'Sveiki';
-$string['tour2_content_addblock'] = 'Jei įjungsite redagavimą, galite pridėti blokų iš navigacijos meniu. Tačiau gerai pagalvokite apie bet kokių blokų įtraukimą į savo puslapius. Blokai Moodle programėlėje nerodomi, todėl norint užtikrinti naudotojo vartotojo patirtį, geriau įsitikinti, kad kursas veikia gerai be jokių blokų.';
+$string['tour2_content_addblock'] = 'Jei įjungsite redagavimą, galite pridėti blokų iš navigacijos meniu. Tačiau gerai pagalvokite apie bet kokių blokų įtraukimą į savo puslapius. Blokai Moodle programėlėje nerodomi, todėl norint užtikrinti geriausią naudotojo patirtį, geriau įsitikinti, kad kursas veikia gerai be jokių blokų.';
 $string['tour2_content_addingblocks'] = 'Naudodami šį mygtuką galite pridėti blokų prie šio puslapio. Tačiau gerai pagalvokite dėl blokų įtraukimo. Blokai Moodle programėlėje nerodomi, todėl norint užtikrinti geriausią naudotojo patirtį, geriau įsitikinti, kad kursas veikia gerai be jokių blokų.';
 $string['tour2_content_customisation'] = 'Norėdami pakeisti bet kokius kurso nustatymus, naudokite nustatymų meniu, esantį antraštės kampe. Panašų nustatymų meniu taip pat rasite pagrindiniame puslapyje kiekvienai veiklai. Pabandykite įjungti redagavimą dešinėje dabar.';
-$string['tour2_content_end'] = 'Tai naudotojo turo pabaiga. Jis nebus rodomas vėl, nebent iš naujo jį atstatysite naudojant nuorodą apačioje. Administratorius gali sukurti papildomus turus šiai svetainei, jei reikia.';
+$string['tour2_content_end'] = 'Tai naudotojo turo pabaiga. Jis nebus rodomas vėl, nebent iš naujo jį nustatysite iš naujo naudodami nuorodą apačioje. Administratorius gali sukurti papildomus turus šiai svetainei, jei reikia.';
 $string['tour2_content_navigation'] = 'Naršymas dabar yra per šį išskleidžiamąjį meniu. Viršuje mygtuką naudokite paslėpti arba rodyti jį. Jūs matysite čia kurso dalių nuorodas.';
 $string['tour2_content_opendrawer'] = 'Bandykite atidaryti išskleidžiamąjį meniu dabar.';
 $string['tour2_content_participants'] = 'Čia yra dalyvių peržiūra. Taip pat čia galima pridėti arba pašalinti besimokančiuosius.';
@@ -200,8 +200,8 @@ $string['tour2_title_navigation'] = 'Naršymas';
 $string['tour2_title_opendrawer'] = 'Atidaryti išskleidžiamąjį meniu';
 $string['tour2_title_participants'] = 'Kurso dalyviai';
 $string['tour2_title_welcome'] = 'Sveiki';
-$string['tour3_content_dashboard'] = 'Jūsų naujajame "Mano pagrindinis" puslapyje yra daug funkcijų, kurios padės lengvai pasiekti Jums svarbiausią informaciją.';
-$string['tour3_content_displayoptions'] = 'Kursai gali būti rūšiuojami pagal kursų pavadinimą, trumpąjį pavadinimą arba paskutinę prieigos datą.
+$string['tour3_content_dashboard'] = 'Jūsų naujajame „Mano pagrindinis“ puslapyje yra daug funkcijų, kurios padės lengvai pasiekti Jums svarbiausią informaciją.';
+$string['tour3_content_displayoptions'] = 'Kursai gali būti rikiuojami pagal kursų pavadinimą, trumpąjį pavadinimą arba paskutinę prieigos datą.
 
 Taip pat galite pasirinkti rodyti kursus sąraše su santraukos informacija arba numatytuoju „kortelės“ vaizdu.';
 $string['tour3_content_overview'] = 'Kursų apžvalgos blokas rodo visus kursus, kuriuose esate užsiregistravęs.
@@ -250,9 +250,9 @@ $string['tour_activityinfo_course_student_content'] = 'Kurso puslapyje rodomos v
 $string['tour_activityinfo_course_student_title'] = 'Nauja: informacija apie veiklą';
 $string['tour_activityinfo_course_teacher_content'] = 'Nauji kurso parametrai „Rodyti baigimo sąlygas“ ir „Rodyti veiklos datas“ leidžia nustatyti ar kurso puslapyje besimokantiesiems bus rodomos, jei nustatytos, veiklos užbaigimo sąlygos ir/arba datos.';
 $string['tour_activityinfo_course_teacher_title'] = 'Nauja: informacija apie veiklą';
-$string['tour_final_step_content'] = 'Tai naudotojo turo pabaiga. Jis nebus rodomas vėl, nebent iš naujo jį atstatysite naudojant nuorodą puslapio apačioje.';
+$string['tour_final_step_content'] = 'Tai naudotojo turo pabaiga. Jis nebus rodomas vėl, nebent iš naujo jį nustatysite iš naujo naudodami nuorodą puslapio apačioje.';
 $string['tour_final_step_title'] = 'Turo pabaiga';
-$string['tour_gradebook_action_content'] = '<div class="text-center">@@PIXICON::tour/tour_grader_report_action_menu::tool_usertours@@</div> Rūšiuokite stulpelius ir pasirinkite, kuriuos iš jų rodyti. Redagavimo režimu naudokite šį spartųjį klavišą norėdami pasiekti dažnai atliekamas užduotis, susijusias su vertinimo elementų peržiūra ir redagavimu.';
+$string['tour_gradebook_action_content'] = '<div class="text-center">@@PIXICON::tour/tour_grader_report_action_menu::tool_usertours@@</div> Rikiuokite stulpelius ir pasirinkite, kuriuos iš jų rodyti. Redagavimo režimu naudokite šį spartųjį klavišą norėdami pasiekti dažnai atliekamas užduotis, susijusias su vertinimo elementų peržiūra ir redagavimu.';
 $string['tour_gradebook_action_title'] = 'Greitos nuorodos į veiksmus';
 $string['tour_gradebook_filter_content'] = '<div class="text-center">@@PIXICON::tour/tour_grader_report_initials::tool_usertours@@</div>Filtruoti besimokančiuosius pagal jų vardo arba pavardės inicialus.';
 $string['tour_gradebook_filter_title'] = 'Filtruoti pagal pavadinimą';
@@ -289,4 +289,4 @@ $string['tours'] = 'Turai';
 $string['usertours'] = 'Naudotojų turai';
 $string['usertours:managetours'] = 'Kurti, redaguoti ir pašalinti naudotojų turus';
 $string['viewtour_edit'] = 'Jūs galite <a href="{$a->editlink}"> keisti numatytuosius parametrus </a> ir <a href="{$a->resetlink}"> įgalinti vėl rodyti turą  </a> visiems naudotojams.';
-$string['viewtour_info'] = 'Tai yra \'{$a->tourname}\' turas. Jis taikomas keliui \'{$a->path}\'.';
+$string['viewtour_info'] = 'Tai yra „{$a->tourname}“ turas. Jis taikomas keliui „{$a->path}“.';

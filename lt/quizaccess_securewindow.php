@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'JavaScript saugumo priėjimo taisyklė';
 $string['popupwithjavascriptsupport'] = 'Viso ekrano iššokantis langas su JavaScript saugumu';
-$string['privacy:metadata'] = '„JavaScript“ saugos testo prieigos taisyklės papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = '„JavaScript“ saugumo testo prieigos taisyklės papildinys nesaugo jokių asmeninių duomenų.';

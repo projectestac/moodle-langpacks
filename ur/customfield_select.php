@@ -1,0 +1,34 @@
+<?php
+// This file is part of Moodle - https://moodle.org/
+//
+// Moodle is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// Moodle is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
+
+/**
+ * Strings for component 'customfield_select', language 'ur', version '4.5'.
+ *
+ * @package     customfield_select
+ * @category    string
+ * @copyright   1999 Martin Dougiamas and contributors
+ * @license     https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
+
+defined('MOODLE_INTERNAL') || die();
+
+$string['errordefaultvaluenotinlist'] = 'ڈیفالٹ قدر اوپر دی گئی فہرست میں سے ایک آپشن ہونی چاہیے۔';
+$string['errornotenoughoptions'] = 'براہ کرم کم از کم دو اختیارات فراہم کریں، ہر ایک نئی لائن پر۔';
+$string['invalidoption'] = 'غلط آپشن منتخب کیا گیا۔';
+$string['menuoptions'] = 'مینو کے اختیارات (ایک لائن فی لائن)';
+$string['pluginname'] = 'ڈراپ ڈاؤن مینو';
+$string['privacy:metadata'] = 'ڈراپ ڈاؤن مینو فیلڈ ٹائپ پلگ ان کوئی ذاتی ڈیٹا محفوظ نہیں کرتا ہے۔ یہ بنیادی طور پر بیان کردہ میزیں استعمال کرتا ہے۔';
+$string['specificsettings'] = 'ڈراپ ڈاؤن مینو فیلڈ کی ترتیبات';

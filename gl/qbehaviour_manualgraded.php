@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Cualificado manualmente';
-$string['privacy:metadata'] = 'O engadido de comportamento de preguntas cualificadas manualmente non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de comportamento de preguntas cualificadas manualmente non almacena ningún dato persoal.';

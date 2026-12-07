@@ -95,11 +95,11 @@ $string['size'] = 'Kurso dydis';
 $string['smallfiles'] = 'Maži failai';
 $string['step_example'] = 'Žingsnio pavyzdys:';
 $string['targetcourse'] = 'Bandymo tikslinis kursas';
-$string['testplanexplanation'] = 'Šis įrankis sukuria JMeter bandymo plano failą kartu su vartotojo kredencialų failu.
+$string['testplanexplanation'] = 'Šis įrankis sukuria JMeter bandymo plano failą kartu su naudotojo kredencialų failu.
 
 Šis testavimo planas sukurtas veikti kartu su {$a}, kuris palengvina bandymo plano vykdymą konkrečioje Moodle aplinkoje, renka informaciją apie vykdymus ir palygina rezultatus, todėl turėsite jį atsisiųsti ir naudoti test_runner.sh scenarijų arba vadovaukitės diegimo ir naudojimo instrukcijomis.
 
-Jūs turite nustatyti slaptažodį kurso vartotojams config.php (pvz., $CFG->tool_generator_users_password = \'moodle\';). Šiam slaptažodžiui nėra numatytos reikšmės, kad būtų išvengta netyčinio įrankio naudojimo. Slaptažodžių atnaujinimo parinktį turite naudoti tuo atveju, jei kurso naudotojai turi kitus slaptažodžius arba juos sugeneravo tool_generator, bet nenustačius $CFG->tool_generator_users_password reikšmės.
+Jūs turite nustatyti slaptažodį kurso naudotojams config.php (pvz., $CFG->tool_generator_users_password = \'moodle\';). Šiam slaptažodžiui nėra numatytos reikšmės, kad būtų išvengta netyčinio įrankio naudojimo. Slaptažodžių atnaujinimo parinktį turite naudoti tuo atveju, jei kurso naudotojai turi kitus slaptažodžius arba juos sugeneravo tool_generator, bet nenustačius $CFG->tool_generator_users_password reikšmės.
 
 Tai yra tool_generator dalis, todėl gerai veikia su kursų generuojamais kursais ir svetainių generatoriais, taip pat gali būti naudojamas su bet kokiu kursu, kuriame yra:
 
@@ -120,7 +120,7 @@ $string['testscenario'] = 'Kurti testavimo scenarijus';
 $string['testscenario_description'] = 'Kuriant testavimo scenarijus naudojama ribota funkcijų failų sintaksė, kad būtų sukurti visi elementai, reikalingi rankiniam testui atlikti.';
 $string['testscenario_errorparsing'] = 'Klaida analizuojant funkcijų failą: {$a}';
 $string['testscenario_file'] = 'Funkcijų failas';
-$string['testscenario_filedesc'] = 'Įkeliamuose funkcijų failuose gali būti tik scenarijai su core_data_generator etapais arba kai kuriais konkrečiais etapais, kuriems nereikia selenium. Visi scenarijai bus vykdomi iš karto, išskyrus pažymėtus žyma @cleanup.';
+$string['testscenario_filedesc'] = 'Įkeliamuose funkcijų failuose gali būti tik scenarijai su core_data_generator etapais arba kai kuriais konkrečiais etapais, kuriems nereikia selenium. Visi scenarijai bus vykdomi iš karto, išskyrus pažymėtus žyme @cleanup.';
 $string['testscenario_filedesc_list'] = 'Tai etapų, kuriuos galima naudoti testavimo scenarijaus funkcijų faile, sąrašas:';
 $string['testscenario_invalidfile'] = 'Failo formatas negalioja arba jame yra netinkamų žingsnių.';
 $string['testscenario_invalidstep'] = 'Nežinomas veiksmas. Testavimo scenarijų kūrimas priima tik generatoriaus žingsnius.';

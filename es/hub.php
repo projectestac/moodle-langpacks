@@ -99,7 +99,7 @@ $string['nohubselected'] = 'No hub seleccionado';
 $string['none'] = 'No';
 $string['operation'] = 'Acciones';
 $string['participantnumberaverage'] = 'Número promedio de participantes ({$a})';
-$string['pluginusagedata'] = 'Datos de uso de plugin recopilados desde: <a href="{$a->overview}">Vista general de extensiones</a>, <a href="{$a->activities}">Gestionar actividades</a>, y <a href="{$a->blocks}">Gestionar bloques</a>';
+$string['pluginusagedata'] = 'Datos de uso de extensiones recopilados desde: <a href="{$a->overview}">Vista general de extensiones</a>, <a href="{$a->activities}">Gestionar actividades</a> y <a href="{$a->blocks}">Gestionar bloques</a>';
 $string['policyagreed'] = 'Aviso de privacidad y acuerdo con el tratamiento de datos';
 $string['policyagreeddesc'] = 'Estoy de acuerdo con el <a href="{$a}" target="_blank">Aviso de privacidad y el acuerdo de tratamiento de datos</a>';
 $string['postaladdress'] = 'Dirección postal';
@@ -115,11 +115,11 @@ $string['registeredsites'] = 'Sitios registrados';
 $string['registereduserdevices'] = 'Número de usuarios con dispositivos móviles registrados ({$a})';
 $string['registerwithmoodleorg'] = 'Registre su sitio';
 $string['registerwithmoodleorgcomplete'] = 'Completar el registro de su sitio';
-$string['registerwithmoodleorginfo'] = 'Registrar su sitio supone el envío periódico de <a href="{$a->moreinformation}" class="focus-expand">estadísticas anonimizadas del sitio</a> a Moodle HQ. Esto nos ayuda a obtener información sobre cómo usan Moodle y a tomar decisiones sobre nuevas características y plugins.
+$string['registerwithmoodleorginfo'] = 'Registrar su sitio implica enviar periódicamente <a href="{$a->moreinformation}" class="focus-expand">estadísticas anonimizadas del sitio</a> a Moodle HQ. Esto nos ayuda a obtener información sobre cómo utiliza Moodle y a tomar decisiones sobre nuevas funciones y extensiones.
 
-Además, esto le permite:
+Además, le permite:
 
-*  Estar al día sobre noticias importantes, como alertas de seguridad y nuevas versiones de Moodle.
+* Estar al día con actualizaciones importantes, como alertas de seguridad y nuevas versiones disponibles.
 * Activar notificaciones push móviles para la <a href="{$a->moodleapp}">App de Moodle</a>.
 * Aumentar la visibilidad de su sitio incluyéndolo en la lista de sitios Moodle registrados en su país (opcional).';
 $string['registerwithmoodleorginfoapp'] = 'Acerca de la aplicación Moodle';

@@ -28,7 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['fallbackaudio'] = 'Garso nuoroda';
 $string['fallbackvideo'] = 'Vaizdo nuoroda';
 $string['filtername'] = 'Multimedijos papildiniai';
-$string['linktomedia'] = 'Daugialypės terpės papildinių filtras tekste suranda nuorodą, nukreipiančią į daugialypės terpės šaltinį, ir pakeičia nuorodą atitinkamu daugialypės terpės grotuvo kodu, kuris gali atkurti šaltinį. Jis taip pat pakeičia &lt;video&gt; ir &lt;audio&gt; žymas su pasirinktais vaizdo ir garso grotuvais.
+$string['linktomedia'] = 'Daugialypės terpės papildinių filtras tekste suranda nuorodą, nukreipiančią į daugialypės terpės išteklių, ir pakeičia nuorodą atitinkamu daugialypės terpės grotuvo kodu, kuris gali atkurti išteklių. Jis taip pat pakeičia &lt;video&gt; ir &lt;audio&gt; žymes su pasirinktais vaizdo ir garso grotuvais.
 
 <a href="{$a}">Tvarkyti medijos leistuvus</a>';
 $string['privacy:metadata'] = 'Multimedijos papildinių papildinys nesaugo jokių asmeninių duomenų.';

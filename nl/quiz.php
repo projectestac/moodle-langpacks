@@ -39,9 +39,9 @@ $string['addarandomselectedquestion'] = 'Voeg een willekeurig gekozen vraag toe.
 $string['addasection'] = 'een nieuwe sectiekop';
 $string['adddescriptionlabel'] = 'Een beschrijving/label toevoegen';
 $string['addingquestion'] = 'Vraag toevoegen';
-$string['addingquestions'] = '<p>Aan deze kant van de pagina kun je je vragenlijst beheren. De vragen worden bewaard per categorie om je te helpen ze te ordenen. Ze kunnen gebruikt worden in elke test van je cursus of zelfs in andere cursussen als je ze wil \'publiceren\'.</p><p>
-Pas wanneer je een categorie gekozen of gemaakt hebt, kun je vragen maken of bewerken.
-Je kunt gelijk welke van die vragen selecteren om ze toe te voegen aan je test aan de andere kant van deze pagina.<p>';
+$string['addingquestions'] = '<p>Aan deze kant van de pagina kun je je vragenlijst beheren. De vragen worden bewaard per categorie om je te helpen ze te ordenen. Ze kunnen gebruikt worden in elke test van je cursus of zelfs in andere cursussen als je ze wil \'publiceren\'.</p>
+<p>Pas wanneer je een categorie gekozen of gemaakt hebt, kun je vragen maken of bewerken.
+Je kunt gelijk welke van die vragen selecteren om ze toe te voegen aan je test aan de andere kant van deze pagina.</p>';
 $string['addmoreoverallfeedbacks'] = 'Voeg {no} feedbackvelden toe';
 $string['addnewgroupoverride'] = 'Voeg overschrijving groep toe';
 $string['addnewpagesafterselected'] = 'Nieuwe pagina\'s toevoegen na geselecteerde vragen';
@@ -183,8 +183,8 @@ $string['closebeforeopen'] = 'De sluittijd moet na de openingstijd liggen.';
 $string['closed'] = 'Gesloten';
 $string['closepreview'] = 'Sluit voorbeeld';
 $string['closereview'] = 'Sluit nalezen';
-$string['comment'] = 'Commentaar';
-$string['commentorgrade'] = 'Geef commentaar of verander cijfer';
+$string['comment'] = 'Opmerking';
+$string['commentorgrade'] = 'Geef opmerking of verander cijfer';
 $string['comments'] = 'Commentaren';
 $string['completedon'] = 'Voltooid';
 $string['completionattemptsexhausted'] = 'Slaagcijfer of alle beschikbare voltooide pogingen';
@@ -271,10 +271,10 @@ $string['defaultgrade'] = 'Standaardbeoordeling vraag';
 $string['defaultinfo'] = 'De standaardcategorie voor vragen.';
 $string['delay1'] = 'Tijdsverschil tussen eerste en tweede poging';
 $string['delay1st2nd'] = 'Verplichte wachttijd tussen 1ste en 2de poging';
-$string['delay1st2nd_help'] = '<p>Als je hier een tijd instelt, dan zal de leerling die bepaalde tijd moeten wachten voor hij een tweede poging voor deze test kan doen.</p>';
+$string['delay1st2nd_help'] = 'Indien ingeschakeld zal de leerling die bepaalde tijd moeten wachten voor hij een tweede poging voor deze test kan doen.';
 $string['delay2'] = 'Tijdsverschil tussen volgende pogingen';
 $string['delaylater'] = 'Verplichtte wachttijd tussen latere pogingen';
-$string['delaylater_help'] = '<p>Als je hier een tijd instelt, zullen leerlingen deze tijd moeten wachten voor alle pogingen die ze willen doen, volgend op de tweede poging.</p>';
+$string['delaylater_help'] = 'Indien ingeschakeld zal een leerling deze bepaalde tijd moeten wachten voor te test een derde keer en alle volgende pogingen gestart kunnen worden.';
 $string['deleteattemptcheck'] = 'Ben je er zeker van dat je deze pogingen wil verwijderen?';
 $string['deleteselected'] = 'Selectie verwijderen';
 $string['deletingquestionattempts'] = 'Testpogingen aan het verwijderen';
@@ -288,10 +288,7 @@ $string['dragtoafter'] = 'Na {$a}';
 $string['dragtostart'] = 'Naar start';
 $string['duplicateresponse'] = 'De inzending werd genegeerd omdat je eerder al een gelijkaardig antwoord gaf.';
 $string['eachattemptbuildsonthelast'] = 'Elke poging bouwt voort op de vorige';
-$string['eachattemptbuildsonthelast_help'] = '<p>Als meerdere pogingen toegestaan worden en deze instelling wordt op <b>ja</b> gezet, dan zal elke nieuwe poging
-de resultaten van de vorige poging bevatten. Dit maakt het mogelijk een begonnen test later te voltooien.</p>
-
-<p>Om bij elke poging een lege test te tonen, kies je <b>Nee</b> voor deze instelling.</p>';
+$string['eachattemptbuildsonthelast_help'] = 'Als meerdere pogingen zijn toegestaan en deze instelling is ingeschakeld, worden bij elke nieuwe poging de resultaten van de vorige poging meegenomen. Hierdoor kan een test in meerdere pogingen worden afgerond.';
 $string['edit_slotdisplaynumber_hint'] = 'Bewerk vraagnummer (max. 16 tekens)';
 $string['edit_slotdisplaynumber_label'] = 'Nieuwe waarde voor {$a}';
 $string['editcategories'] = 'Bewerk de categorieën';
@@ -436,7 +433,7 @@ $string['fractionsaddwrong'] = 'De positieve cijfers die je hebt gekozen tellen 
 <br />In plaats daarvan tellen ze op tot {$a}%
 <br />Wil je terug gaan en deze vraag verbeteren?';
 $string['fractionsnomax'] = 'Eén van de antwoorden moet 100% zijn, zodat het mogelijk is
-<br />om een vol punt voor deze vraag te krijgen.
+<br />om allel punten voor deze vraag te krijgen.
 <br />Wil je terug gaan en deze vraag verbeteren?';
 $string['fromfile'] = 'uit bestand:';
 $string['functiondisabledbysecuremode'] = 'Die functie is momenteel uitgeschakeld';
@@ -612,8 +609,7 @@ $string['neverallononepage'] = 'Nooit, alle vragen op één pagina';
 $string['newattemptfail'] = 'Fout: kon geen nieuwe poging voor de test starten';
 $string['newcategory'] = 'Nieuwe categorie';
 $string['newpage'] = 'Nieuwe pagina';
-$string['newpage_help'] = '<p>Voor langere testen is het een goed idee om deze te verdelen over verschillende pagina\'s door het aantal vragen per pagina te beperken. Wanneer je vragen aan de test toevoegt, worden de paginascheidingen automatisch ingevoegd, afhankelijk van de instelling die je hier gemaakt hebt. Je kunt de paginascheidingen later ook met de hand verplaatsen op de pagina voor het bewerken van de test.
-</p>';
+$string['newpage_help'] = 'Voor langere testen is het een goed idee om deze te verdelen over verschillende pagina\'s door het aantal vragen per pagina te beperken. Wanneer je vragen aan de test toevoegt, worden de paginascheidingen automatisch ingevoegd, afhankelijk van de instelling die je hier gemaakt hebt. Je kunt de paginascheidingen later ook met de hand verplaatsen op de pagina voor het bewerken van de test.';
 $string['newpageevery'] = 'Start automatisch een nieuwe pagina';
 $string['newsectionheading'] = 'Nieuwe kop';
 $string['noanswers'] = 'Er zijn geen antwoorden geselecteerd!';
@@ -622,7 +618,7 @@ $string['noattemptsfound'] = 'Geen pogingen gevonden';
 $string['noattemptstoshow'] = 'Er zijn nog geen pogingen om te tonen';
 $string['nocategory'] = 'Onjuiste of geen categorie opgegeven';
 $string['noclose'] = 'Geen sluitdatum';
-$string['nocommentsyet'] = 'Nog geen commentaar';
+$string['nocommentsyet'] = 'Nog geen opmerking';
 $string['noconnection'] = 'Er is op dit ogenblik geen verbinding naar een webservice die deze vraag kan behandelen. Neem contact op met je beheerder';
 $string['nodataset'] = 'niets - dit is geen jokerteken';
 $string['nodatasubmitted'] = 'Geen gegevens ingestuurd.';
@@ -730,9 +726,7 @@ $string['parsingquestions'] = 'Vragen uit het geïmporteerd bestand aan het verw
 $string['partiallycorrect'] = 'Gedeeltelijk juist';
 $string['penalty'] = 'Strafpunt';
 $string['penaltyscheme'] = 'Gebruik strafpunten';
-$string['penaltyscheme_help'] = '<p>Als een test in de adaptieve modus loopt, dan mag een leerling nog eens proberen na het geven van een fout antwoord. In dit geval wil je misschien voor elk fout antwoord strafpunten geven die dan afgetrokken worden van het totaalcijfer van de vraag. Het aantal strafpunten wordt voor elke vraag afzonderlijk gekozen wanneer je de vraag ingeeft of bewerkt.</p>
-
-<p>Deze instelling heeft geen effect, tenzij de test in adaptieve modus loopt.</p>';
+$string['penaltyscheme_help'] = 'Indien deze optie is ingeschakeld, wordt bij een fout antwoord een strafpunt afgetrokken van het eindcijfer voor die vraag. De hoogte van het strafpunt wordt bepaald in de vraaginstellingen. Deze instelling is alleen van toepassing als de adaptieve modus is ingeschakeld.';
 $string['percentcorrect'] = 'Percentage juist';
 $string['pleaseclose'] = 'Je vraag is verwerkt. Je mag dit venster nu sluiten.';
 $string['pluginadministration'] = 'Test beheer';
@@ -741,10 +735,10 @@ $string['popup'] = 'Toon de test in een \'veilig\' venster';
 $string['popupblockerwarning'] = 'Dit deel van de test gebeurt in een beveiligd venster. Zet je pop-up-blocker af.';
 $string['popupnotice'] = 'Leerlingen zien de test in een veilig venster';
 $string['preprocesserror'] = 'Fout opgetreden tijdens de voorbereiding!';
-$string['preview'] = 'Controleer test';
+$string['preview'] = 'Voorbeeldweergave';
 $string['previewquestion'] = 'Weergave van een vraag testen';
 $string['previewquiz'] = 'Voorbeeld {$a}';
-$string['previewquiznow'] = 'Controleer test';
+$string['previewquiznow'] = 'Bekijk nu een voorbeeldweergave van de test';
 $string['previewquizstart'] = 'Test bekijken';
 $string['previous'] = 'Vorige status';
 $string['privacy:metadata:core_question'] = 'De activiteit Test slaat informatie over het vraaggebruik op in het core_question subsysteem.';
@@ -951,27 +945,9 @@ $string['reportuserswithorwithout'] = 'Aangemelde gebruikers die de test al dan 
 $string['reportuserswithout'] = 'Aangemelde gebruikers die de test nog niet gemaakt hebben';
 $string['reportwhattoinclude'] = 'Wat moet er in het rapport';
 $string['requirepassword'] = 'Wachtwoord nodig';
-$string['requirepassword_help'] = '<p>Dit veld is optioneel</p>
-
-<p>Als je hier een wachtwoord ingeeft, dan moet elke deelnemer dit wachtwoord ingeven voor hij aan deze test mag beginnen.</p>';
+$string['requirepassword_help'] = 'Als je hier een wachtwoord ingeeft, dan moet elke deelnemer dit ingeven voor hij aan deze test mag beginnen.';
 $string['requiresubnet'] = 'Netwerkadres is nodig';
-$string['requiresubnet_help'] = '<p>Dit veld is optioneel.</p>
-
-<p>Je kunt de toegang tot deze test beperken tot bepaalde subnetten van het LAN of internet door hier een lijst te plaatsen van hele of gedeeltelijke IP-adressen, door komma\'s gescheiden.</p>
-
-<p>Dit is vooral nuttig voor een afgeschermde test, waarbij je er zeker van wil zijn dat alleen de mensen in een bepaalde kamer deze test kunnen doen.</p>
-
-<p>Bijvoorbeeld:  <b>192.168. , 231.54.211.0/20, 231.3.56.211</b></p>
-
-<p>Er zijn drie types IP-adressen die je kunt gebruiken (je kunt geen domeinnamen geven zoals voorbeeld.com):
-<ol>
-<li>Volledige IP-adressen, zoals <b>192.168.10.1</b> die bij één enkele computer horen (of proxyserver).</li>
-<li>Delen van IP-adressen, zoals <b>192.168</b> die horen bij alle computers waarvan de IP-adressen beginnen met die getallen.</li>
-<li>CIDR-notatie, zoals <b>231.54.211.0/20</b> die je de mogelijkheid geeft om gedetailleerde subnetten te specifiëren.</li>
-</ol>
-</p>
-
-<p>Spaties worden genegeerd.</p>';
+$string['requiresubnet_help'] = 'De toegang tot de test kan worden beperkt tot bepaalde subnetten op het LAN of het internet door een door komma’s gescheiden lijst met gedeeltelijke of volledige IP-adressen op te geven. Dit kan handig zijn bij een test onder toezicht, om ervoor te zorgen dat alleen mensen op een bepaalde locatie toegang hebben tot de test.';
 $string['response'] = 'Antwoord';
 $string['responses'] = 'Eigen antwoorden';
 $string['results'] = 'Resultaten';
@@ -1045,7 +1021,7 @@ $string['serverinfo'] = 'Serverinformatie';
 $string['servers'] = 'Servers';
 $string['serverurl'] = 'Server URL';
 $string['shortanswer'] = 'Kort antwoord';
-$string['show'] = 'Laat zien';
+$string['show'] = 'Toon';
 $string['showall'] = 'Toon alle vragen op één pagina';
 $string['showblocks'] = 'Toon blokken tijdens testpogingen';
 $string['showblocks_help'] = 'Indien ja zullen normale blokken getoond worden tijdens testpogingen';
@@ -1064,9 +1040,7 @@ $string['showreport'] = 'Toon rapport';
 $string['showsmallimage'] = 'Kleine afbeelding';
 $string['showteacherattempts'] = 'Toon de pogingen van de leraar';
 $string['showuserpicture'] = 'Toon de foto van de gebruiker';
-$string['showuserpicture_help'] = '<p>Als je deze optie inschakelt, zal de naam en foto van de leerling zichtbaar op het scherm gehouden worden tijdens een poging van de test en tijdens het nalezen.</p>
-
-<p>Eén voorbeeld van wanneer je dit zou willen doen is tijdens het afnemen van examens waarbij je zelf aanwezig bent, zodat je kan zien of de leerling wel als zichzelf is aangemeld.</p>';
+$string['showuserpicture_help'] = 'Indien deze optie is ingeschakeld, worden de naam en foto van een leerling tijdens de test en op het overzichtscherm weergegeven, waardoor het gemakkelijker wordt om te controleren of de leerling tijdens een test onder toezicht daadwerkelijk onder zijn of haar eigen naam is ingelogd.';
 $string['shuffle'] = 'Willekeurige volgorde';
 $string['shuffleanswers'] = 'Mix de antwoorden';
 $string['shuffledrandomly'] = 'Willekeurige volgorde';
@@ -1075,14 +1049,7 @@ $string['shufflequestions_help'] = 'Als je dit inschakelt, dan zal telkens wanne
 
 Dit kan het moeilijker maken voor leerlingen om te spieken, maar het maakt het ook moeilijker wanneer leerlingen een bepaalde vraag met de leraar willen bespreken.';
 $string['shufflewithin'] = 'Haal antwoordvolgorde door elkaar';
-$string['shufflewithin_help'] = '<p>Als je deze optie inschakelt, dan zullen de onderdelen waaruit elke vraag bestaat willekeurig door elkaar gehaald worden bij elke poging dat een leerling doet om de test te maken - gesteld dat deze optie ook ingesteld is bij de vragen van de test.</p>
-
-<p>De bedoeling hiervan is om het de leerlingen moeilijker te maken om te spieken.</p>
-
-<p>Dit is natuurlijk alleen van toepassing op vragen die uit meerdere onderdelen bestaan, zoals
-   meerkeuzevragen en koppelvragen. Bij meerkeuzevragen wordt de volgorde van de antwoorden alleen verwisseld als deze instelling op "ja" staat. Voor koppelvragen worden de antwoorden altijd verwisseld. Met deze instelling kun je bepalen of ook nog eens de vraag-antwoord paren verwisseld worden.</p>
-
-<p>Deze instelling heeft niets te maken met het gebruik van willekeurige vragen.</p>';
+$string['shufflewithin_help'] = 'Indien deze optie is ingeschakeld, worden de onderdelen waaruit elke vraag bestaat willekeurig herschikt telkens wanneer een leerling de test maakt, op voorwaarde dat de optie ook is ingeschakeld in de vraaginstellingen. Deze instelling geldt alleen voor vragen die uit meerdere onderdelen bestaan, zoals meerkeuzevragen of koppelingsvragen.';
 $string['singleanswer'] = 'Kies een antwoord';
 $string['sortage'] = 'Sorteer op datum';
 $string['sortalpha'] = 'Sorteer alfabetisch';
@@ -1141,16 +1108,16 @@ $string['totalmarksx'] = 'Totaalcijfer: {$a}';
 $string['totalquestionsinrandomqcategory'] = '{$a} vragen in de categorie';
 $string['true'] = 'Waar';
 $string['truefalse'] = 'Waar/Onwaar';
-$string['type'] = 'Soort';
+$string['type'] = 'Type';
 $string['unfinished'] = 'open';
 $string['ungraded'] = 'Nog geen cijfer';
 $string['unit'] = 'Eenheid';
 $string['unknowntype'] = 'Vraagtype op lijn {$a} niet ondersteund. De vraag zal genegeerd worden';
-$string['updatefilterconditon'] = 'Filtervoorwaarden bijwerken';
+$string['updatefilterconditon'] = 'Filtervoorwaarden wijzigen';
 $string['updatefilterconditon_success'] = 'Filtervoorwaarden zijn bijgewerkt';
-$string['updateoverdueattemptstask'] = 'Achterstallige testpogingen bijwerken';
+$string['updateoverdueattemptstask'] = 'Achterstallige testpogingen aanpassen';
 $string['updatequizslotswithrandomxofy'] = 'Testslots met data van "willekeurige" vragen ({$a->done}/{$a->total})';
-$string['updatesettings'] = 'Instellingen test bijwerken';
+$string['updatesettings'] = 'Instellingen test aanpassen';
 $string['updatingatttemptgrades'] = 'Cijfers updaten';
 $string['updatingfinalgrades'] = 'Totaalcijfers updaten';
 $string['updatingthegradebook'] = 'Cijferlijst updaten';

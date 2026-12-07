@@ -29,5 +29,5 @@ $string['eventgradeexported'] = 'Cualificación exportada a OpenDocument';
 $string['ods:publish'] = 'Publicar a exportación de cualificacións a ODS';
 $string['ods:view'] = 'Empregar a exportación de cualificacións a OpenDocument';
 $string['pluginname'] = 'Folla de cálculo de OpenDocument';
-$string['privacy:metadata'] = 'O engadido de folla de cálculo OpenDocument non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de folla de cálculo OpenDocument non almacena ningún dato persoal.';
 $string['timeexported'] = 'Último descargado dende este curso';

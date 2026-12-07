@@ -201,6 +201,7 @@ $string['usercommentedonaplanhtml'] = '<p>{$a->fullname} comentou no plan de apr
 <p>Vexa: <a href="{$a->url}">{$a->urlname}</a>.</p>';
 $string['usercommentedonaplansmall'] = '{$a->fullname} comentou no plan de aprendizaxe «{$a->plan}».';
 $string['usercommentedonaplansubject'] = '{$a} comentou un plan de aprendizaxe.';
+$string['usercompetency'] = 'Competencia do usuario';
 $string['usercompetencystatus_idle'] = 'Inactivo';
 $string['usercompetencystatus_inreview'] = 'En revisión';
 $string['usercompetencystatus_waitingforreview'] = 'Agardando pola revisión';

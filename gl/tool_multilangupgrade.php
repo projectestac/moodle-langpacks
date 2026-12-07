@@ -29,3 +29,4 @@ $string['multilangupgradeinfo'] = '<p>A sintaxe do filtro multiidioma cambiou na
 <p>Exemplo: <span lang="en" class="multilang">Hello!</span><span lang="es" class="multilang">Hola!</span></p>
 <p>Quere actualizar agora a sintaxe en todos os textos existentes?</p>';
 $string['pluginname'] = 'Actualización multiidioma';
+$string['privacy:metadata'] = 'O complemento Actualización multiidioma non almacena ningún dato persoal.';

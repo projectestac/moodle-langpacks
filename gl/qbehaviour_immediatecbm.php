@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['pleaseselectacertainty'] = 'Seleccione unha certeza.';
 $string['pluginname'] = 'Comentario inmediato con PCB';
-$string['privacy:metadata'] = 'O engadido de comentario inmediato con PCB non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de comentario inmediato con PCB non almacena ningún dato persoal.';

@@ -217,7 +217,7 @@ $string['eolstudentoutoftime'] = 'Kontuz: Ikasgai hau egiteko finkatu zen denbor
 $string['eolstudentoutoftimenoanswers'] = 'Ez duzu erantzunik eman. Ikasgai honetan 0 puntu lortu duzu.';
 $string['essay'] = 'Entsegua';
 $string['essayemailmessage2'] = '<p>Entsegu-galderaren emaitza: {$a->question}</p><p>Zure erantzuna:<em>{$a->response}</em></p>
-<p>{$a->teacher} iruzkinak:<em>{$a->comment}</em></p><p>Zuk {$a->outof}(e)tik {$a->earned} jaso duzu entsegu-galdera honetako.</p><p>Ikasgai honetan zure kalifikazioa aldatu egin da eta orain hau da: {$a->newgrade}%.</p>';
+<p>{$a->teacher} iruzkinak:<em>{$a->comment}</em></p><p>Zuk {$a->outof}(e)tik {$a->earned} jaso duzu entsegu-galdera honetako.</p><p>{$a->lesson} ikasgaiaren zure kalifikazioa aldatu egin da eta orain hau da: {$a->newgrade}%.</p>';
 $string['essayemailmessagesmall'] = '<p>Entseguaren erantzun honengatik {$a->outof}(e)tik {$a->earned} lortu dituzu.</p><p>{$a->lesson} ikasgaiaren zure kalifikazioa %{$a->newgrade}(e)ra aldatu da.</p>';
 $string['essayemailsubject'] = 'Ikasgai galderarako zure kalifikazioa eskuragarri dago';
 $string['essaynotgradedyet'] = 'Saiakera hau ez da oraindik kalifikatu';

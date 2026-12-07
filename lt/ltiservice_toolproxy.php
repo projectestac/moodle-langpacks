@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Įrankio tarpinio serverio paslauga';
-$string['privacy:metadata'] = '"Įrankio tarpinio serverio paslauga" papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = '„Įrankio tarpinio serverio paslauga“ papildinys nesaugo jokių asmeninių duomenų.';

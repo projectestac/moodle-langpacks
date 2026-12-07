@@ -66,7 +66,7 @@ $string['complete'] = 'Užbaigti';
 $string['complete-n-auto'] = 'Elementas neužbaigtas. Jis bus pažymėtas kaip baigtas, kai atitiksite visus užbaigimo kriterijus. Negalite to pakeisti rankiniu būdu.';
 $string['complete-y-auto'] = 'Elementas baigtas. Jis buvo pažymėtas kaip atliktas, kai atitikote užbaigimo kriterijus. Negalite to pakeisti rankiniu būdu.';
 $string['completion_help'] = 'Veiklos dešinėje esantis apskritimas gali būti naudojamas norint nurodyti, kada veikla baigta (jei nebaigta, bus rodomas tuščias apskritimas).<br><br>
-Priklausomai nuo nustatymo, apskritimas gali būti rodomas automatiškai, kai baigsite veiklą pagal mokytojo nustatytas sąlygas.<br><br>
+Priklausomai nuo nustatymo, apskritimas gali būti rodomas automatiškai, kai baigsite veiklą pagal dėstytojo nustatytas sąlygas.<br><br>
 Kitais atvejais galite spustelėti tuščią apskritimą, kai manote, kad baigėte veiklą, ir jis taps vientisa žalia varnele. (Jei apsigalvosite, dar kartą spustelėsite jį, varnelė bus pašalinta.)';
 $string['completionwarning'] = 'Kurso lygiu įjungtas baigimo sekimas, bet individualios veiklos lygiu jokie elementai neįjungti, todėl nėra ką stebėti.';
 $string['completionwarning_changeinbulk'] = 'Masinis keitimas';
@@ -78,7 +78,7 @@ $string['controls'] = 'Valdikliai';
 $string['coursephotomigrationincomplete'] = 'Po sistemos atnaujinimo plytelių piktogramos ir nuotraukos dar neperkeltos.  Trūkstami elementai turėtų pasirodyti per kelias valandas po atnaujinimo.';
 $string['courseshowtileprogress'] = 'Pažanga kiekvienoje plytelėje';
 $string['courseshowtileprogress_link'] = 'Activity_completion_settings#Activity_settings';
-$string['coursetoomanysections'] = 'Įspėjimas redaktoriams: šiame kurse yra daugiau plytelių nei leidžiama. Besimokantiesiems bus rodoma daugiausiai {$a->max} (iki "{$a->tilename}") (redaktoriai gali matyti daugiau).';
+$string['coursetoomanysections'] = 'Įspėjimas redaktoriams: šiame kurse yra daugiau plytelių nei leidžiama. Besimokantiesiems bus rodoma daugiausiai {$a->max} (iki „{$a->tilename}“) (redaktoriai gali matyti daugiau).';
 $string['courseusebarforheadings'] = 'Antraštes paryškinti spalvotu skirtuku';
 $string['courseusebarforheadings_help'] = 'Kurso antraštės kairėje rodomas spalvotas skirtukas, kai teksto rengyklėje pasirenkamas antraštės stilius';
 $string['courseusesubtiles'] = 'Veikloms naudoti subplyteles';

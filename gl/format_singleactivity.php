@@ -34,6 +34,6 @@ $string['orphaned'] = 'Orfo';
 $string['orphanedwarning'] = 'Estas actividades son inalcanzábeis polos usuarios.';
 $string['plugin_description'] = 'O curso contén só unha actividade ou recurso.';
 $string['pluginname'] = 'Actividade única';
-$string['privacy:metadata'] = 'O engadido de formato de actividade única non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato de actividade única non almacena ningún dato persoal.';
 $string['sectionname'] = '';
 $string['warningchangeformat'] = 'Ao cambiar o formato do curso existente en «Actividade única», asegúrese de eliminar todas as actividades extras do curso que inclúen «Anuncios». Teña en conta que a estrutura das seccións pode modificarse.';

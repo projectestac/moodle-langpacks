@@ -26,23 +26,23 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['acknowledgement'] = 'Pripažinimas';
-$string['acknowledgementtext'] = 'Suprantu, kad prieš diegiant papildomus papildinius esu atsakinga už visas šios svetainės atsargines kopijas. Sutinku ir suprantu, kad įskiepiuose (ypač, bet ne tik iš neoficialių šaltinių) gali būti saugos spragų, jie gali padaryti svetainę nepasiekiamą arba sukelti privačių duomenų nutekėjimą ar praradimą.';
+$string['acknowledgementtext'] = 'Suprantu, kad prieš diegiant papildomus papildinius esu atsakingas (-a) už visas šios svetainės atsargines kopijas. Sutinku ir suprantu, kad papildiniuose (ypač, bet ne tik iš neoficialių šaltinių) gali būti saugumo spragų, jie gali padaryti svetainę nepasiekiamą arba sukelti privačių duomenų nutekėjimą ar praradimą.';
 $string['activitychooserfootertext'] = 'Ieškokite daugiau veiklų';
 $string['featuredisabled'] = 'Papildinio diegimo programa šioje svetainėje išjungta.';
 $string['installaddon'] = 'Įdiekite papildinį!';
 $string['installaddons'] = 'Įdiegti papildinius';
-$string['installfromrepo'] = 'Įdiegti papildinius iš Moodle papildinių puslapio';
+$string['installfromrepo'] = 'Įdiegti papildinius iš Moodle papildinių katalogo';
 $string['installfromrepo_help'] = 'Būsite nukreipti į Moodle papildinių katalogą, kur galėsite ieškoti ir įdiegti papildinį. Atminkite, kad taip pat bus išsiųstas visas jūsų svetainės pavadinimas, URL ir Moodle versija, kad jums būtų lengviau įdiegti.';
 $string['installfromzip'] = 'Įdiegti papildinį iš ZIP failo';
-$string['installfromzip_help'] = 'Alternatyva įdiegti papildinį tiesiai iš Moodle papildinių katalogo yra įkelti papildinio ZIP paketą. ZIP paketo struktūra turi būti tokia pati kaip paketo, atsisiųsto iš Moodle papildinių katalogo.';
+$string['installfromzip_help'] = 'Įkelkite papildinio ZIP paketą, kad įdiegtumėte jį savo svetainėje. ZIP paketo struktūra turi būti tokia pati kaip papildinio paketo, atsisiųsto iš Moodle Marketplace.';
 $string['installfromzipfile'] = 'ZIP paketas';
-$string['installfromzipfile_help'] = 'Papildinio ZIP pakete turi būti tik vienas katalogas, pavadintas taip, kad atitiktų papildinio pavadinimą. ZIP bus išskleistas į atitinkamą papildinio tipo vietą. Jei paketas buvo atsisiųstas iš Moodle papildinių katalogo, jis turės tokią struktūrą.';
+$string['installfromzipfile_help'] = 'Papildinio ZIP pakete turi būti tik vienas katalogas, pavadintas taip, kad atitiktų papildinio pavadinimą. ZIP bus išskleistas į atitinkamą papildinio tipo vietą. Jei paketas buvo atsisiųstas iš Moodle Marketplace, jis turės tokią struktūrą.';
 $string['installfromzipinvalid'] = 'Papildinio ZIP pakete turi būti tik vienas katalogas, pavadintas taip, kad atitiktų papildinio pavadinimą. Pateiktas failas nėra tinkamas ZIP paketas.';
 $string['installfromziprootdir'] = 'Pervadinti šakninį katalogą';
 $string['installfromziprootdir_help'] = 'Kai kuriuose ZIP paketuose, pvz., sugeneruotuose „Github“, gali būti neteisingas šakninio katalogo pavadinimas. Jei taip, čia galima įvesti teisingą pavadinimą.';
 $string['installfromzipsubmit'] = 'Įdiegti papildinį iš ZIP failo';
 $string['installfromziptype'] = 'Papildinio tipas';
-$string['installfromziptype_help'] = 'Įskiepių, kurie teisingai deklaruoja savo komponento pavadinimą, diegimo programa gali automatiškai aptikti papildinio tipą. Jei automatinis aptikimas nepavyksta, rankiniu būdu pasirinkite tinkamą papildinio tipą. Įspėjimas: Diegimo procedūra gali nepavykti, jei nurodytas netinkamas papildinio tipas.';
+$string['installfromziptype_help'] = 'Papildinių, kurie teisingai deklaruoja savo komponento pavadinimą, diegimo programa gali automatiškai aptikti papildinio tipą. Jei automatinis aptikimas nepavyksta, rankiniu būdu pasirinkite tinkamą papildinio tipą. Įspėjimas: Diegimo procedūra gali nepavykti, jei nurodytas netinkamas papildinio tipas.';
 $string['installfromziptype_link'] = 'Development:Plugins';
 $string['marketplaceadminlinktext'] = 'Peržiūrėti naujus papildinius';
 $string['marketplacefindplugins'] = 'Ieškoti papildinių svetainėje Moodle Marketplace';

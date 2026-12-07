@@ -36,5 +36,5 @@ $string['pathdvisvgm'] = '<i>dvisvgm</i> dvejetainio kelias';
 $string['pathlatex'] = 'Dvejetainio failo <i>latex</i> kelias';
 $string['pathmimetex'] = '<i>mimetex</i> dvejetainio kelias';
 $string['pathmimetexdesc'] = 'Moodle naudos savo dvejetainį mimetex, nebent bus nurodytas kitas tinkamas kelias.';
-$string['privacy:metadata'] = '"TeX notation" papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = '„TeX notation“ papildinys nesaugo jokių asmeninių duomenų.';
 $string['source'] = '„TeX“ šaltinis';

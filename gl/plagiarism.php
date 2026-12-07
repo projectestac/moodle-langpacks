@@ -25,11 +25,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['availableplugins'] = 'Engadidos dispoñíbeis';
-$string['configenableplagiarism'] = 'Isto permitirá aos administradores configurar os engadidos para a prevención do plaxio (se están instalados)';
-$string['configplagiarismplugins'] = 'Escolla o engadido para a prevención do plaxio que querería configurar';
-$string['enableplagiarism'] = 'Activar os engadidos para a prevención do plaxio';
-$string['manageplagiarism'] = 'Administrar os engadidos para a prevención do plaxio';
-$string['nopluginsinstalled'] = 'Non hai engadidos para a prevención do plaxio instalados';
+$string['availableplugins'] = 'Complementos dispoñíbeis';
+$string['configenableplagiarism'] = 'Isto permitirá aos administradores configurar os complementos para a prevención do plaxio (se están instalados)';
+$string['configplagiarismplugins'] = 'Escolla o complemento para a prevención do plaxio que querería configurar';
+$string['enableplagiarism'] = 'Activar os complementos para a prevención do plaxio';
+$string['manageplagiarism'] = 'Administrar os complementos para a prevención do plaxio';
+$string['nopluginsinstalled'] = 'Non hai complementos para a prevención do plaxio instalados';
 $string['plagiarism'] = 'Prevención do plaxio';
-$string['privacy:metadata:plagiarism'] = 'O subsistema de prevención do plaxio actúa como unha canle, pasando solicitudes de engadidos a varios engadidos de prevención do plaxio.';
+$string['privacy:metadata:plagiarism'] = 'O subsistema de prevención do plaxio actúa como unha canle, pasando solicitudes de complementos a varios complementos de prevención do plaxio.';

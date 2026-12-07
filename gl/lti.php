@@ -102,7 +102,7 @@ $string['courseexternaltooledit'] = 'Editar {$a}';
 $string['courseexternaltooleditsuccess'] = 'Cambios gardados.';
 $string['courseexternaltooliconalt'] = 'Icona para {$a}';
 $string['courseexternaltools'] = 'Ferramentas externas';
-$string['courseexternaltoolsinfo'] = 'As ferramentas externas LTI son aplicacións de engadidos que pode integrar no seu curso, como contido interactivo ou avaliacións. Os seu alumnado pode acceder e usalos sen saír do seu curso.';
+$string['courseexternaltoolsinfo'] = 'As ferramentas externas LTI son aplicacións complementarias que pode integrar no seu curso, como contido interactivo ou avaliacións. O seu alumnado pode acceder a elas e usalas sen saír do curso.';
 $string['courseexternaltoolsnoeditpermissions'] = 'Non ten permiso para editar esta ferramenta';
 $string['courseexternaltoolsnoviewpermissions'] = 'Ver as ferramentas externas ao curso';
 $string['courseid'] = 'Número id do curso';
@@ -191,7 +191,7 @@ $string['external_tool_type_help'] = '* ** Automático, baseado no URL da ferram
 
 ### Edición de ferramentas preconfiguradas
 
-Están dispoñíbeis tres iconas após o menú despregábel da ferramenta preconfigurada:
+Están dispoñíbeis tres iconas despois do menú despregábel da ferramenta preconfigurada:
 
 * ** Engadir ** - Crear unha configuración de ferramenta de nivel de curso. Todas as instancias de ferramentas externas neste curso poden usar a configuración da ferramenta.
 * ** Editar ** - Seleccione unha ferramenta de nivel de curso no menú despregábel e prema nesta icona. Poden editarse os detalles da configuración da ferramenta.
@@ -526,7 +526,7 @@ Isto debería de describir para que é a ferramenta e que é o que fai, así com
 $string['tooldetailsaccesstokenurl'] = 'URL do testemuño de acceso';
 $string['tooldetailsauthrequesturl'] = 'URL de solicitude de autenticación';
 $string['tooldetailsclientid'] = 'ID do cliente';
-$string['tooldetailsdeploymentid'] = 'ID de despregue';
+$string['tooldetailsdeploymentid'] = 'ID da implantación';
 $string['tooldetailsmailtosubject'] = 'Configuración de ferramenta LTI';
 $string['tooldetailsmodalemail'] = 'Correo-e';
 $string['tooldetailsmodallink'] = 'Ver detalles da configuración';

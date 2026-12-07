@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Grosa';
-$string['privacy:metadata'] = 'O engadido atto_bold non almacena datos persoais.';
+$string['privacy:metadata'] = 'O complemento atto_bold non almacena datos persoais.';

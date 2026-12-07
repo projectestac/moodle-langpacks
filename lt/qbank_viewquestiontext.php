@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Peržiūrėti klausimo tekstą';
-$string['privacy:metadata'] = '"Klausimo teksto peržiūra" klausimų banko papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = '„Klausimo teksto peržiūra“ klausimų banko papildinys nesaugo jokių asmeninių duomenų.';

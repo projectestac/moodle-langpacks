@@ -102,7 +102,7 @@ $string['objectclass'] = 'objectClass usada para buscar cursos. Normalmente
 \'posixGroup\'.';
 $string['objectclass_key'] = 'Clase del objeto';
 $string['ok'] = 'Ok';
-$string['opt_deref'] = 'Si la membresía del grupo contiene nombres distinguidos, especifique cómo se manejarán los alias durante la búsqueda. Elija uno de los siguientes valores: \'No\' (LDAP_DEREF_NEVER) o \'Sí\' (LDAP_DEREF_ALWAYS).';
+$string['opt_deref'] = 'Si la pertenencia al grupo contiene nombres distinguidos, especifique cómo se gestionarán los alias durante la búsqueda. Seleccione uno de los siguientes valores: \'No\' (LDAP_DEREF_NEVER) o \'Sí\' (LDAP_DEREF_ALWAYS).';
 $string['opt_deref_key'] = 'Eliminar referencias de alias';
 $string['phpldap_noextension'] = 'El módulo PHP LDAP no parece estar presente. Por favor, asegúrese de que está instalado y habilitado si desea utilizar esta extensión de matriculación.';
 $string['pluginname'] = 'Matriculaciones LDAP';
@@ -111,7 +111,7 @@ $string['pluginname_desc'] = '<p>Usted puede utilizar un servidor LDAP para colt
 <p>Para usar la matriculación LDAP, los usuarios <strong>deben</strong> tener un campo \'idnumber\' válido. Los grupos LDAP deben contener ese \'idnumber\' en los campos de pertenencia para que un usuario pueda matricularse en un curso. Esto normalmente funcionará bien si usted ya está usando la identificación LDAP.</p>
 <p>Las matriculaciones se actualizarán cuando el usuario se identifique. Consulte en <em>enrol/ldap/enrol_ldap_sync.php</em>.</p>
 <p>Esta extensión  puede también ajustarse para crear nuevos cursos de forma automática cuando aparecen nuevos grupos en LDAP.</p>';
-$string['pluginnotenabled'] = 'El plugin no está habilitado';
+$string['pluginnotenabled'] = '¡La extensión no está habilitada!';
 $string['privacy:metadata'] = 'El complemento de Inscripciones LDAP no almacena ningún dato personal.';
 $string['role_mapping'] = '<p>Para cada rol que desee asignar a partir de LDAP debe especificar la lista de contextos donde se localizan los grupos del curso con este rol. Separe los diferentes contextos con punto y coma (;).</p><p>También es necesario especificar el atributo que su servidor LDAP utiliza para mantener los miembros de un grupo. Por lo general suele ser \'member\' o \'memberUid\'.</p>';
 $string['role_mapping_attribute'] = 'Atributo de miembro LDAP para {$a}';

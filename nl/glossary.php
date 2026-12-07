@@ -26,9 +26,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['addcategory'] = 'Categorie toevoegen';
-$string['addcomment'] = 'Voeg commentaar toe';
+$string['addcomment'] = 'Voeg opmerking toe';
 $string['addentry'] = 'Voeg een item toe';
-$string['addingcomment'] = 'Commentaar toevoegen';
+$string['addingcomment'] = 'Opmerking toevoegen';
 $string['addsingleentry'] = 'Voeg toe';
 $string['alias'] = 'Alias';
 $string['aliases'] = 'Alias(sen)';
@@ -37,17 +37,12 @@ $string['aliases_help'] = 'Elk item in de woordenlijst kan een geassocieerde lij
 Voeg elk sleutelwoord toe op een nieuwe regel (niet gescheiden door komma\'s).';
 $string['allcategories'] = 'Alle categorieën';
 $string['allentries'] = 'Alles';
-$string['allowcomments'] = 'Commentaar toevoegen toelaten';
-$string['allowcomments_help'] = '<p>Het is mogelijk om leerlingen commentaar te laten toevoegen bij items in de woordenlijst.</p>
-<p>Je kunt kiezen om deze optie in te schakelen of niet.</p>';
+$string['allowcomments'] = 'Opmerking toevoegen toelaten';
+$string['allowcomments_help'] = 'Indien ingeschakeld kunnen alle deelnemers met rechten om opmerkingen te maken, een opmerking toevoegen aan een woordenlijstitem.';
 $string['allowduplicatedentries'] = 'Woord mag meerdere keren voorkomen';
 $string['allowduplicatedentries_help'] = 'Indien ingeschakeld kunnen meerder items dezelfde conceptnaam hebben.';
 $string['allowprintview'] = 'Afdrukbare versie tonen';
-$string['allowprintview_help'] = '<p>Je kunt leerlingen toelaten een afdrukbare versie van de woordenlijst te zien.</p>
-
-<p>Je kunt ervoor kiezen deze optie in te schakelen of uit te schakelen.</p>
-
-<p>Leraren kunnen altijd de afdrukbare versie zien.</p>';
+$string['allowprintview_help'] = 'Indien ingeschakeld krijgen je leerlingen een link om een afdrukvriendelijke versie van de woordenlijst te zien. De link is altijd beschikbaar voor leraren.';
 $string['andmorenewentries'] = 'en nog {$a} nieuwe items';
 $string['answer'] = 'Antwoord';
 $string['approvaldisplayformat'] = 'Opmaak als goedgekeurd';
@@ -56,7 +51,7 @@ $string['approve'] = 'Goedkeuren';
 $string['areaattachment'] = 'Bijlagen';
 $string['areaentry'] = 'Definities';
 $string['areyousuredelete'] = 'Wil je dit woord echt verwijderen ?';
-$string['areyousuredeletecomment'] = 'Wil je deze commentaar echt verwijderen ?';
+$string['areyousuredeletecomment'] = 'Wil je deze opmerking echt verwijderen ?';
 $string['areyousureexport'] = 'Weet je zeker dat je dit item wil exporteren naar';
 $string['ascending'] = 'oplopend';
 $string['attachment'] = 'Bijlage';
@@ -93,11 +88,11 @@ $string['cnfsortkey'] = 'Kies de standaardsorteersleutel';
 $string['cnfsortorder'] = 'Kies de standaardsorteervolgorde';
 $string['cnfstudentcanpost'] = 'Stel als standaardinstelling in of een leerling al dan niet zelf kan invoeren';
 $string['cnftabs'] = 'Selecteer zichtbare tabs voor de woordenlijstopmaak';
-$string['comment'] = 'Commentaar';
-$string['commentdeleted'] = 'De commentaar is verwijderd.';
+$string['comment'] = 'Opmerking';
+$string['commentdeleted'] = 'De opmerking is verwijderd.';
 $string['comments'] = 'Commentaren';
-$string['commentson'] = 'Commentaar op';
-$string['commentupdated'] = 'De commentaar is bijgewerkt';
+$string['commentson'] = 'Opmerkingen op';
+$string['commentupdated'] = 'De opmerking is bijgewerkt';
 $string['completiondetail:entries'] = 'Maak items: {$a}';
 $string['completionentries'] = 'Voeg vermeldingen toe';
 $string['completionentriesdesc'] = 'Leerling moet minstens {$a} items invoeren.';
@@ -121,7 +116,7 @@ $string['deletecategory'] = 'Categorie verwijderen';
 $string['deleteentry'] = 'Verwijder woord';
 $string['deleteentrya'] = 'Verwijder item: {$a}';
 $string['deletenotenrolled'] = 'Items van niet aangemelde gebruikers';
-$string['deletingcomment'] = 'Verwijder commentaar';
+$string['deletingcomment'] = 'Verwijder opmerking';
 $string['deletingnoneemptycategory'] = 'Door deze categorie te verwijderen zullen de woorden die ze bevat niet verdwijnen - ze zullen als niet-gecategoriseerd gemerkt worden';
 $string['descending'] = 'aflopend';
 $string['destination'] = 'Bestemming van geïmporteerde items';
@@ -155,7 +150,7 @@ $string['editcategories'] = 'Bewerk categorieën';
 $string['editcategory'] = 'Categorie bewerken';
 $string['editentry'] = 'Bewerk item';
 $string['editentrya'] = 'Bewerk item: {$a}';
-$string['editingcomment'] = 'Bewerk commentaar';
+$string['editingcomment'] = 'Bewerk opmerking';
 $string['entbypage'] = 'Aantal items getoond per pagina';
 $string['entries'] = 'Invoer';
 $string['entrieswithoutcategory'] = 'Items zonder categorie';
@@ -170,12 +165,8 @@ $string['entrylink'] = 'Item link: {$a}';
 $string['entrynotapproved'] = 'Inzending niet goedgekeurd';
 $string['entrysaved'] = 'Dit item is bewaard';
 $string['entryupdated'] = 'Dit item is geüpdatet';
-$string['entryusedynalink'] = 'Dit item wordt<br />automatisch gelinkt';
-$string['entryusedynalink_help'] = '<p>Door deze optie in te schakelen zal naar dit item automatisch een link gemaakt worden, telkens wanneer dit concept van woorden en zinnen ergens in dezelfde cursus gebruikt wordt. Dit gebeurt in forums, interne bronnen, weekbeschrijvingen enzovoort.</p>
-
-<p>Als je bepaalde tekst niet gelinkt wil hebben (bijvoorbeeld in een forum), dan kun je rond dat stukje tekst &lt;nolink&gt; en &lt;/nolink&gt;-tags zetten.</p>
-
-<p>Om deze functie te  kunnen inschakelen moet autolinken ingeschakeld zijn op niveau van de instellingen van de woordenlijst.</p>';
+$string['entryusedynalink'] = 'Dit item wordt automatisch gelinkt';
+$string['entryusedynalink_help'] = 'Als site-breed automatisch woordenlijst linken is ingeschakeld door een beheerder, dan zal dit vinkje er voor zorgen dat het item overal gelinkt wordt wanneer de conceptwoorden en zinnen ergens in de rest van de cursus gebruikt worden.';
 $string['errcannoteditothers'] = 'Je kunt de items van anderen niet bewerken';
 $string['errconceptalreadyexists'] = 'Dit item bestaat al. In deze woordenlijst mogen geen dubbels voorkomen.';
 $string['errdeltimeexpired'] = 'Je kunt dit niet verwijderen. Tijd verstreken!';
@@ -194,8 +185,8 @@ $string['evententryviewed'] = 'Item is bekeken';
 $string['explainaddentry'] = 'Voeg een nieuwe invoer toe in deze woordenlijst<br />Zowel concept als definitie moeten ingevuld worden.';
 $string['explainall'] = 'Toon ALLE items op één pagina';
 $string['explainalphabet'] = 'Blader door de woordenlijst met deze index';
-$string['explainexport'] = 'Er is een bestand gemaakt.<br />Download het en bewaar het veilig. Je kunt het altijd in dit of een andere cursus importeren.';
-$string['explainimport'] = 'Specifieer het te importeren bestand en bepaal de criteria van het proces.<p>Verstuur je verzoek en kijk het resultaat na.';
+$string['explainexport'] = 'Klik op onderstaande knop om de woordenlijstitems te exporteren.<br /> Je kunt ze dan altijd terug importeren in deze of een andere cursus.<p>Merk op dat bijlagen (bv. afbeeldingen) en auteurs niet geëxporteerd worden.</p>';
+$string['explainimport'] = 'Specifieer het te importeren bestand en bepaal de criteria van het proces.<p>Verstuur je verzoek en kijk het resultaat na.</p>';
 $string['explainspecial'] = 'Toon items die niet met een letter beginnen';
 $string['export'] = 'Exporteren';
 $string['exportedentry'] = 'Geëxporteerd item';
@@ -205,18 +196,17 @@ $string['exportfile'] = 'Exporteer invoer naar bestand';
 $string['exportglossary'] = 'Exporteer de woordenlijst';
 $string['exporttomainglossary'] = 'Exporteer naar hoofdwoordenlijst';
 $string['filetoimport'] = 'Te importeren bestand';
-$string['filetoimport_help'] = '<p>Kies het XML-bestand op je computer dat items bevat die je wil invoeren.</p>';
+$string['filetoimport_help'] = 'Kies het XML-bestand op je computer dat items bevat die je wil importeren.';
 $string['fillfields'] = 'Concept en definitie zijn verplichte velden.';
 $string['filtername'] = 'Automatisch links maken van de woordenlijst';
-$string['fullmatch'] = 'Alleen volledige woorden gebruiken<br /><small>(wanneer automatisch gelinkt)</small>';
-$string['fullmatch_help'] = '<p>Als automatische links is ingeschakeld, dan zorgt het inschakelen van deze optie ervoor dat alleen volledige
-woorden gelinkt worden.</p>
-
-<p>Bijvoorbeeld: voor het item "construct" in de woordenlijst wordt geen link gemaakt in het woord
- "constructivisme" als deze optie is ingeschakeld.</p>';
+$string['fullmatch'] = 'Alleen volledige woorden koppelen';
+$string['fullmatch_help'] = 'Deze instelling bepaalt dat wanneer automatisch linken is ingeschakeld, dat alleen volledige
+woorden gelinkt worden.
+Bijvoorbeeld: voor het item "construct" in de woordenlijst wordt geen link gemaakt in het woord
+ "constructivisme".';
 $string['glossary:addinstance'] = 'Voeg een nieuwe woordenlijst toe';
 $string['glossary:approve'] = 'Items goedkeuren of goedgekeurde items verwerpen';
-$string['glossary:comment'] = 'Commentaar toevoegen';
+$string['glossary:comment'] = 'Opmerking toevoegen';
 $string['glossary:export'] = 'Items exporteren';
 $string['glossary:exportentry'] = 'Exporteer één item';
 $string['glossary:exportownentry'] = 'Exporteer één item van jou';
@@ -251,19 +241,13 @@ $string['indicator:socialbreadthdef'] = 'Woordenlijst sociaal';
 $string['indicator:socialbreadthdef_help'] = 'De deelnemer heeft dit percentage van de maatschappelijke betrokkenheid van de verklarende woordenlijstactiviteiten tijdens dit analyse-interval bereikt (niveaus = geen deelname, alleen deelnemer)';
 $string['indicator:socialbreadthdef_link'] = 'Learning_analytics_indicators#Social_breadth';
 $string['isglobal'] = 'Is dit een globale woordenlijst?';
-$string['isglobal_help'] = '<p>Enkel beheerders en andere gebruikers met de mogelijkheid site:doanything toegelaten kunnen een globale woordenlijst definiëren.</p>
-
-<p>Elke cursus kan een globale woordenlijst bevatten, maar vooral de startpagina is hiervoor geschikt.</p>
-
-<p>Het verschil met een gewone lokale woordenlijst is dat de items die erin gebruikt worden voor autolinks, in heel de site automatisch links aanmaken en niet alleen in de cursus waar de woordenlijst staat.</p>';
+$string['isglobal_help'] = 'Een globale woordenlijst heeft items die gelinkt kunnen worden over de hele site, eerder dan enkel binnen de cursus waarin de woordenlijst staat. Enkel beheerders een een woordenlijst globaal maken.';
 $string['letter'] = 'letter';
 $string['linkcategory'] = 'Link deze categorie automatisch';
-$string['linkcategory_help'] = '<p>Je kunt instellen of je categorieën automatisch wil linken of niet.</p>
-
-<p>Merk op: Het linken van categorieën is hoofdlettergevoelig.</p>';
+$string['linkcategory_help'] = 'Als woordenlijst autolinken is ingeschakeld en deze instelling is ingeschakeld, dan zal de categorienaam automatisch gelinkt worden wanneer die ergens in de cursus voorkomt. Wanneer een deelnemer een link naar een categorienaam volgt, dan zal die naar de "Blader per categorie"-pagina van die woordenlijst gestuurd worden.';
 $string['linking'] = 'Automatisch linken';
 $string['mainglossary'] = 'Hoofdwoordenlijst';
-$string['maxtimehaspassed'] = 'Sorry, maar de maximale tijd voor het bewerken van deze commentaar ({$a}) is verstreken!';
+$string['maxtimehaspassed'] = 'Sorry, maar de maximale tijd voor het bewerken van deze opmerking ({$a}) is verstreken!';
 $string['modulename'] = 'Woordenlijst';
 $string['modulename_help'] = 'Met de woordenlijstmodule kunnen deelnemers een lijst van definities laten maken en onderhouden, zoals een woordenboek of informatiebronnen verzamelen en organiseren.
 
@@ -286,13 +270,13 @@ $string['newentries'] = 'Nieuwe woordenlijstinvoer';
 $string['newglossary'] = 'Nieuwe woordenlijst';
 $string['newglossarycreated'] = 'De nieuwe woordenlijst is aangemaakt.';
 $string['newglossaryentries'] = 'Nieuwe invoer in de woordenlijst:';
-$string['nocomment'] = 'Geen commentaar gevonden';
-$string['nocomments'] = '(geen commentaar gevonden voor dit item)';
+$string['nocomment'] = 'Geen opmerking gevonden';
+$string['nocomments'] = '(geen opmerking gevonden voor dit item)';
 $string['noconceptfound'] = 'Geen concept of definitie gevonden.';
 $string['noentries'] = 'Geen items gevonden in dit deel';
 $string['noentry'] = 'Geen item gevonden';
 $string['nopermissiontodelcomment'] = 'Je kunt de commentaren van anderen niet verwijderen!';
-$string['nopermissiontodelinglossary'] = 'Je kunt geen commentaar toevoegen in deze woordenlijst!';
+$string['nopermissiontodelinglossary'] = 'Je kunt geen opmerking toevoegen in deze woordenlijst!';
 $string['nopermissiontoviewresult'] = 'Je kunt alleen naar de beoordelingen van je eigen items kijken';
 $string['notapproved'] = 'Woordenlijstitem is nog niet goedgekeurd.';
 $string['notcategorised'] = 'Niet gecategoriseerd';
@@ -328,52 +312,22 @@ $string['removeallglossarytags'] = 'Alle woordenlijst-tags';
 $string['resetglossaries'] = 'Verwijder items van';
 $string['resetglossariesall'] = 'Items uit alle woordenlijsten';
 $string['rssarticles'] = 'Aantal RSS recente artikels';
-$string['rssarticles_help'] = '<p>Met deze instelling kun je kiezen hoeveel artikels je in de RSS-feed wil zetten.</p>
-
-<p>Een getal tussen 5 en 20 zou goed moeten zijn voor de meeste woordenlijsten. Verhoog het getal als de woordenlijst erg veel gebruikt wordt.</p>';
+$string['rssarticles_help'] = 'Deze instelling bepaalt het aantal woordenlijstitems je in de RSS-feed wil zetten.
+Tussen 5 en 20 is over het algemeen acceptabel.';
 $string['rssfeed'] = 'RSS-feed';
 $string['rsssubscriberss'] = 'Toon de RSS-feed voor \'{$a}\' items';
 $string['rsstype'] = 'RSS-feed voor deze activiteit';
-$string['rsstype_help'] = '<p>Met deze optie kun je een RSS-feed maken van deze woordenlijst.</p>
-<p>Je kunt kiezen tussen twee types:</p>
-<ul>
-<li><B>Met auteur:</b>Met deze instelling zal in de gegenereerde feeds de naam van de auteur bij elk artikel staan.</li>
-<li><B>Zonder auteur:</b> Met deze instelling de naam van de auteur niet zal in de gegenereerde feeds staan.</li>
-</ul>';
+$string['rsstype_help'] = 'Om RSS-feeds voor deze activiteit in te schakelen, selecteer je ofwel concepten met auteur ofwel concepten zonder auteur die in de feed moeten opgenomen worden.';
 $string['search:activity'] = 'Woordenlijst - activiteitsinformatie';
 $string['search:entry'] = 'Woordenlijst - items';
 $string['searchindefinition'] = 'Zoek ook in definities';
 $string['secondaryglossary'] = 'Secundaire woordenlijst';
 $string['showall'] = 'Toon de link \'Alles\'';
-$string['showall_help'] = '<p>Je kunt de manier waarop een gebruiker door de woordenlijst kan bladeren, aanpassen. Zoeken, bladeren volgens
-categorieën of op datum zijn altijd zichtbaar, maar je kunt drie opties toevoegen.</p>
-
-<p><b>Toon speciaal</b> Maakt het mogelijk of onmogelijk om te bladeren volgens speciale tekens,
-zoals @, #, enz.</p>
-
-<p><b>Toon alfabet</b> Maakt het mogelijk of onmogelijk om te bladeren volgens letters.</p>
-
-<p><b>Toon alles</b> Maakt het mogelijk of onmogelijk om de inhoud van alle letters tegelijk te zien.</p>';
+$string['showall_help'] = 'Indien ingeschakeld, kunnen deelnemers door de hele woordenlijst bladeren.';
 $string['showalphabet'] = 'Toon links met alfabet';
-$string['showalphabet_help'] = '<p>Je kunt de manier waarop een gebruiker door de woordenlijst kan bladeren, aanpassen. Zoeken, bladeren volgens
-categorieën of op datum zijn altijd zichtbaar, maar je kunt drie opties toevoegen.</p>
-
-<p><b>Toon speciaal</b> Maakt het mogelijk of onmogelijk om te bladeren volgens speciale tekens,
-zoals @, #, enz.</p>
-
-<p><b>Toon alfabet</b> Maakt het mogelijk of onmogelijk om te bladeren volgens letters.</p>
-
-<p><b>Toon alles</b> Maakt het mogelijk of onmogelijk om de inhoud van alle letters tegelijk te zien.</p>';
+$string['showalphabet_help'] = 'Indien ingeschakeld kunnen deelnemers door de woordenlijst bladeren per letter van het alfabet.';
 $string['showspecial'] = 'Toon link \'Speciale tekens\'';
-$string['showspecial_help'] = '<p>Je kunt de manier waarop een gebruiker door de woordenlijst kan bladeren, aanpassen. Zoeken, bladeren volgens
-categorieën of op datum zijn altijd zichtbaar, maar je kunt drie opties toevoegen.</p>
-
-<p><b>Toon speciaal</b> Maakt het mogelijk of onmogelijk om te bladeren volgens speciale tekens,
-zoals @, #, enz.</p>
-
-<p><b>Toon alfabet</b> Maakt het mogelijk of onmogelijk om te bladeren volgens letters.</p>
-
-<p><b>Toon alles</b> Maakt het mogelijk of onmogelijk om de inhoud van alle letters tegelijk te zien.</p>';
+$string['showspecial_help'] = 'Indien ingeschakeld kunnen deelnemers door de woordenlijst bladeren door speciale tekens te gebruiken zoals @ en #.';
 $string['sortby'] = 'Sorteer op';
 $string['sortbycreation'] = 'Op datum van aanmaken';
 $string['sortbylastupdate'] = 'Op datum van laatste wijziging';
@@ -385,18 +339,10 @@ $string['tagarea_glossary_entries'] = 'Woordenlijstitems';
 $string['tagsdeleted'] = 'Woordenlijstitems zijn verwijderd';
 $string['totalentries'] = 'Totaal aantal items';
 $string['usedynalink'] = 'Link de items uit de woordenlijst automatisch';
-$string['usedynalink_help'] = '<p>Als je deze optie inschakelt, dan worden alle items in deze woordenlijst automatisch links en dat overal
-waar dat woord of die zinnen voorkomen binnen deze cursus. Dus ook in forumbijdragen,
-interne bronnen, weeksamenvattingen  enz.</p>
-<p>Merk op dat het inschakelen van linken er niet automatisch voor zorgt dat alle items gelinkt worden - het linken moet voor elk item individueel ingeschakeld worden.</p>
-
-<p>Als je een bepaald stuk tekst niet gelinkt wil zien (in een forumbijdrage, bijvoorbeeld) dan kun je
-&lt;nolink>- en &lt;/nolink>- tags rond de tekst zetten.</p>
-
-<p>Merk op dat categoriën ook gelinkt worden.</p>';
+$string['usedynalink_help'] = 'Als site-brede woordenlijst autolinken is ingeschakeld door een beheerder en deze instelling is ingeschakeld, dan zal het "Voeg een nieuw item toe"-formulier een optie hebben om dit item automatisch te linken waar het woord of de zin van dit concept voorkomt in de rest van de cursus.';
 $string['visibletabs'] = 'Zichtbare tabs';
 $string['warningstudentcapost'] = '(Alleen van toepassing als de woordenlijst niet de hoofdwoordenlijst is)';
 $string['withauthor'] = 'Items met auteur';
 $string['withoutauthor'] = 'Items zonder auteur';
 $string['writtenby'] = 'door';
-$string['youarenottheauthor'] = 'Je bent niet de auteur van deze commentaar, dus mag je hem niet wijzigen.';
+$string['youarenottheauthor'] = 'Je bent niet de auteur van deze opmerking, dus mag je hem niet wijzigen.';

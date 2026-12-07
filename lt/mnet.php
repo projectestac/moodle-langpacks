@@ -223,7 +223,7 @@ $string['showremote'] = 'Rodyti nuotolinius naudotojus';
 $string['ssl_acl_allow'] = 'SSO ACL: leisti naudotoją {$a->user} iš {$a->host}.';
 $string['ssl_acl_deny'] = 'SSO ACL: drausti naudotoją {$a->user} iš {$a->host}.';
 $string['sslverification'] = 'SSL patvirtinimas';
-$string['sslverification_help'] = 'Ši parinktis leidžia sukonfigūruoti saugos lygį, kai prisijungiate prie lygiaverčio kompiuterio naudojant HTTPS.
+$string['sslverification_help'] = 'Ši parinktis leidžia sukonfigūruoti saugumo lygį, kai prisijungiate prie lygiaverčio kompiuterio naudojant HTTPS.
 
 * Nėra: nėra saugumo lygio
 * Patvirtinti tik pagrindinį kompiuterį: patvirtina SSL sertifikato domeną
@@ -252,7 +252,7 @@ $string['userchangepasswordlink'] = '<br /> Savo slaptažodį galite pakeisti pr
 $string['usernotfullysetup'] = 'Jūsų paskyra neišsami. Grįžkite į <a href="{$a}">savo teikėjo</a> puslapį ir įsitikinkite, kad jūsų profilis užpildytas. Kai tai veiktų, gali prireikti atsijungti ir vėl prisijungti.';
 $string['usersareonline'] = 'Įspėjimas. Šiuo metu iš šio serverio prie jūsų svetainės yra prisijungusių naudotojų: {$a}.';
 $string['validated_by'] = 'Tai patikrinta tinklo: <code>{$a}</code>';
-$string['verifyhostandpeer'] = 'Patvirtinti tik prieglobą ir lygiavertę';
+$string['verifyhostandpeer'] = 'Tikrinti prieglobą ir lygiavertį mazgą';
 $string['verifyhostonly'] = 'Patvirtinti tik prieglobą';
 $string['verifysignature-error'] = 'Parašo patikrinti nepavyko, nes įvyko klaida.';
 $string['verifysignature-invalid'] = 'Parašo patikrinti nepavyko. Atrodo, kad ši mokamoji krova buvo pasirašyta ne jūsų.';

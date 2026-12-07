@@ -25,13 +25,13 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['allchildrenarecomplete'] = 'Visos žemesnės yra baigtos';
+$string['allchildrenarecomplete'] = 'Visos antrinės kompetencijos užbaigtos';
 $string['competencies'] = 'Kompetencijos';
 $string['competenciesarenotenabled'] = 'Kompetencijos neįjungtos.';
 $string['competenciessettings'] = 'Kompetencijų nustatymai';
 $string['competency'] = 'Kompetencija';
 $string['competencyframework'] = 'Kompetencijų sistema';
-$string['completeplanstask'] = 'Užbaigti mokymo planus, kurie praėję';
+$string['completeplanstask'] = 'Užbaigti mokymosi planus, kurių terminas suėjo';
 $string['coursecompetencyoutcome_complete'] = 'Užbaigti kompetenciją';
 $string['coursecompetencyoutcome_evidence'] = 'Prisegti įrodymą';
 $string['coursecompetencyoutcome_none'] = 'Nieko nedaryti';
@@ -47,14 +47,14 @@ $string['enablecompetencies_desc'] = 'Kompetencijos leidžia naudotojams būti �
 $string['errorcannotchangeapastduedate'] = 'Terminas pasibaigė; jis negali būti pakeistas.';
 $string['errorcannotsetduedateinthepast'] = 'Terminas negali būti nustatytas praeičiai.';
 $string['errorcannotsetduedatetoosoon'] = 'Nurodytas per ankstyvas baigimo terminas.';
-$string['errorcompetencyrule'] = 'Kurso kompetencijos taisyklė \'{$a}\' nežinoma';
-$string['errorcoursecompetencyrule'] = 'Kurso kompetencijos taisyklė \'{$a}\' nežinoma';
+$string['errorcompetencyrule'] = 'Kurso kompetencijos taisyklė „{$a}“ nežinoma';
+$string['errorcoursecompetencyrule'] = 'Kurso kompetencijos taisyklė „{$a}“ nežinoma';
 $string['errorinvalidcourse'] = 'Neteisingas kursas.';
-$string['errornocompetency'] = '{$a} kompetencija negali būti rasta';
-$string['errorplanstatus'] = 'Mokymosi plano \'{$a}\' būsena nežinoma';
+$string['errornocompetency'] = 'Kompetencija „{$a}“ nerasta';
+$string['errorplanstatus'] = 'Mokymosi plano „{$a}“ būsena nežinoma';
 $string['errorscalealreadyused'] = 'Skalė negali būti pakeista, nes ji jau naudojama.';
 $string['errorscaleconfiguration'] = 'Mastelis turi būti sukonfigūruotas pasirenkant numatytuosius ir įgudusius elementus.';
-$string['errorusercomptencystatus'] = 'Naudotojo kompetencijos būsena \'{$a}\' nežinoma';
+$string['errorusercomptencystatus'] = 'Naudotojo kompetencijos būsena „{$a}“ nežinoma';
 $string['eventcompetencycreated'] = 'Kompetencija sukurta.';
 $string['eventcompetencydeleted'] = 'Kompetencija panaikinta.';
 $string['eventcompetencyframeworkcreated'] = 'Kompetencijos sistema sukurta.';
@@ -96,8 +96,8 @@ $string['eventuserevidencecreated'] = 'Ankstesnio mokymosi įrodymas sukurtas.';
 $string['eventuserevidencedeleted'] = 'Ankstesnio mokymosi įrodymas ištrintas.';
 $string['eventuserevidenceupdated'] = 'Ankstesnio mokymosi įrodymas atnaujintas.';
 $string['evidence_competencyrule'] = 'Kompetencijos taisyklė buvo įvykdyta.';
-$string['evidence_coursecompleted'] = 'Kursas \'{$a}\' buvo užbaigtas.';
-$string['evidence_coursemodulecompleted'] = 'Veikla \'{$a}\' buvo užbaigta.';
+$string['evidence_coursecompleted'] = 'Kursas „{$a}“ buvo užbaigtas.';
+$string['evidence_coursemodulecompleted'] = 'Veikla „{$a}“ buvo užbaigta.';
 $string['evidence_courserestored'] = 'Įvertinimas buvo atkurtas kartu su kursu „{$a}“.';
 $string['evidence_evidenceofpriorlearninglinked'] = 'Ankstesnio mokymosi įrodymas \'{$a}\' buvo susietas.';
 $string['evidence_evidenceofpriorlearningunlinked'] = 'Ankstesnio mokymosi įrodymas \'{$a}\' buvo atsietas.';
@@ -165,8 +165,8 @@ $string['privacy:metadata:usermodified'] = 'Naudotojas, sukūręs arba pakeitęs
 $string['privacy:path:plans'] = 'Mokymosi planai';
 $string['privacy:path:relatedtome'] = 'Su manimi susiję';
 $string['privacy:path:userevidence'] = 'Ankstesnio mokymosi įrodymas';
-$string['proficient'] = 'Įgūdis';
-$string['pushcourseratingstouserplans'] = 'Nustatykite kurso reitingus individualiuose mokymosi planuose';
+$string['proficient'] = 'Įsisavinta';
+$string['pushcourseratingstouserplans'] = 'Perkelti kurso vertinimus į individualius mokymosi planus';
 $string['pushcourseratingstouserplans_desc'] = 'Numatyta kursų nustatymo reikšmė skirta atnaujinti individualius mokymosi planus, kai vertinamos kursų kompetencijos.';
 $string['rating'] = 'Reitingas';
 $string['syncplanscohorts'] = 'Sinchronizuoti planus iš mokymosi plano šablono junginių';
@@ -181,26 +181,26 @@ $string['taxonomy_practice'] = 'Praktika';
 $string['taxonomy_proficiency'] = 'Patirtis';
 $string['taxonomy_skill'] = 'Įgūdis';
 $string['taxonomy_value'] = 'Vertė';
-$string['usercommentedonacompetency'] = '{$a->fullname} pakomentavo kompetencijoje "{$a->competency}":
+$string['usercommentedonacompetency'] = '{$a->fullname} pakomentavo kompetenciją „{$a->competency}“:
 
 {$a->comment}
 
 Žiūrėti: {$a->url}';
-$string['usercommentedonacompetencyhtml'] = '<p>{$a->fullname} pakomentavo kompetencijoje "{$a->competency}":</p>
+$string['usercommentedonacompetencyhtml'] = '<p>{$a->fullname} pakomentavo kompetenciją „{$a->competency}“:</p>
 <div>{$a->comment}</div>
 <p>Peržiūrėkite: <a href="{$a->url}">{$a->urlname}</a>.</p>';
-$string['usercommentedonacompetencysmall'] = '{$a->fullname} pakomentavo kompetencijoje "{$a->competency}".';
-$string['usercommentedonacompetencysubject'] = '{$a} pakomentavo kompetencijoje.';
-$string['usercommentedonaplan'] = '{$a->fullname} pakomentavo mokymosi plane "{$a->plan}":
+$string['usercommentedonacompetencysmall'] = '{$a->fullname} pakomentavo kompetenciją „{$a->competency}“.';
+$string['usercommentedonacompetencysubject'] = '{$a} pakomentavo kompetenciją.';
+$string['usercommentedonaplan'] = '{$a->fullname} pakomentavo mokymosi planą „{$a->plan}“:
 
 {$a->comment}
 
 Žiūrėti: {$a->url}';
-$string['usercommentedonaplanhtml'] = '<p>{$a->fullname} pakomentavo mokymosi plane "{$a->plan}":</p>
+$string['usercommentedonaplanhtml'] = '<p>{$a->fullname} pakomentavo mokymosi planą „{$a->plan}“:</p>
 <div>{$a->comment}</div>
 <p>Peržiūrėkite: <a href="{$a->url}">{$a->urlname}</a>.</p>';
-$string['usercommentedonaplansmall'] = '{$a->fullname} pakomentavo mokymosi plane "{$a->plan}".';
-$string['usercommentedonaplansubject'] = '{$a} pakomentavo mokymosi plane';
+$string['usercommentedonaplansmall'] = '{$a->fullname} pakomentavo mokymosi planą „{$a->plan}“.';
+$string['usercommentedonaplansubject'] = '{$a} pakomentavo mokymosi planą.';
 $string['usercompetency'] = 'Naudotojo kompetencija';
 $string['usercompetencystatus_idle'] = 'Nenaudojamas';
 $string['usercompetencystatus_inreview'] = 'Peržiūrima';

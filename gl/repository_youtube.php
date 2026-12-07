@@ -26,16 +26,16 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['apierror'] = '{$a}';
-$string['apikey'] = 'Chave API';
+$string['apikey'] = 'Chave da API';
 $string['configplugin'] = 'Configuración do tipo de repositorio YouTube';
-$string['information'] = 'Obteña unha <a href="https://developers.google.com/youtube/v3/getting-started">Chave API de Google</a> para o seu sitio Moodle.';
+$string['information'] = 'Obteña unha <a href="https://developers.google.com/youtube/v3/getting-started">chave da API de Google</a> para o seu sitio Moodle.';
 $string['pluginname'] = 'Vídeos de YouTube';
-$string['privacy:metadata:repository_youtube'] = 'O engadido de repositorio de vídeos de YouTube almacena as preferencias do usuario e transmite os datos do usuario de Moodle ao sistema remoto.';
-$string['privacy:metadata:repository_youtube:searchtext'] = 'A consulta de busca de texto de usuario do repositorio YouTube.';
+$string['privacy:metadata:repository_youtube'] = 'O complemento de repositorio de vídeos de YouTube non garda ningún dato persoal, mais transmite datos do usuario dende Moodle ao sistema remoto.';
+$string['privacy:metadata:repository_youtube:searchtext'] = 'A consulta de texto da busca do usuario no repositorio de vídeos de YouTube';
 $string['search'] = 'Buscar vídeos';
 $string['sortby'] = 'Ordenar por';
 $string['sortpublished'] = 'Data de publicación';
 $string['sortrating'] = 'Puntuación';
 $string['sortrelevance'] = 'Relevancia';
-$string['sortviewcount'] = 'Contador de vistas';
+$string['sortviewcount'] = 'Número de visualizacións';
 $string['youtube:view'] = 'Empregar YouTube no selector de ficheiros';

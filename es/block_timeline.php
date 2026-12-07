@@ -49,5 +49,5 @@ $string['searchevents'] = 'Buscar por tipo o nombre de actividad';
 $string['sortbycourses'] = 'Ordenar por curso';
 $string['sortbydates'] = 'Ordenar por fecha';
 $string['timeline'] = 'Línea de tiempo';
-$string['timeline:myaddinstance'] = 'Añadir un nuevo bloque de línea de tiempo al Tablero';
+$string['timeline:myaddinstance'] = 'Añadir un nuevo bloque de línea de tiempo al Área personal';
 $string['viewcourse'] = 'Ver curso';

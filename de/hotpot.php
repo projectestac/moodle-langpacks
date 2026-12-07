@@ -35,10 +35,10 @@ $string['addquizchain'] = 'Quizreihe anlegen';
 $string['addquizchain_help'] = 'Sollen alle HotPots aus der Quizreihe hinzugefügt werden?
 
 **Nein**
-: nur ein HotPot wird zum Kurs hinzugefügt
+&nbsp; nur ein Quiz wird zum Kurs hinzugefügt
 
 **Ja**
-: Falls die Quelle eine **Quizdatei** ist, wird sie als Anfang einer Quizreihe behandelt und alle anderen HotPots der Quizreihe werden mit den gleichen Einstellungen ebenfalls zum Kurs hinzugefügt. Alle HotPots in der Quizreihe müssen jeweils zur nächsten Datei verlinken.
+&nbsp; Falls die Quelle eine **Quizdatei** ist, wird sie als Anfang einer Quizreihe behandelt und alle anderen HotPots der Quizreihe werden mit den gleichen Einstellungen ebenfalls zum Kurs hinzugefügt. Alle HotPots in der Quizreihe müssen jeweils zur nächsten Datei verlinken.
 
 Falls die Quelle ein **Verzeichnis** ist, werden alle erkennbaren HotPots aus dem Verzeichnis als Quizreihe mit gleichen Einstellungen zum Kurs hinzugefügt.
 
@@ -78,6 +78,9 @@ $string['closed'] = 'Diese Aktivität ist beendet.';
 $string['clues'] = 'Spurensuche';
 $string['completed'] = 'Beendet';
 $string['completioncompleted'] = 'Status "abgeschlossen" erforderlich';
+$string['completiondetail:completed'] = 'Den "Abgeschlossen" Status erreichen';
+$string['completiondetail:mingrade'] = 'Eine Bewertung von mindestens {$a} erhalten';
+$string['completiondetail:pass'] = 'Die Bestehensgrenze erreichen';
 $string['completionmingrade'] = 'Minimale Bewertung erforderlich';
 $string['completionpass'] = 'Bestehensgrenze erreichen';
 $string['completionwarning'] = 'Diese Felder sind deaktiviert, wenn "Keine Bewertung" oder "Keine Gewichtung" eingestellt sind.';
@@ -108,21 +111,21 @@ $string['delay3'] = 'Verzögerung 3';
 $string['delay3_help'] = 'Die Einstellung legt die Zeitdauer zwischen der Beendigung des HotPot-Quiz und der Rückkehr zum Moodlekurs fest.
 
 **Angegebene Zeit**
-: Die Kontrolle wird nach Ablauf der angegebenen Zeit (in Sekunden) an Moodle zurückgegeben.
+&nbsp; Die Kontrolle wird nach Ablauf der angegebenen Zeit an Moodle zurückgegeben.
 
 **Einstellung in der Quelldatei**
-: Die Kontrolle wird nach Ablauf der in der Quelldatei angegebenen Zeit (in Sekunden) an Moodle zurückgegeben.
+&nbsp; Die Kontrolle wird nach Ablauf der in der Quelldatei oder der Vorlagedatei angegebenen Zeit (in Sekunden) an Moodle zurückgegeben.
 
 **Warten, bis OK angeklickt wird**
-: Die Kontrolle wird an Moodle zurückgegeben, sobald die Nachricht zur Fertigstellung gezeigt  und per Tastendruck bestätigt wurde.
+&nbsp; Die Kontrolle wird an Moodle zurückgegeben, sobald die Nachricht zur Fertigstellung gezeigt  und per Tastendruck bestätigt wurde.
 
 **Nicht automatisch fortsetzen**
-: Die Kontrolle wird nicht an Moodle zurückgegeben, wenn das HotPot-Quiz abgeschlossen ist. Es ist freigestellt, was danach aufgerufen wird.
+&nbsp; Die Kontrolle wird nicht an Moodle zurückgegeben, wenn das HotPot-Quiz abgeschlossen ist. Es ist freigestellt, was danach aufgerufen wird.
 
 Beachten Sie, dass unabhängig von dieser Einstellung alle HotPot-Ergebnisse immer sofort in Moodle gespeichert werden, sobald das Quiz abgeschlossen oder abgebrochen wurde.';
 $string['delay3afterok'] = 'Warten, bis OK angeklickt wird';
 $string['delay3disable'] = 'Nicht automatisch fortsetzen';
-$string['delay3specific'] = 'Angegebene Zeit';
+$string['delay3specific'] = 'Spezifische Zeitangabe nutzen';
 $string['delay3summary'] = 'Verzögerungszeit am Ende des Quiz';
 $string['delay3template'] = 'Einstellung in der Quelldatei';
 $string['deleteallattempts'] = 'Alle Versuche löschen';
@@ -132,7 +135,7 @@ $string['duration'] = 'Dauer';
 $string['enablecache'] = 'HotPot-Cache';
 $string['enablecron'] = 'HotPot-Cron';
 $string['enablemymoodle'] = 'HotPots auf \'Meine Startseite\' zeigen';
-$string['enableobfuscate'] = 'MediaPlayer-Code verschleiern';
+$string['enableobfuscate'] = 'MediaPlayer-Code und Text verschleiern';
 $string['enableswf'] = 'Eingebettete SWF-Dateien erlauben';
 $string['entry_attempts'] = 'Versuche';
 $string['entry_dates'] = 'Daten';
@@ -172,14 +175,15 @@ $string['entrypage'] = 'Anfangsseite zeigen';
 $string['entrypage_help'] = 'Soll den Teilnehmer/innen eine Anfangsseite gezeigt werden, bevor die HotPot-Aktivität beginnt?
 
 **Ja**
-: Vor dem Beginn der HotPot-Aktivität wird den Teilnehmer/innen eine Anfangsseite gezeigt. Der Inhalt dieser Anfangsseite wird durch die \'Optionen für die HotPot-Anfangsseite\' festgelegt.
+&nbsp; Vor dem Beginn der HotPot-Aktivität wird den Teilnehmer/innen eine Anfangsseite gezeigt. Der Inhalt dieser Anfangsseite wird durch die \'Optionen für die HotPot-Anfangsseite\' festgelegt.
 
 **Nein**
-: Die HotPot-Aktivität beginnt, ohne dass die Teilnehmer/innen eine Anfangsseite sehen.
+&nbsp; Die HotPot-Aktivität beginnt, ohne dass die Teilnehmer/innen eine Anfangsseite sehen.
 
 Trainer/innen bekommen die Anfangsseite immer angezeigt, wenn sie auf die Übersicht zugreifen oder die Quizseite bearbeiten.';
 $string['entrypagehdr'] = 'Anfangsseite';
 $string['entrytext'] = 'Text der Anfangsseite';
+$string['error_disabledfilter'] = 'Die Mediendatei kann nicht angezeigt werden, weil die Einstellung "{$a}" auf dieser Seite deaktiviert ist.';
 $string['event_attempt_reviewed'] = 'HotPot Versuch überprüft';
 $string['event_attempt_reviewed_description'] = 'Nutzer/in mit der ID "{$a->userid}" hat einen Versuch in der HotPot-Aktivität mit der Kursmodul-ID "{$a->cmid}" überprüft';
 $string['event_attempt_reviewed_explanation'] = 'Nutzer/in hat gerade einen Versuch in einer HotPot-Aktivität überprüft';
@@ -205,20 +209,20 @@ $string['exit_feedback'] = 'Feedback auf der Endseite';
 $string['exit_feedback_help'] = 'Diese Optionen beeinflussen die Anzeige von Feedback auf der Endseite des HotPots:
 
 **Kapitelname als Titel**
-: Wenn diese Option aktiviert ist, wird der Kapitelname als Titel gezeigt.
+&nbsp; Wenn diese Option aktiviert ist, wird der Kapitelname als Titel der Abschlussseite angezeigt.
 
 **Ermutigung**
-: Wenn diese Option aktiviert ist, werden einige Ermutigungen gezeigt.
-: **> 90%**: Ausgezeichnet!
-: **> 60%**: Toll gemacht
-: **> 0%**: Guter Versuch
-: **= 0%**: Sind Sie in Ordnung?
+&nbsp;  Wenn diese Option aktiviert ist, werden einige Ermutigungen gezeigt. Die Ermutigung hängt von der HotPot Bewertung ab:
+&nbsp; **> 90%**: Ausgezeichnet!
+&nbsp; **> 60%**: Toll gemacht
+&nbsp; **> 0%**: Guter Versuch
+&nbsp; **= 0%**: Alles in Ordnung?
 
 **Kapitelbewertung für aktuellen Versuch**
-: Wenn diese Option aktiviert ist, wird eine Bewertung für den aktuellen Versuch gezeigt.
+&nbsp; Wenn diese Option aktiviert ist, wird eine Bewertung für den aktuellen Versuch auf der Abschlussseite angezeigt.
 
 **Kapitelbewertung**
-: Wenn diese Option aktiviert ist, wird die HotPot-Bewertung gezeigt.
+&nbsp; Wenn diese Option aktiviert ist, wird die HotPot-Bewertung auf der Abschlussseite angezeigt.
 
 Zusätzlich wird eine entsprechende Mitteilung gezeigt, falls die Bewertungsmethode auf \'Bester Versuch\' eingestellt ist und der aktuelle Versuch gleich oder besser als alle vorherigen war.';
 $string['exit_goodtry'] = 'Guter Versuch';
@@ -372,22 +376,22 @@ $string['navigation_give_up'] = 'Stopptaste';
 $string['navigation_help'] = 'Diese Einstellung legt die im Quiz benutzte Navigation fest:
 
 **Moodle-Navigation**
-: Die Moodle-Navigation wird im gleichen Fenster mit dem Test angezeigt
+&nbsp; Die Moodle-Navigationsleiste wird im gleichen Fenster mit dem Quiz oben angezeigt
 
 **Navigationsframe**
-: Die Moodle-Navigation wird in einem separaten Frame oberhalb des Quiz angezeigt
+&nbsp; Die Moodle-Navigationsleiste wird in einem separaten Frame oberhalb des Quiz angezeigt
 
 **Eingebettete Webseite**
-: Die Moodle-Navigation wird im gleichen Fenster angezeigt, wobei das Quiz in das Fenster eingebettet ist
+&nbsp; Die Moodle-Navigation wird im gleichen Fenster angezeigt, wobei das Quiz in das Fenster eingebettet ist
 
 **HotPot-Tasten**
-: Das Quiz wird zusammen mit den Navigationstasten von HotPot angezeigt, sofern die im Quiz definiert sind
+&nbsp; Das Quiz wird zusammen mit den Navigationstasten von HotPot angezeigt, sofern die im Quiz definiert sind
 
 **Einzelne Stopptaste**
-: Das Quiz wird zusammen mit einer Taste "Aufgeben" gezeigt, die sich oben auf der Seite befindet
+&nbsp; Das Quiz wird zusammen mit einer Taste "Aufgeben" gezeigt, die sich oben auf der Seite befindet
 
 **Keine**
-: Das Quiz wird ohne Navigationszusätze angezeigt. Erst nach der richtigen Beantwortung aller Fragen im Quiz wird weiter verzweigt, entweder zum Kurs zurück oder zum nächsten Quiz, abhängig von der Einstellung "Nächste Aktivität"';
+&nbsp; Das Quiz wird ohne Navigationszusätze angezeigt. Erst nach der richtigen Beantwortung aller Fragen im Quiz wird weiter verzweigt, entweder zum Kurs zurück oder zum nächsten Quiz, abhängig von der Einstellung "Nächste Aktivität"';
 $string['navigation_moodle'] = 'Moodle-Navigation (oben und seitlich)';
 $string['navigation_none'] = 'Ohne';
 $string['navigation_original'] = 'HotPot-Tasten';
@@ -409,31 +413,34 @@ $string['outputformat_help'] = 'Diese Einstellung legt das Format fest, um den I
 Die verfügbaren Ausgabeformate sind abhängig vom Typ der Quelldatei. Manche Dateitypen haben nur ein Ausgabeformat, während andere über mehrere Ausgabeformate verfügen.
 
 Die Einstellung "Optimal" zeigt den Inhalt jeweils angepasst für den verwendeten Browser an.';
-$string['outputformat_hp_6_jcloze_html'] = 'JCloze (v6) aus html';
-$string['outputformat_hp_6_jcloze_html_dropdown'] = 'DropDown aus html';
-$string['outputformat_hp_6_jcloze_html_findit_a'] = 'FindIt (a) aus html';
-$string['outputformat_hp_6_jcloze_html_findit_b'] = 'FindIt (b) aus html';
-$string['outputformat_hp_6_jcloze_html_jgloss'] = 'JGloss aus html';
-$string['outputformat_hp_6_jcloze_xml_anctscan'] = 'ANCT-Scan aus JCloze HP6 xml';
-$string['outputformat_hp_6_jcloze_xml_dropdown'] = 'DropDown aus JCloze HP6 xml';
-$string['outputformat_hp_6_jcloze_xml_findit_a'] = 'FindIt (a) aus JCloze HP6 xml';
+$string['outputformat_hp_6_jcloze_html'] = 'JCloze (v6) aus HP6 HTML';
+$string['outputformat_hp_6_jcloze_html_dropdown'] = 'DropDown aus HP6 HTML';
+$string['outputformat_hp_6_jcloze_html_findit_a'] = 'FindIt (a) aus HP6 HTML';
+$string['outputformat_hp_6_jcloze_html_findit_b'] = 'FindIt (b) aus HP6 HTML';
+$string['outputformat_hp_6_jcloze_html_jgloss'] = 'JGloss aus HP6 HTML';
+$string['outputformat_hp_6_jcloze_xml_anctscan'] = 'ANCT-Scan aus JCloze XML';
+$string['outputformat_hp_6_jcloze_xml_dropdown'] = 'DropDown aus JCloze XML';
+$string['outputformat_hp_6_jcloze_xml_findit_a'] = 'FindIt (a) aus JCloze XML';
 $string['outputformat_hp_6_jcloze_xml_findit_b'] = 'FindIt (b) aus JCloze HP6 xml';
-$string['outputformat_hp_6_jcloze_xml_jgloss'] = 'JGloss aus JCloze HP6 xml';
-$string['outputformat_hp_6_jcloze_xml_v6'] = 'JCloze (v6) xml aus HP6.XML';
-$string['outputformat_hp_6_jcloze_xml_v6_autoadvance'] = 'JCloze (v6) aus xml (Auto-advance)';
-$string['outputformat_hp_6_jcross_html'] = 'JCross (v6) aus html';
-$string['outputformat_hp_6_jcross_xml_v6'] = 'JCross (v6) aus xml';
-$string['outputformat_hp_6_jmatch_html'] = 'JMatch (v6) aus html';
-$string['outputformat_hp_6_jmatch_html_sort'] = 'JMatch Sort aus html';
-$string['outputformat_hp_6_jmatch_xml_flashcard'] = 'JMatch (flashcard) aus xml';
-$string['outputformat_hp_6_jmatch_xml_jmemori'] = 'JMemori aus xml';
-$string['outputformat_hp_6_jmatch_xml_sort'] = 'JMatch Sort aus xml';
+$string['outputformat_hp_6_jcloze_xml_jgloss'] = 'JGloss aus JCloze XML';
+$string['outputformat_hp_6_jcloze_xml_v6'] = 'JCloze (v6) aus XML';
+$string['outputformat_hp_6_jcloze_xml_v6_autoadvance'] = 'JCloze (v6) aus XML (Auto-advance)';
+$string['outputformat_hp_6_jcross_html'] = 'JCross (v6) aus HP6 HTML';
+$string['outputformat_hp_6_jcross_xml_v6'] = 'JCross (v6) aus XML';
+$string['outputformat_hp_6_jmatch_html'] = 'JMatch (v6) aus HP6 HTML';
+$string['outputformat_hp_6_jmatch_html_flashcard'] = 'JMatch (flashcard) aus HP6 HTML';
+$string['outputformat_hp_6_jmatch_html_intro'] = 'JMatch Intro aus HP6 HTML';
+$string['outputformat_hp_6_jmatch_html_jmemori'] = 'JMemori aus HP6 HTML';
+$string['outputformat_hp_6_jmatch_html_sort'] = 'JMatch Sort aus HP6 HTML';
+$string['outputformat_hp_6_jmatch_xml_flashcard'] = 'JMatch (flashcard) aus XML';
+$string['outputformat_hp_6_jmatch_xml_jmemori'] = 'JMemori aus XML';
+$string['outputformat_hp_6_jmatch_xml_sort'] = 'JMatch Sort aus XML';
 $string['outputformat_hp_6_jmatch_xml_v6'] = 'JMatch (v6) aus xml';
 $string['outputformat_hp_6_jmatch_xml_v6_plus'] = 'JMatch (v6+) aus xml';
 $string['outputformat_hp_6_jmix_html'] = 'JMix (v6) aus html';
 $string['outputformat_hp_6_jmix_xml_v6'] = 'JMix (v6) aus xml';
 $string['outputformat_hp_6_jmix_xml_v6_plus'] = 'JMix (v6+) aus xml';
-$string['outputformat_hp_6_jmix_xml_v6_plus_deluxe'] = 'JMix (v6+ with prefix, suffix with distractors) aus xml';
+$string['outputformat_hp_6_jmix_xml_v6_plus_deluxe'] = 'JMix (v6+ mit Prefix, Suffix mit Distraktoren) aus XML';
 $string['outputformat_hp_6_jmix_xml_v6_plus_keypress'] = 'JMix (v6+ with key press) aus xml';
 $string['outputformat_hp_6_jquiz_html'] = 'JQuiz (v6) aus html';
 $string['outputformat_hp_6_jquiz_xml_v6'] = 'JQuiz (v6) aus xml';
@@ -445,6 +452,20 @@ $string['outputformat_hp_6_sequitur_html'] = 'Sequitur (v6) aus html';
 $string['outputformat_hp_6_sequitur_html_incremental'] = 'Sequitur (v6) aus html, incremental scoring';
 $string['outputformat_hp_6_sequitur_xml'] = 'Sequitur (v6) aus xml';
 $string['outputformat_hp_6_sequitur_xml_incremental'] = 'Sequitur (v6) aus xml, incremental scoring';
+$string['outputformat_hp_7_jcloze_html'] = 'JCloze (v7) aus HP7 HTML';
+$string['outputformat_hp_7_jcloze_xml_v7'] = 'JCloze (v7) aus XML';
+$string['outputformat_hp_7_jcross_html'] = 'JCross (v7) aus HP7 HTML';
+$string['outputformat_hp_7_jcross_xml_v7'] = 'JCross (v7) aus XML';
+$string['outputformat_hp_7_jmatch_html'] = 'JMatch (v7) aus HP7 HTML';
+$string['outputformat_hp_7_jmatch_html_flashcard'] = 'JMatch (v7 flashcard) aus HP7 HTML';
+$string['outputformat_hp_7_jmatch_xml_flashcard'] = 'JMatch (v7 flashcard) aus XML';
+$string['outputformat_hp_7_jmatch_xml_v7'] = 'JMatch (v7) aus XML';
+$string['outputformat_hp_7_jmatch_xml_v7_plus'] = 'JMatch (v7+) aus XML';
+$string['outputformat_hp_7_jmix_html'] = 'JMix (v7) aus HP7 HTML';
+$string['outputformat_hp_7_jmix_xml_v7'] = 'JMix (v7) aus XML';
+$string['outputformat_hp_7_jmix_xml_v7_plus'] = 'JMix (v7+) aus XML';
+$string['outputformat_hp_7_jquiz_html'] = 'JQuiz (v7) aus HP7 HTML';
+$string['outputformat_hp_7_jquiz_xml_v7'] = 'JQuiz (v7) aus XML';
 $string['outputformat_html_ispring'] = 'iSpring-HTML-Datei';
 $string['outputformat_html_xerte'] = 'Xerte-HTML-Datei';
 $string['outputformat_html_xhtml'] = 'Standard-HTML-Datei';
@@ -535,14 +556,14 @@ $string['timedout'] = 'Zeit ist abgelaufen';
 $string['timelimit'] = 'Zeitlimit';
 $string['timelimit_help'] = 'Diese Einstellung legt die Maximaldauer für jeden Versuch fest.
 
-**Aus der Quelldatei**
-: Die Maximaldauer wird aus der Quelldatei oder aus der Vorlagedatei für dieses Ausgabeformat gelesen.
+**Aus der Quelldatei/Vorlagedatei**
+&nbsp;  Die Maximaldauer wird aus der Quelldatei oder aus der Vorlagedatei für dieses Ausgabeformat gelesen.
 
 **Vorgegebene Zeit**
-: Die in den Einstellungen zum HotPot festgelegte Maximaldauer gilt für alle Versuche. Diese Einstellung überschreibt mögliche Werte aus der Quelldatei, aus der Konfigurationsdatei oder aus der Vorlagedatei für dieses Ausgabeformat.
+&nbsp; Die in den Einstellungen zum HotPot festgelegte Maximaldauer gilt für alle Versuche. Diese Einstellung überschreibt mögliche Werte aus der Quelldatei, aus der Konfigurationsdatei oder aus der Vorlagedatei für dieses Ausgabeformat.
 
 **Deaktivieren**
-: Für die Versuche zum Quiz wird keine Maximaldauer festgelegt.
+&nbsp; Für die Versuche zum Quiz wird keine Maximaldauer festgelegt.
 
 Beachten Sie, dass bei der Wiederaufnahme eines Versuchs die Zeit genau an der Stelle weiterläuft, an der der Versuch vorher unterbrochen wurde.';
 $string['timelimitexpired'] = 'Die maximale Zeitdauer für diesen Versuch ist abgelaufen';

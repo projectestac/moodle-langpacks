@@ -25,6 +25,6 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['fieldtypelabel'] = 'Iškrentantis meniu';
-$string['pluginname'] = 'Iškrentantis meniu';
-$string['privacy:metadata'] = 'Iškrentančio meniu lauko komponentas nesaugo jokių asmeninių duomenų; jis naudoja lenteles, apibrėžtas mod_data.';
+$string['fieldtypelabel'] = 'Išskleidžiamasis meniu';
+$string['pluginname'] = 'Išskleidžiamasis meniu';
+$string['privacy:metadata'] = 'Išskleidžiamojo meniu lauko komponentas nesaugo jokių asmeninių duomenų; jis naudoja lenteles, apibrėžtas mod_data.';

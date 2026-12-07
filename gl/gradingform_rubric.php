@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['addcriterion'] = 'Engadir criterio';
 $string['additionalfeedback'] = 'Comentario adicional';
-$string['alwaysshowdefinition'] = 'Permitirlle aos usuarios obter unha vista previa da rúbrica empregada no módulo (do contrario a rúbrica só será visíbel após a cualificación)';
+$string['alwaysshowdefinition'] = 'Permitirlle aos usuarios obter unha vista previa da rúbrica empregada no módulo (do contrario a rúbrica só será visíbel despois da cualificación)';
 $string['backtoediting'] = 'Volver á edición';
 $string['confirmdeletecriterion'] = 'Confirma que quere eliminar este criterio?';
 $string['confirmdeletelevel'] = 'Confirma que quere eliminar este nivel?';
@@ -58,7 +58,7 @@ $string['levelsgroup'] = 'Grupo de niveles';
 $string['lockzeropoints'] = 'Calcular a cualificación cunha puntuación mínima da nota mínima acadábel para a rúbrica';
 $string['lockzeropoints_help'] = 'Este axuste só se aplica se a suma do número mínimo de puntos para cada criterio é maior qu 0. Se está marcada, a puntuación mínima da actividade será a nota mínima realizábel para a rúbrica. Se non está marcada, a puntuación mínima posible para a rúbrica asignarase coa nota mínima dispoñíbel para a actividade (que é 0 a non ser que se use unha escala).';
 $string['name'] = 'Nome';
-$string['needregrademessage'] = 'A definición da rúbrica foi cambiada após que este alumno fose cualificado. O alumno non pode ver esta rúbrica ata que vostede comprobe a rúbrica e actualice a cualificación.';
+$string['needregrademessage'] = 'A definición da rúbrica foi cambiada despois de que este alumno fose cualificado. O alumno non pode ver esta rúbrica ata que vostede comprobe a rúbrica e actualice a cualificación.';
 $string['notset'] = 'Non estabelecido';
 $string['pluginname'] = 'Rúbrica';
 $string['pointsvalue'] = '{$a} puntos';

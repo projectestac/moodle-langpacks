@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['login:addinstance'] = 'Engadir un novo bloque de acceso';
-$string['pluginname'] = 'Inicio de sesión';
-$string['privacy:metadata'] = 'O bloque de acceso só fornece unha forma de iniciar sesión e non gardar os datos en si.';
+$string['pluginname'] = 'Acceso';
+$string['privacy:metadata'] = 'O bloque de acceso só fornece unha forma de acceder e non garda ningún dato por si mesmo.';

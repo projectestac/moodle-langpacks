@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Riscado';
-$string['privacy:metadata'] = 'O engadido atto_strike non almacena datos persoais.';
+$string['privacy:metadata'] = 'O complemento atto_strike non almacena datos persoais.';

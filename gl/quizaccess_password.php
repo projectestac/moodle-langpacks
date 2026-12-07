@@ -27,6 +27,6 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['passworderror'] = 'O contrasinal introducido non é correcto';
 $string['pluginname'] = 'Regra de acceso por contrasinal';
-$string['privacy:metadata'] = 'O engadido de regra de acceso por contrasinal non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de regra de acceso por contrasinal non almacena ningún dato persoal.';
 $string['quizpassword'] = 'Contrasinal da proba';
 $string['requirepasswordmessage'] = 'Para responder este intento precisa de coñecer o contrasinal';

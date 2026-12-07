@@ -25,11 +25,17 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['advancedgrading'] = 'Ver os resultados de {$a}';
 $string['ajaxchoosescale'] = 'Escoller';
 $string['ajaxclicktoclose'] = 'Escolla esta caixa para retirala';
 $string['ajaxerror'] = 'Erro';
 $string['ajaxfailedupdate'] = 'Non foi posíbel actualizar [1] cara a [2]';
 $string['ajaxfieldchanged'] = 'O campo que está a editar actualmente cambiou. Quere usar o valor actualizado?';
+$string['aria:dropdowncolumns'] = 'Atopáronse columnas contraídas';
+$string['cellactions'] = 'Accións da cela';
+$string['clearsearch'] = 'Borrar os usuarios buscados';
+$string['collapsedcolumns'] = 'Columnas contraídas <span class="badge rounded-pill bg-primary text-white ms-1" data-collapse="count">{$a}</span>';
+$string['editingmode_title'] = 'Editando o informe do cualificador';
 $string['eventgradereportviewed'] = 'Visto o informe do cualificador';
 $string['grader:manage'] = 'Administrar o informe do cualificador';
 $string['grader:view'] = 'Ver o informe do cualificador';
@@ -51,13 +57,14 @@ $string['privacy:metadata:preference:grade_report_showaverages'] = 'Indica se se
 $string['privacy:metadata:preference:grade_report_showcalculations'] = 'Indica se se amosa ou non unha icona da calculadora para cada elemento de cualificación e categoría con un indicador visual que calcula un elemento de cualificación cando a edición está activada';
 $string['privacy:metadata:preference:grade_report_showeyecons'] = 'Indica se se amosa a icona amosar/agochar para cada cualificación para controlar a súa visibilidade';
 $string['privacy:metadata:preference:grade_report_showlocks'] = 'Indica se se amosa unha icona de bloqueo/desbloqueo para cada cualificación para controlar se a cualificación pode ser actualizada automaticamente pola actividade relacionada cando a edición está activada';
-$string['privacy:metadata:preference:grade_report_shownumberofgrades'] = 'Indica se se amosa entre parénteses após cada media o número de cualificacións empregadas ao calcular a media';
+$string['privacy:metadata:preference:grade_report_shownumberofgrades'] = 'Indica se se amosa entre parénteses despois de cada media o número de cualificacións empregadas ao calcular a media';
 $string['privacy:metadata:preference:grade_report_showonlyactiveenrol'] = 'Indica se se amosan só os usuarios inscritos activos (non suspendidos) no informe do libro de cualificacións ou en todos os usuarios matriculados';
 $string['privacy:metadata:preference:grade_report_showquickfeedback'] = 'Indica se se amosa unha caixa de entrada de texto de comentario cun bordo punteado para cada cualificación, permitindo que os comentarios para moitas notas sexan editadas ao mesmo tempo';
 $string['privacy:metadata:preference:grade_report_showranges'] = 'Indica se se amosa unha fila adicional co intervalo para cada categoría e elemento de cualificación';
 $string['privacy:metadata:preference:grade_report_showuserimage'] = 'Indica se se amosa a imaxe de perfil do usuario a carón do nome';
 $string['privacy:metadata:preference:grade_report_studentsperpage'] = 'O número de alumnos que presentar por páxina no informe do cualificador.';
 $string['privacy:request:preference:grade_report_grader_collapsed_categories'] = 'Ten algunhas categorías de libro de cualificacións no curso «{$a->name}»';
+$string['reopencolumn'] = 'Expandir a columna {$a}';
 $string['summarygrader'] = 'Unha táboa cos nomes dos alumnos na primeira columna, con actividades avaliábeis agrupadas por curso e categoría no alto.';
 $string['useractivityfeedback'] = 'Comentario {$a}';
 $string['useractivitygrade'] = 'Cualificación de {$a}';

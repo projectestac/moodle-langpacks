@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['helplinktext'] = 'Gardado automático';
-$string['pluginname'] = 'Gardado automático «diminuto»';
+$string['pluginname'] = 'Gardado automático';
 $string['privacy:metadata:database:tiny_autosave'] = 'Unha táboa que almacena datos de sesión de gardado automático para o editor TinyMCE';
 $string['privacy:metadata:database:tiny_autosave:drafttext'] = 'O contido do texto da sesión de gardado automático';
 $string['privacy:metadata:database:tiny_autosave:timemodified'] = 'A última vez que se modificou a sesión de gardado automático';

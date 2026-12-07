@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['dataformat'] = 'Microsoft Excel (.xlsx)';
-$string['privacy:metadata'] = 'O engadido de formato de datos Excel non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato de datos Excel non almacena ningún dato persoal.';
 $string['shortname'] = 'Excel';

@@ -25,6 +25,6 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['notavailable'] = 'Este cuestionario non está dispoñíbel actualmente.';
+$string['notavailable'] = 'Esta proba non está dispoñíbel neste momento.';
 $string['pluginname'] = 'Regra de acceso por data de apertura e peche';
-$string['privacy:metadata'] = 'O complemento de Regra de acceso por data de apertura e peche de cuestionario non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento Regra de acceso por data de apertura e peche da proba non almacena ningún dato persoal.';

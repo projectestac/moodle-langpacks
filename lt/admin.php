@@ -273,7 +273,7 @@ $string['configenablecalendarexport'] = 'Įjungti eksportavimą į kalendorius a
 $string['configenablecomments'] = 'Įjungti komentarus';
 $string['configenablecourserequests'] = 'Jei įjungta, naudotojai, galintys prašyti naujų kursų (moodle/course:request), turės galimybę prašyti kursų. Ši funkcija neleidžiama jokiems numatytiesiems vaidmenims. Ji gali būti taikoma sistemos ar kategorijos kontekste.';
 $string['configenabledevicedetection'] = 'Įjungia mobiliųjų įrenginių, išmaniųjų telefonų, planšetės ar numatytų įrenginių (kompiuterių, nešiojamų kompiuterių ir kitų) atpažinimą temoms ir kitoms savybėms.';
-$string['configenablemobilewebservice'] = 'Įgalinti mobilias paslaugas oficialiai "Moodle" programėlei arba kitų programėlių užklausoms. Norėdami sužinoti daugiau, skaitykite {$a}';
+$string['configenablemobilewebservice'] = 'Moodle programėlei reikalingos mobiliosios paslaugos. Jei svetainė naudoja HTTPS, mobiliosios paslaugos įjungtos pagal numatytuosius nustatymus. Norėdami sužinoti daugiau, skaitykite {$a}.';
 $string['configenablerssfeeds'] = 'Jei įjungta, gausite RSS informacijos santraukas iš visos svetainės, pavyzdžiui, dienoraščių, forumų, duomenų bazių ir žodynų. Norėdami matyti visus pakeitimus, RSS informacijos santraukas turite įjungti ir atskiruose kurso veiklose.';
 $string['configenablerssfeedsdisabled'] = 'Neprieinama, nes RSS informacijos santraukos išjungtos visoje svetainėje. Norėdami jas įjungti, eikite į Administratoriaus konfigūracija dalį Kintamųjų parametrai.';
 $string['configenablerssfeedsdisabled2'] = 'RSS kanalai šiuo metu yra išjungti svetainės lygiu. Jie gali būti įjungti naudojant išplėstines svetainės administravimo funkcijas.';
@@ -725,7 +725,7 @@ $string['gradebookroles'] = 'Įvertinti vaidmenys';
 $string['gradeexport'] = 'Pirminis įvertinimų eksportavimo metodas';
 $string['gradeexportdefault'] = 'Numatytasis įvertinimo eksporto metodas';
 $string['gravatardefaulturl'] = 'Gravatar numatytojo vaizdo URL';
-$string['gravatardefaulturl_help'] = '„Gravatar“ turi būti rodomas numatytasis vaizdas, jei jis negali rasti paveikslėlio tam tikram naudotojui. Pateikite visą vaizdo URL. Jei paliksite šį nustatymą tuščią, „Moodle“ bandys naudoti tinkamiausią numatytąjį vaizdą jūsų žiūrimam puslapiui. Taip pat atminkite, kad „Gravatar“ turi daugybę kodų, kuriuos galima naudoti <a href="https://en.gravatar.com/site/implement/images/#default-image">numatytiesiems vaizdams generuoti</a>.';
+$string['gravatardefaulturl_help'] = '„Gravatar“ reikia numatytojo vaizdo, kuris rodomas, jei naudotojo paveikslėlio rasti nepavyksta. Pateikite visą vaizdo URL. Numatytųjų vaizdų generavimo kodai pateikiami puslapyje <a href="https://docs.gravatar.com/api/avatars/images/">Gravatar for Developers - Avatar Requests</a>.';
 $string['group_customfield'] = 'Grupuoti pasirinktinius laukus';
 $string['groupenrolmentkeypolicy'] = 'Grupės įregistravimo raktų strategija';
 $string['groupenrolmentkeypolicy_desc'] = 'Jei įjungta, grupės registracijos raktai bus tikrinami pagal reikalavimus slaptažodžiui kaip nurodyta anksčiau pateiktuose nustatymuose.';
@@ -748,9 +748,24 @@ $string['hiddenuserfields'] = 'Slėpti naudotojo laukus';
 $string['hidefromall'] = 'Slėpti nuo visų naudotojų';
 $string['hidefromnone'] = 'Neslėpti nuo nieko';
 $string['hidefromstudents'] = 'Slėpti nuo besimokančiųjų';
-$string['hookcallbacks'] = 'Priešpriešinės iškvietos';
+$string['hookcallbacknotcallable'] = 'Šio atgalinio iškvietimo negalima iškviesti. Gali būti, kad klasė ar metodas neegzistuoja arba metodas nėra viešas.';
+$string['hookcallbacks'] = 'Atgaliniai iškvietimai';
+$string['hookcallbacks_help'] = 'Atgalinių iškvietimų, kurie iškviečiami suveikus kabliui, sąrašas.
+
+Rodoma tvarka yra tvarka, kuria atgaliniai iškvietimai iškviečiami.
+
+Didesnio prioriteto atgalinis iškvietimas iškviečiamas anksčiau nei mažesnio prioriteto.';
+$string['hookclassmissing'] = 'Kablio klasė nerasta';
+$string['hookclassmissing_desc'] = 'Kablių aptikimo agentas grąžino klasę, kurios nėra.';
 $string['hookconfigoverride'] = 'Perrašytas';
+$string['hookconfigoverride_help'] = 'Šio atgalinio iškvietimo apibrėžtis perrašyta svetainės konfigūracijos faile config.php';
+$string['hookdeprecates'] = 'Nebenaudojami atgaliniai iškvietimai';
 $string['hookdescription'] = 'Aprašymas';
+$string['hookdescriptionmissing'] = 'Kablys neturi aprašymo metodo';
+$string['hookname'] = 'Kablys';
+$string['hooksoverview'] = 'Kablių apžvalga';
+$string['hookunknown'] = 'Kablys nerastas';
+$string['hookunknown_desc'] = 'Objektas, kurį stebi šis atgalinis iškvietimas, nepasiekiamas. Galbūt jis pašalintas ar pervadintas arba jo nėra šioje Moodle versijoje.';
 $string['hostname'] = 'Host pavadinimas';
 $string['htmleditor'] = 'HTML rengyklė';
 $string['htmleditorsettings'] = 'HTML rengyklės parametrai';
@@ -760,10 +775,9 @@ $string['httpsecurity'] = 'HTTP sauga';
 $string['iconvrequired'] = 'Būtina įdiegti ICONV plėtinį.';
 $string['igbinary322buggyversion'] = 'Svetainėje įdiegtas php-igbinary plėtinys gali sukelti problemų dirbant su PHP 7.2. Jums rekomenduojama atnaujinti į php-igbinary 3.2.5 arba naujesnę versiją arba į PHP 7.3 ar naujesnę versiją.';
 $string['ignore'] = 'Nepaisyti';
-$string['importantupdates_content'] = '<p>„Moodle 5.0“, kurį planuojama išleisti 2025 m. balandį, Pokalbių ir Apklausų veiklos
-bus pašalintos iš „Moodle“ branduolio. Jos bus prieinamos kaip papildiniai
-<a href="https://moodle.org/plugins/">„Moodle“ papildinių katalogas</a>.</p>
-<p>Jei norite svetainėje ir toliau naudoti Pokalbių ar Apklausų veiklas, prieš atnaujindami „Moodle 5.0“ galėsite jas įdiegti kaip papildinius.</p>';
+$string['importantupdates_content'] = '<p>Moodle 5.0 versijoje Pokalbių ir Apklausų veiklos pašalintos iš Moodle branduolio. Jos prieinamos kaip papildiniai
+<a href="https://moodle.org/plugins/">Moodle papildinių kataloge</a>.</p>
+<p>Jei svetainėje norite ir toliau naudoti Pokalbių ar Apklausų veiklas, atnaujindami Moodle į 5.0 versiją galite jas įdiegti kaip papildinius.</p>';
 $string['importantupdates_title'] = 'Svarbus atnaujinimas dėl Pokalbių ir Apklausų veiklų';
 $string['includemoduleuserdata'] = 'Įtraukti modulių naudotojų duomenis';
 $string['incompatibleblocks'] = 'Nesuderinami blokai';
@@ -872,6 +886,7 @@ $string['managelang'] = 'Tvarkyti';
 $string['manageqbanks'] = 'Tvarkyti klausimų banko papildinius';
 $string['manageqbehaviours'] = 'Tvarkyti klausimų elgseną';
 $string['manageqtypes'] = 'Tvarkyti klausimų tipus';
+$string['marketplaceavailablenotice'] = 'Naršykite ir atsisiųskite papildinius svetainėje <a href="{$a}" target="_blank" rel="noopener noreferrer">Moodle Marketplace <i class="fa fa-external-link" role="img" aria-label="Atsidaro naujame lange" title="Atsidaro naujame lange"></i></a>.';
 $string['maturity100'] = 'Beta';
 $string['maturity150'] = 'Kandidatinė versija';
 $string['maturity200'] = 'Stabili versija';
@@ -925,6 +940,7 @@ $string['mnetrestore_extusers_noadmin'] = '<strong>Pastaba:</strong> šis atsarg
 $string['mnetrestore_extusers_switchuserauth'] = 'Nuotolinio „Moodle“ tinklo naudotojas {$a->username} (iš {$a->mnethosturl}) persijungė į vietinį {$a->auth} autentifikuotą naudotoją.';
 $string['mobilenotconfiguredwarning'] = 'Moodle programėlė neįjungta.';
 $string['modassignmentinuse'] = 'Jūsų svetainėje tebenaudojamas 2.2 papildinys „Užduotis 2.2“. Prieš atnaujindami turite: 1) sukurti atsarginę visų Užduotis 2.2 veiklų, kurias norite išsaugoti, kopiją ir atkurti jas kaip užduotis, ir 2) iš duomenų bazės ištrinti visus užduočių 2.2 duomenis.';
+$string['modassignmentsubpluginsexist'] = 'Gali būti užduoties 2.2 papildinio papildinių. Prieš naujinant būtina pašalinti aplanką mod/assignment ir visus jo papildinio papildinius.';
 $string['modeditdefaults'] = 'Numatytosios veiklos parametrų reikšmės';
 $string['modsettings'] = 'Tvarkyti veiklas';
 $string['modulesecurity'] = 'Modulio sauga';
@@ -990,7 +1006,7 @@ $string['notifyloginthreshold'] = 'El. pašto pranešimų riba';
 $string['notloggedinroleid'] = 'Lankytojų vaidmuo';
 $string['numberofmissingstrings'] = 'Trūkstamų eilučių skaičius: {$a}';
 $string['numberofstrings'] = 'Bendras eilučių skaičius: {$a->strings}<br />trūksta: {$a->missing} ({$a->missingpercent}&nbsp;%)';
-$string['oauthrefreshtokenexpired'] = 'Vienos iš „OAuth“ paslaugų {$a->issuer} atnaujinimo prieigos raktas jūsų svetainėje {$a->siteurl} nebegalioja. Tai apribos bet kokių priedų, naudojančių šią paslaugą, funkcionalumą. Norėdami išspręsti šią problemą, apsilankykite „OAuth 2 Services“ konfigūracijos puslapyje ir šios paslaugos lentelės eilutėje spustelėkite piktogramą „Prijungti sistemos paskyrą“. Būtinai kiekvieną kartą prisijunkite naudodami tą pačią „OAuth“ sistemos paslaugos paskyrą.';
+$string['oauthrefreshtokenexpired'] = 'OAuth 2 paslaugos {$a->issuer} atnaujinimo prieigos raktas jūsų svetainėje {$a->siteurl} nebegalioja. Tai apribos visų šią paslaugą naudojančių papildinių funkcionalumą. Norėdami tai ištaisyti, atidarykite OAuth 2 paslaugų konfigūravimo puslapį ir šios paslaugos lentelės eilutėje spustelėkite piktogramą „Prijungti sistemos paskyrą“. Kiekvieną kartą būtinai prisijunkite naudodami tą pačią OAuth 2 sistemos paslaugos paskyrą.';
 $string['oauthrefreshtokenexpiredshort'] = 'Baigėsi {$a->issuer} „OAuth“ atnaujinimo prieigos raktas jūsų svetainėje {$a->siteurl}.';
 $string['onlynoreply'] = 'Tik kai nuo adreso be galimybės atsakyti';
 $string['opcacherecommended'] = 'PHP operacinės kodo talpyklos kaupimas pagerina našumą ir sumažina atminties poreikį, rekomenduojamas ir visiškai palaikomas OPcache plėtinys.';
@@ -1142,7 +1158,7 @@ $string['proxyport'] = 'Tarpinio serverio prievadas';
 $string['proxytype'] = 'Tarpinio serverio tipas';
 $string['proxyuser'] = 'Tarpinio serverio naudotojo vardas';
 $string['purgecaches'] = 'Valyti visas talpyklas';
-$string['purgecachesconfirm'] = '„Moodle“ gali talpinti temas, „Javascript“, kalbos eilutes, filtruotą tekstą, RSS informacijos santraukas ir daug kitų apskaičiuotų duomenų vienetų. Išvalius tokias talpyklas, šie duomenys bus panaikinti iš serverio, o naršyklės turės pakartotinai gauti duomenis, kad galėtumėte būti įsitikinę, jog peržiūrite pačias naujausias dabartinio kodo sukurtas reikšmes. Valyti talpyklas nepavojinga, bet svetainė gali veikti lėčiau, kol serveris ir klientai skaičiuos ir talpins naują informaciją.';
+$string['purgecachesconfirm'] = '„Moodle“ gali talpinti temas, JavaScript, kalbos eilutes, filtruotą tekstą, RSS informacijos santraukas ir daug kitų apskaičiuotų duomenų vienetų. Išvalius tokias talpyklas, šie duomenys bus panaikinti iš serverio, o naršyklės turės pakartotinai gauti duomenis, kad galėtumėte būti įsitikinę, jog peržiūrite pačias naujausias dabartinio kodo sukurtas reikšmes. Valyti talpyklas nepavojinga, bet svetainė gali veikti lėčiau, kol serveris ir klientai skaičiuos ir talpins naują informaciją.';
 $string['purgecachesfinished'] = 'Visos talpyklos buvo išvalytos';
 $string['purgecachesnoneselected'] = 'Pasirinkite vieną ar daugiau talpyklų, kurias norite išvalyti';
 $string['purgecachespage'] = 'Išvalyti talpyklas';
@@ -1601,9 +1617,9 @@ $string['userbulk'] = 'Masiniai naudotojo veiksmai';
 $string['userbulkdownload'] = 'Eksportuoti naudotojus kaip';
 $string['userdefaultpreferences'] = 'Naudotojo numatytosios parinktys';
 $string['userfeedbackafterupgrade'] = 'Po kiekvieno didesnio atnaujinimo';
-$string['userfeedbackencouragement'] = '<p>Moodle 3.9 ir naujesnėje versijoje įtraukta nauja funkcija, kuri suteikia vartotojams galimybę teikti atsiliepimus apie Moodle programinę įrangą Moodle būstinei per išorinę apklausų svetainę, kurią priglobia Moodle būstinė. Jokia naudotoją identifikuojanti informacija nepersiunčiama į apklausos svetainę.</p>
+$string['userfeedbackencouragement'] = '<p>Moodle turi funkciją, kuri suteikia naudotojams galimybę teikti atsiliepimus apie Moodle programinę įrangą per išorinę apklausų svetainę, kurią priglobia Moodle būstinė. Jokia naudotoją identifikuojanti informacija nepersiunčiama į apklausos svetainę.</p>
 <p>Moodle būstinė stengiasi būti atvira ir skaidri savo duomenų rinkimo praktika. Taigi norime įsitikinti, kad žinote ir kontroliuojate šią funkciją.</p>
-<p>Naudotojų atsiliepimai labai padės „Moodle“ būstinei tobulinti „Moodle“ programinę įrangą. Norėdami įjungti šią funkciją, eikite į <a href="{$a}">Atsiliepimų nustatymus</a>.</p>';
+<p>Naudotojų atsiliepimai padeda „Moodle“ būstinei tobulinti „Moodle“ programinę įrangą. Norėdami įjungti šią funkciją, eikite į <a href="{$a}">Atsiliepimų nustatymus</a>.</p>';
 $string['userfeedbacknextreminder'] = 'Kito atsiliepimo priminimas';
 $string['userfeedbacknextreminder_desc'] = 'Kada turėtume paprašyti naudotojo vėl pateikti atsiliepimą?';
 $string['userfeedbackperiodically'] = 'Periodiškai';

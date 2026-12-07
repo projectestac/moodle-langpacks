@@ -25,8 +25,14 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['allusersnum'] = 'Todos os usuarios ({$a})';
 $string['eventgradereportviewed'] = 'Visto o informe de cualificacións do usuario';
+$string['gotonextreport'] = 'Ir ao informe do seguinte usuario';
+$string['gotopreviousreport'] = 'Ir ao informe do usuario anterior';
 $string['pluginname'] = 'Informe do usuario';
 $string['privacy:metadata:preference:gradereport_user_view_user'] = 'Se se quere ver o informe como usuario actual ou outro usuario nos informes do libro de cualificacións';
 $string['tablesummary'] = 'A táboa está organizada como unha lista de elementos cualificados, incluíndo categorías de elementos cualificados. Cando os elementos estean nunha categoría, serán indicados como tales.';
 $string['user:view'] = 'Ver o seu propio informe de cualificación';
+$string['userreport_user'] = 'Informe do usuario';
+$string['userreportdesc'] = 'Os informes de usuario inclúen as cualificacións, os comentarios e o total do curso de cada usuario.';
+$string['userreports'] = 'Busque un usuario para ver o seu informe';

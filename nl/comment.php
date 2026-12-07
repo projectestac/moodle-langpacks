@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['comment'] = 'Opmerking';
-$string['commenter'] = 'Commentaar';
+$string['commenter'] = 'Opmerkingen van';
 $string['comments'] = 'Opmerkingen';
 $string['commentsubcontext'] = 'Opmerkingen';
 $string['privacy:metadata:comment'] = 'Bewaart opmerkingen van gebruikers.';

@@ -25,6 +25,6 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['downloadas'] = 'Parsisiųsti duomenis kaip';
+$string['downloadas'] = 'Atsisiųsti lentelės duomenis kaip';
 $string['missingrequiredfields'] = 'Trūksta vieno ar daugiau būtinų filtrų ({$a})';
 $string['privacy:metadata'] = 'Table API šiuo metu nesaugomi jokie naudotojo duomenys';

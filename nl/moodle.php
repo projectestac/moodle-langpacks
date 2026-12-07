@@ -56,7 +56,7 @@ $string['addactivity'] = 'Activiteit toevoegen';
 $string['addactivitytosection'] = 'Voeg een activiteit toe aan sectie \'{$a}\'';
 $string['addadmin'] = 'Voeg beheerder toe';
 $string['addblock'] = 'Blok toevoegen';
-$string['addcomment'] = 'Notitie toevoegen';
+$string['addcomment'] = 'Voeg een opmerking toe...';
 $string['addcondition'] = 'Voorwaarde toevoegen';
 $string['addcontent'] = 'Inhoud toevoegen';
 $string['addcountertousername'] = 'Gebruiker toevoegen door een getal achter de gebruikersnaam te zetten';
@@ -313,10 +313,10 @@ $string['collapse'] = 'Samenklappen';
 $string['collapseall'] = 'Alles samenklappen';
 $string['collapsecategory'] = '{$a} samenklappen';
 $string['comebacklater'] = 'Kom alstublieft later terug.';
-$string['commentincontext'] = 'Zoek deze notitie in haar context';
-$string['comments'] = 'Notities';
+$string['commentincontext'] = 'Zoek deze opmerking in haar context';
+$string['comments'] = 'Opmerkingen';
 $string['commentscount'] = 'Opmerkingen ({$a})';
-$string['commentsnotenabled'] = 'commentaarfunctie niet ingeschakeld';
+$string['commentsnotenabled'] = 'Opmerkingenfunctie niet ingeschakeld';
 $string['commentsrequirelogin'] = 'Je moet aangemeld zijn om commentaren te zien';
 $string['comparelanguage'] = 'Vergelijk en bewerk huidige taal';
 $string['complete'] = 'Voltooid';
@@ -453,7 +453,7 @@ $string['coursereports'] = 'Cursusrapporten';
 $string['courserequest'] = 'Nieuwe cursus aanvragen';
 $string['courserequestdetails'] = 'Details van je gevraagde cursus';
 $string['courserequestfailed'] = 'Door een onbekende fout kon je aanvraag voor een nieuwe cursus niet bewaard worden.';
-$string['courserequestintro'] = 'Gebruik dit formulier om je site-beheerders te vragen een nieuwe cursus te maken.<br />Probeer zo veel mogelijk informatie te geven, zodat de site-beheerders begrijpen waarom je deze nieuwe cursus zou willen.';
+$string['courserequestintro'] = 'Gebruik dit formulier om je site-beheerders te vragen een nieuwe cursus te maken.<br />Probeer zo veel mogelijk informatie te geven, <br />zodat de site-beheerders begrijpen waarom je deze nieuwe cursus zou willen.';
 $string['courserequestreason'] = 'Motiveer je aanvraag voor een nieuwe cursus';
 $string['courserequestroleerror'] = 'De rol van de maker in de nieuwe cursusconfiguratie is niet geldig. Zie <a href="{$a}">user policies</a>.';
 $string['courserequestsuccess'] = 'Cursusaanvraag ingestuurd.';
@@ -480,7 +480,7 @@ $string['coursestart'] = 'Cursus start';
 $string['coursesummary'] = 'Samenvatting cursus';
 $string['coursesummary_help'] = 'Een korte beschrijving van je cursus. Wat je hier toevoegt, verschijnt in zoekresultaten.';
 $string['coursetitle'] = 'Cursus: {$a->course}';
-$string['coursetitlebulkediting'] = 'Cursus bulksgewijs bewerken: {$a->course}';
+$string['coursetitlebulkediting'] = 'Cursus met bulkacties bewerken: {$a->course}';
 $string['coursetitleediting'] = 'Cursus bewerken: {$a->course}';
 $string['courseupdates'] = 'Cursusupdates';
 $string['coursevisibility'] = 'Cursus zichtbaarheid';
@@ -606,7 +606,7 @@ $string['digitalminor'] = 'Digitale minderjarige.';
 $string['digitalminor_desc'] = 'Vraag je ouders / voogd om contact op te nemen met:';
 $string['directory'] = 'Map';
 $string['disable'] = 'Schakel uit';
-$string['disabledcomments'] = 'Notities zijn uitgeschakeld';
+$string['disabledcomments'] = 'Opmerkingen zijn uitgeschakeld';
 $string['dismissnotification'] = 'Verwerp deze opmerking';
 $string['displayingfirst'] = 'Alleen de eerste {$a->count} {$a->things} worden getoond.';
 $string['displayingrecords'] = '{$a} records worden getoond';
@@ -643,7 +643,8 @@ $string['duplicatedsection'] = '{$a} (kopie)';
 $string['edhelpaspellpath'] = 'Om spellingscontrole te kunnen gebruiken in de editor heb je <strong>aspell 0.50</strong> of later nodig op je server en moet je het juiste pad ingeven om de aspell-bestanden aan te spreken. Op een Unix/Linux systeem is dit pad gewoonlijk <strong>/usr/bin/aspell</strong>, maar het kan natuurlijk anders zijn.';
 $string['edhelpbgcolor'] = 'Definiëer de achtergrondkleur van het bewerkingsscherm.<br />Geldige waarden zijn bijvoorbeeld:#ffffff of white';
 $string['edhelpcleanword'] = 'Deze instelling schakelt Word-specifieke opmaakfiltering in of uit.';
-$string['edhelpenablespelling'] = 'Schakel spellingscontrole in of uit. Wanneer je dit inschakelt moet <strong>aspell</strong> geïnstalleerd zijn  op deze server.';
+$string['edhelpenablespelling'] = 'Schakel spellingscontrole in of uit. Wanneer je dit inschakelt moet <strong>aspell</strong> geïnstalleerd zijn  op deze server.
+De tweede waarde is de <strong>standaard woordenlijst</strong>. Deze waarde zal gebruikt worden als aspell geen woordenlijst heeft voor de taal van de gebruiker.';
 $string['edhelpfontfamily'] = 'De eigenschap font-family is een lijst van namen van lettertypefamilies. De familienamen moeten gescheiden worden met een komma.';
 $string['edhelpfontlist'] = 'Definiëer de lettertypes die gebruikt zullen worden voor het menu van de editor.';
 $string['edhelpfontsize'] = 'De standaard lettertype-grootte stelt de grootte in van een lettertype<br />Geldige waarden zijn bijvoorbeeld: medium, large, smaller, larger, 10pt, 11px.';
@@ -778,12 +779,13 @@ Als je hulp nodig hebt, neem dan contact op met de sitebeheerder,
 {$a->admin}';
 $string['emailpasswordconfirmationsubject'] = '{$a}: bevestiging van de wijziging van het wachtwoord';
 $string['emailpasswordconfirmmaybesent'] = '<p>Als je de juiste gebruikersnaam of e-mailadres hebt ingegeven, dan is er een e-mail naar jou verstuurd.</p>
-<p>Daarin staan eenvoudige instructies om te bevestigen en het wijzigen van je wachtwoord te voltooien.</p><p>Mocht je moeilijkheden blijven ondervinden, dan kun je het beste contact opnemen met de beheerder van de site.</p>';
+<p>Daarin staan eenvoudige instructies om te bevestigen en het wijzigen van je wachtwoord te voltooien. Mocht je moeilijkheden blijven ondervinden, dan kun je het beste contact opnemen met de beheerder van de site.</p>';
 $string['emailpasswordconfirmnoemail'] = '<p>De gebruikersaccount die jij opgeeft, heeft geen e-mailadres opgegeven.</p>
 <p>Neem contact op met de site-beheerder.</p>';
 $string['emailpasswordconfirmnotsent'] = '<p>Met de gegevens die je ingegeven hebt, konden we geen bestaande gebruikersaccount vinden.</p>
 <p>Controleer de informatie en probeer nog eens. Als je blijft problemen ondervinden, neem dan contact op met je site-beheerder.</p>';
-$string['emailpasswordconfirmsent'] = 'Er is een e-mail verstuurd naar jouw adres: <b>{$a}</b>.
+$string['emailpasswordconfirmsent'] = 'Er is een e-mail verstuurd naar jouw adres: <b>{$a}</b>.<br />
+Die bevat eenvoudige instructies om deze wachtwoordwijziging te bevestigen en te voltooien.
 Indien je moeilijkheden blijft ondervinden, neem dan contact op met je sitebeheerder.';
 $string['emailpasswordsent'] = 'Bedankt voor de bevestiging van de wijziging van je wachtwoord.
 Er is een e-mail met je nieuw wachtwoord naar <br /><b>{$a->email}</b><br /> gestuurd.<br />
@@ -1097,8 +1099,8 @@ $string['hours'] = 'uren';
 $string['howtomakethemes'] = 'Hoe je nieuwe thema\'s kunt maken';
 $string['htmleditor'] = 'Gebruik HTML-editor';
 $string['htmleditoravailable'] = 'De HTML-editor is beschikbaar';
-$string['htmleditordisabled'] = 'Je hebt de HTML-editor uitgezet in je gebruikersprofiel';
-$string['htmleditordisabledadmin'] = 'De beheerder heeft de HTML-editor uitgezet op deze site';
+$string['htmleditordisabled'] = 'Je hebt de HTML-editor uitgeschakeld in je gebruikersprofiel';
+$string['htmleditordisabledadmin'] = 'De beheerder heeft de HTML-editor uitgeschakeld op deze site';
 $string['htmleditordisabledbrowser'] = 'De HTML-editor is niet beschikbaar omdat je browser er niet compatibel mee is';
 $string['htmlfilesonly'] = 'Enkel HTML-bestanden';
 $string['htmlformat'] = 'Mooie HTML-opmaak';
@@ -1248,7 +1250,8 @@ $string['loginguest'] = 'Toegang als gast';
 $string['loginrequired'] = 'Inloggen vereist';
 $string['loginsite'] = 'Op de site inloggen';
 $string['loginsteps'] = 'Om volledige toegang tot deze site te krijgen, moet je een account maken.';
-$string['loginstepsnone'] = 'Hallo!<p>Om volledige toegang te krijgen tot de verschillende cursussen moet je een account voor jezelf aanmaken.</p>
+$string['loginstepsnone'] = '<p>Hallo!</p>
+<p>Om volledige toegang te krijgen tot de verschillende cursussen moet je een account voor jezelf aanmaken.</p>
 <p>Het enige wat je hoeft te doen is een gebruikersnaam en wachtwoord bedenken en deze gebruiken in het formulier op deze pagina!
 </p>
 <p>Als iemand anders de gebruikersnaam al heeft gebruikt zul je het nog een keer met een andere gebruikersnaam moeten proberen.</p>';
@@ -1361,7 +1364,7 @@ $string['missingrecaptchachallengefield'] = 'Ontbrekend reCAPTCHA challenge. Pro
 $string['missingreqreason'] = 'Motivatie ontbreekt';
 $string['missingshortname'] = 'Korte naam ontbreekt';
 $string['missingshortsitename'] = 'Korte naam van de site ontbreekt';
-$string['missingsitedescription'] = 'Omschrijving van de site ontbreekt';
+$string['missingsitedescription'] = 'Beschrijving van de site ontbreekt';
 $string['missingsitename'] = 'Naam van de site ontbreekt';
 $string['missingstrings'] = 'Controleer op ontbrekende woorden of zinnen';
 $string['missingstudent'] = 'Je moet iets kiezen';
@@ -1602,7 +1605,7 @@ $string['noteachingupcomingcourses'] = 'Aankomende cursussen hebben geen leraren
 $string['notenrolled'] = '{$a} is geen lid van deze cursus.';
 $string['notenrolledprofile'] = 'Dit profiel kan niet bekeken worden omdat de gebruiker niet aangemeld is in deze cursus.';
 $string['noteusercannotrolldatesoncontext'] = '<strong>Opmerking:</strong>  de mogelijkheid om data te wijzigen tijdens het terugzetten van een back-up is uitgeschakeld omdat je het vereiste recht niet hebt.';
-$string['noteuserschangednonetocourse'] = 'Let op: de gebruikers van een cursus moeten worden hersteld op het moment dat je gebruikersdata aan het terugzetten bent. Deze instelling is voor je veranderd.';
+$string['noteuserschangednonetocourse'] = '<strong>Let op:</strong> de gebruikers van een cursus moeten worden hersteld op het moment dat je gebruikersdata aan het terugzetten bent (in activiteiten, bestanden of berichten). Deze instelling is voor jou gewijzigd.';
 $string['nothingnew'] = 'Geen recente activiteit';
 $string['nothingtodisplay'] = 'Er is niets om te tonen';
 $string['notice'] = 'Opmerking';
@@ -1744,7 +1747,7 @@ $string['preprocessingbackupfile'] = 'Voorbereiding back-upbestand';
 $string['prev'] = 'Vorige';
 $string['preview'] = 'Bekijk';
 $string['previeworchoose'] = 'Bekijk of kies een thema';
-$string['previewthemename'] = 'Voorbeeld thema \'{$a}\'';
+$string['previewthemename'] = 'Voorbeeldweergave thema \'{$a}\'';
 $string['previous'] = 'Vorige';
 $string['previouslyselectedusers'] = 'Eerder geselecteerde gebruikers die niet overeenkomen met \'{$a}\'';
 $string['previouspage'] = 'Vorige pagina';
@@ -1838,7 +1841,7 @@ $string['registrationcontactyes'] = 'Ja, toon een formulier zodat andere Moodleg
 $string['registrationemail'] = 'E-mailmeldingen';
 $string['registrationinfo'] = '<p>Deze pagina laat je toe om Moodle te registreren bij moodle.org.
 De registratie is gratis.
-Het belangrijkste voordeel is dat registratie je toevoegt aan een mailinglist, uitsluitend voor belangrijke meldingen zoals beveiligingsproblemen en nieuwe releases van Moodle.
+Het belangrijkste voordeel is dat registratie je toevoegt aan een mailinglist, uitsluitend voor belangrijke meldingen zoals beveiligingsproblemen en nieuwe releases van Moodle.</p>
 <p>Je informatie wordt privé gehouden en zal nooit verkocht of doorgegeven worden aan derden. De enige reden voor het inzamelen van deze informatie, is het leveren van hulp en het uitbouwen van een statistisch beeld van de Moodle-gemeenschap.</p>
 <p>Als je wil kan je toelaten om je sitenaam, land en URL toe te voegen aan de openbare lijst van Moodle Sites.</p>
 <p>Alle nieuwe registraties worden manueel gecontroleerd voor ze toegevoegd worden aan de lijst. Je kunt je gegevens steeds bijwerken door dit formulier terug te posten.</p>';
@@ -1952,29 +1955,12 @@ $string['savechanges'] = 'Bewaar de wijzigingen';
 $string['savechangesanddisplay'] = 'Bewaar de wijzigingen en toon';
 $string['savechangesandreturn'] = 'Bewaar en keer terug';
 $string['savechangesandreturntocourse'] = 'Bewaar de wijzigingen en keer terug naar de cursuspagina';
-$string['savecomment'] = 'Bewaar notitie';
+$string['savecomment'] = 'Bewaar opmerkingen';
 $string['savedat'] = 'Bewaard op:';
 $string['savepreferences'] = 'Instellingen bewaren';
 $string['saveto'] = 'Bewaar op';
 $string['scale'] = 'Schaal';
-$string['scale_help'] = '<p>Leraren kunnen nieuwe, aangepaste schalen maken om in hun cursus te gebruiken voor allerlei beoordelingen.
-</p>
-
-<p>De naam van de schaal zou de schaal duidelijk moeten identificeren: deze naam zal verschijnen in een schaal-selectielijst
-en onder contextgevoelige helpknoppen</p>
-
-<p>De schaal zelf wordt gedefinieerd door een geordende lijst van waarden, gerangschikt van negatief naar positief en gescheiden door komma\'s. Bijvoorbeeld:</p>
-
-<blockquote><em>
-   Teleurstellend, Niet goed genoeg, Matig, Goed, Zeer goed, Uitstekend!
-</em></blockquote>
-
-<p>Een schaal moet ook voorzien worden van een goede beschrijving over wat ze bedoelt en hoe ze zou moeten gebruikt worden.
-Deze beschrijving zal verschijnen in helppagina\'s voor leerlingen en leraren.</p>
-<p>Met behulp van het edit-icoon kan de schaal achteraf nog gewijzigd worden, met het kruisje kun je de schaal verwijderen</p>
-
-<p>De beheerder van de site kan van een aangepaste schaal van een cursus in de groep van de standaardschalen zetten. Op die manier kan  die schaal in alle cursussen gebruikt worden. De beheerder kan dit doen door in gelijk welke cursus een schaal met het pijltje te verplaatsen van de groep van de aangepaste schalen naar de groep met de standaardschalen.Tenslotte kunnen er één of meer "Standaard" schalen gedefiniëerd worden door je systeembeheerder.</p>
-<p>Let op: wanneer een schaal in gebruik is, kan er niets meer aan gewijzigd worden. Ze kan ook niet meer van groep (standaardschalen , aangepaste schalen) verwisselen.</p>';
+$string['scale_help'] = 'Een beoordelingsschaal biedt een manier om de prestaties bij een activiteit te evalueren of te beoordelen. Deze wordt gedefinieerd door een geordende lijst van waarden, variërend van negatief tot positief, gescheiden door komma’s, bijvoorbeeld: „Teleurstellend, Niet goed genoeg, Gemiddeld, Goed, Zeer goed, Uitstekend!“';
 $string['scale_link'] = 'grade/scale';
 $string['scales'] = 'Schalen';
 $string['scalescustom'] = 'Aangepaste schalen';
@@ -1982,7 +1968,7 @@ $string['scalescustomcreate'] = 'Voeg een nieuwe schaal toe';
 $string['scalescustomno'] = 'Er zijn nog geen aangepaste schalen gemaakt';
 $string['scalesstandard'] = 'Standaardschalen';
 $string['scalestandard'] = 'Standaardschaal';
-$string['scalestandard_help'] = '<p>Een standaardschaal is een schaal die voor de hele site beschikbaar is, voor alle cursussen.</p>';
+$string['scalestandard_help'] = 'Een standaardschaal is een schaal die voor de hele site beschikbaar is, voor alle cursussen.';
 $string['scalestandard_link'] = 'grade/scale';
 $string['scalestip'] = 'Om aangepaste schalen te maken, gebruik je de link
 \'Schalen...\'in het beheermenu van je cursus';
@@ -2064,7 +2050,7 @@ $string['separateandconnected2'] = 'Separate en Connected Knowing';
 $string['separateandconnected3'] = 'Vooral Connected Knowing';
 $string['separateandconnectedinfo'] = 'De schaal is gebaseerd op de theorie van gescheiden en relationele manieren van kennen. Deze theorie beschrijft twee verschillende manieren waarop we wat we zien en horen kunnen evalueren en leren.
 <ul>
-<li><strong>Gescheiden kenners</strong> blijven zo objectief mogelijk zonder gevoelens en emoties op te nemen. In een discussie met anderen zullen zij graag hun eigen ideeën verdedigen door het gebruik van logica en het vinden van fouten in de ideën van hun tegenstanders.</li><li><strong>Relationele kenners</strong> zijn meer gevoelig voor anderen. Zij zijn bedreven in de empathie en luisteren en stellen vragen tot ze verbondenheid voelen en de dingen "begrijpen vanuit hun standpunt". Zij leren door te proberen  ervaringen te delen die leiden tot de kennis die ze in anderen vinden.</li><ul>';
+<li><strong>Gescheiden kenners</strong> blijven zo objectief mogelijk zonder gevoelens en emoties op te nemen. In een discussie met anderen zullen zij graag hun eigen ideeën verdedigen door het gebruik van logica en het vinden van fouten in de ideeën van hun tegenstanders.</li><li><strong>Relationele kenners</strong> zijn meer gevoelig voor anderen. Zij zijn bedreven in de empathie en luisteren en stellen vragen tot ze verbondenheid voelen en de dingen "begrijpen vanuit hun standpunt". Zij leren door te proberen  ervaringen te delen die leiden tot de kennis die ze in anderen vinden.</li></ul>';
 $string['servererror'] = 'Er is een fout opgetreden tijdens de communicatie met de server';
 $string['serverlocaltime'] = 'De lokale tijd van de server';
 $string['sessionforceclean'] = 'Als veiligheidsmaatregel zijn door gebruikers gegenereerde scripts in deze sessie uitgeschakeld.';
@@ -2094,7 +2080,7 @@ $string['showallusers'] = 'Laat alle gebruikers zien';
 $string['showblockcourse'] = 'Toon een lijst met cursussen met dit blok';
 $string['showcategory'] = 'Toon {$a}';
 $string['showchartdata'] = 'Toon gegevens van grafiek';
-$string['showcomments'] = 'Toon/verberg notities';
+$string['showcomments'] = 'Toon/verberg opmerkingen';
 $string['showcommentsnonjs'] = 'Toon commentaren';
 $string['showdescription'] = 'Toon beschrijving op cursuspagina';
 $string['showdescription_help'] = 'Indien ingeschakeld zal de introductie/beschrijving  hierboven getoond worden op de cursuspagina juist onder de link naar de activiteit/bron.';
@@ -2271,7 +2257,7 @@ $string['textformat'] = 'Plattetekstopmaak';
 $string['thanks'] = 'Bedankt';
 $string['theme'] = 'Thema';
 $string['themepreviewdescription'] = 'Themabeschrijving {$a}';
-$string['themepreviewimage'] = 'Voorbeeldafbeelding {$a}';
+$string['themepreviewimage'] = 'Voorbeeldweergave afbeelding {$a}';
 $string['themes'] = 'Thema\'s';
 $string['themesaved'] = 'Het nieuwe thema is bewaard';
 $string['therearecourses'] = 'Er zijn {$a} cursussen';
@@ -2466,7 +2452,7 @@ $string['welcometocoursetext'] = 'Welkom bij {$a->coursename}!
 
 Als je je profielpagina nog niet hebt aangevuld, doe dat dan even zodat we je wat beter kunnen leren kennen:
 
-<a href="{$a->profileurl}">{$a->profileurl}<a>';
+<a href="{$a->profileurl}">{$a->profileurl}</a>';
 $string['welcometosite'] = 'Welkom, {$a->firstname}! 👋';
 $string['whatforlink'] = 'Wat wil je doen met de link?';
 $string['whatforpage'] = 'Wat wil je doen met de tekst?';

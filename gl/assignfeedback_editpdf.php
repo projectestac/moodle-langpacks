@@ -74,6 +74,7 @@ $string['oval'] = 'Óvalo';
 $string['pagenumber'] = 'Páxina {$a}';
 $string['pagexofy'] = 'Páxina {$a->page} de {$a->total}';
 $string['partialwarning'] = 'A algúns dos ficheiros desta entrega só se pode acceder mediante descarga directa.';
+$string['pathtogserror'] = 'A ruta configurada a ghostscript non está ben definida: {$a}';
 $string['pathtogspathdesc'] = 'Teña en conta que para facer anotacións nun PDF é necesario configurar a ruta a ghostscript en {$a}.';
 $string['pen'] = 'Lapis';
 $string['pluginname'] = 'Facer anotacións en PDF';

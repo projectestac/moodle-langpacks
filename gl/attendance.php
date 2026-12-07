@@ -40,7 +40,7 @@ O profesorado pode crear varias sesións e marcar o estado de asistencia como «
 Os informes están dispoñíbeis para a clase enteira ou para estudantes individuais.';
 $string['modulenameplural'] = 'Asistencias';
 $string['multisessionexpanded'] = 'Varias sesións expandidas';
-$string['multisessionexpanded_desc'] = 'Mostrar o axuste para «Vairas sesións» expandido por omisión ao crear sesións novas.';
+$string['multisessionexpanded_desc'] = 'Amosar expandidos de xeito predeterminado os axustes de «Varias sesións» ao crear sesións novas.';
 $string['pluginname'] = 'Asistencia';
 $string['studentrecordingexpanded'] = 'Gravación de alumnado expandida';
-$string['studentrecordingexpanded_desc'] = 'Mostrar o axuste para «Gravación de alumnado» expandido por omisión ao crear sesións novas.';
+$string['studentrecordingexpanded_desc'] = 'Amosar expandidos de xeito predeterminado os axustes de «Gravación do alumnado» ao crear sesións novas.';

@@ -33,7 +33,7 @@ $string['currentstatusexecution2'] = 'Moet opnieuw uitgevoerd worden op {$a->dat
 $string['currentstatusexecution3'] = 'Moet uitgevoerd worden op {$a->datetime}';
 $string['currentstatusexecution4'] = 'Wachtend op uitvoering';
 $string['currentstatusnext'] = 'Volgende uitvoering';
-$string['currentstatusnext_help'] = 'In sommige gevallen wordt de toewijzing automatisch opnieuw uitgevoerd, zelfs wanneer de toewijzing al gebeurd was. Dit kan bijvoorbeeld gebeuren als de deadline voor afgeven later is geplaatst.';
+$string['currentstatusnext_help'] = 'In sommige gevallen wordt de toewijzing automatisch opnieuw uitgevoerd, zelfs wanneer de toewijzing al gebeurd was. Dit kan bijvoorbeeld gebeuren als de inleverdatum later is geplaatst.';
 $string['currentstatusreset'] = 'Terugzetten';
 $string['currentstatusreset_help'] = 'Het bewaren van het formulier met dit selectievakje aangevinkt zorgt er voor dat de huidige status teruggezet wordt. Alle informatie over de vorige toewijzing wordt verwijderd, zodat de toewijzing opnieuw kan gebeuren (indien hierboven ingeschakeld).';
 $string['currentstatusresetinfo'] = 'Zet het selectievinkje en bewaar het formulier om het toewijzen te resetten.';
@@ -49,15 +49,15 @@ $string['resultenabled'] = 'Geplande toewijzing ingeschakeld';
 $string['resultexecuted'] = 'Gelukt';
 $string['resultfailed'] = 'Kon taken niet automatisch toewijzen';
 $string['resultfailedconfig'] = 'Geplande toewijzing fout geconfigureerd';
-$string['resultfaileddeadline'] = 'De deadline voor het insturen van taken is voor deze Workshop niet gedefinieerd';
+$string['resultfaileddeadline'] = 'De inleverdatum is niet gedefinieerd voor deze Workshop.';
 $string['resultfailedphase'] = 'De Workshop is niet in de instuurfase';
 $string['resultvoid'] = 'Er zijn geen taken toegewezen';
-$string['resultvoiddeadline'] = 'Nog niet na instuurdeadline';
+$string['resultvoiddeadline'] = 'Nog niet na inleverdatum';
 $string['resultvoidexecuted'] = 'De toewijzing is al uitgevoerd';
 $string['scheduledallocationsettings'] = 'Instellingen geplande toewijzing';
-$string['scheduledallocationsettings_help'] = 'Indien geplande toewijzing is ingeschakeld, zal deze methode automatisch taken voor beoordeling aan leerlingen toewijzen aan het einde van de inzendingsfase. Het einde van die fase kan ingesteld worden in de Workshop instelling \'Deadline voor insturen\'.
+$string['scheduledallocationsettings_help'] = 'Indien geplande toewijzing is ingeschakeld, zal deze methode automatisch taken voor beoordeling aan leerlingen toewijzen aan het einde van de inzendingsfase. Het einde van die fase kan ingesteld worden in de Workshop instelling \'Inleverdatum\'.
 
 Intern wordt de willekeurige toewijzingsmethode uitgevoerd met de parameters die hier vooraf opgegeven worden. Dat betekent dat de geplande toewijzing hetzelfde werkt als wanneer de leraar die manueel zou uitvoeren op het einde van de inzendingsfase.
 
-Merk op dat de geplande toewijzing *niet* wordt uitgevoerd als je manueel de workshop in de beoordelingsfase zet voor de deadline voor inzenden. In dat geval moet je zelf de toewijzing starten. De geplande toewijzing is vooral  nuttig wanneer je die samen gebruikt met het automatisch schakelen tussen fases.';
+Merk op dat de geplande toewijzing *niet* wordt uitgevoerd als je manueel de workshop in de beoordelingsfase zet voor de inleverdatum. In dat geval moet je zelf de toewijzing starten. De geplande toewijzing is vooral  nuttig wanneer je die samen gebruikt met het automatisch schakelen tussen fases.';
 $string['setup'] = 'Geplande toewijzing instellen';

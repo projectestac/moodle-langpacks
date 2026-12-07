@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['actions'] = 'Accións';
 $string['activate'] = 'Activar o acceso';
-$string['activatesuccess'] = 'Activouse correctamente o acceso ás insignias.';
+$string['activatesuccess'] = 'Activouse o acceso á insignia «{$a}».';
 $string['addalignment'] = 'Engadir habilidade externa ou estándar';
 $string['addbadge'] = 'Engadir insignias';
 $string['addbadge_help'] = 'Seleccionar todas as insignias que deberían engadirse a este requisito de insignia. Manteña premida a tecla CTRL para seleccionar varios elementos.';
@@ -40,6 +40,7 @@ $string['addcourse'] = 'Engadir cursos';
 $string['addcourse_help'] = 'Seleccionar todos os curso que deberían engadirse a este requisito de insignia. Manteña premida a tecla CTRL para seleccionar varios elementos.';
 $string['addcriteria'] = 'Engadir criterios';
 $string['addcriteriatext'] = 'Para comezar a engadir criterios, seleccione unha das opcións do menú despregábel.';
+$string['addcriterion'] = 'Engadir un criterio';
 $string['addedtobackpack'] = 'Engadida a insignia á mochila';
 $string['addrelated'] = 'Engadir a insignia relacionada';
 $string['addtobackpack'] = 'Engadir á mochila';
@@ -79,7 +80,7 @@ $string['attachment_help'] = 'Se está activado, engadirase ao correo a insignia
 $string['award'] = 'Insignia recibida';
 $string['awardedto'] = 'Concedida a {$a}';
 $string['awardedtoyou'] = 'Emitida para min';
-$string['awardoncron'] = 'Activouse correctamente o acceso ás insignias. Moitos dos usuarios poden gañar instantaneamente esta insignia. Para asegurar o rendemento do sitio, esta acción procesarase con tempo.';
+$string['awardoncron'] = 'Moitos usuarios están a recibir a insignia «{$a->badgename}». Pode tardar un tempo en chegarlles a todos.';
 $string['awards'] = 'Destinatarios';
 $string['backpackapiurl'] = 'URL da API de mochila';
 $string['backpackavailability'] = 'Comprobación da insignia externa';
@@ -116,21 +117,21 @@ $string['backpackemail'] = 'Enderezo de correo';
 $string['backpackemail_help'] = 'Enderezo de correo asociado coa súa mochila. Mentres estea conectado, as insignias gañadas neste sitio asociaranse con esta conta de correo.';
 $string['backpackemail_required'] = 'O enderezo de correo-e non pode estar en branco';
 $string['backpackemailverificationpending'] = 'Verificación pendente';
-$string['backpackemailverifyemailbody'] = 'Ola {$a->userfirstname},
+$string['backpackemailverifyemailbody'] = 'Ola, {$a->userfirstname}:
 
-Está case a  rematar de conectarse á súa mochila de insignias en «{$a->sitename}».
+Está a piques de rematar a conexión coa súa mochila de insignias en «{$a->sitename}».
 
-Para rematar de conectarse á súa mochila, verifique o seu enderezo de correo-e mediante o seguinte botón:
+Para rematar a conexión coa mochila, verifique o seu enderezo de correo mediante o seguinte botón:
 
 {$a->buttonlink}
 
-Se o botón non funciona, pode copiar e pegar o seguinte URL no seu navegador:
-{{$a->link}
+Se o botón non funciona, pode copiar e pegar o seguinte URL no navegador:
+{$a->link}
 
 
-Se non tentou conectarse á súa mochila de insignias, pode ignorar este correo.
+Se non intentou conectarse á súa mochila de insignias, pode ignorar este correo.
 
-Para calquera axuda adicional, póñase en contacto coa asistencia técnica do seu sitio,
+Para calquera axuda adicional, póñase en contacto co soporte do seu sitio.
 
 {$a->admin}';
 $string['backpackemailverifyemailsubject'] = '{$a}: Verificación de correo da mochila de insignias';
@@ -138,7 +139,7 @@ $string['backpackemailverifypending'] = 'Enviamos un correo a <strong>{$a}</stro
 $string['backpackemailverifysuccess'] = 'Agora está conectado á mochila.';
 $string['backpackemailverifytokenmismatch'] = 'O testemuño na ligazón que premeu non coincide co testemuño almacenado. Asegúrese de premer na ligazón no correo máis recente que recibiu.';
 $string['backpackexporterror'] = 'Non é posíbel exportar a insignia á mochila';
-$string['backpackexporterrorwithinfo'] = 'Non é posíbel exportar a insignia «{$a-> badgename}» á mochila. Erro: {$a->error}';
+$string['backpackexporterrorwithinfo'] = 'Non é posíbel exportar a insignia «{$a->badgename}» á mochila. Erro: {$a->error}';
 $string['backpackimport'] = 'Configuración de importación de insignia';
 $string['backpackimport_help'] = 'Tras unha conexión de mochila correcta, as insignias da súa mochila presentaranse na súa páxina «Insignias persoais» e na súa páxina de perfil.
 
@@ -163,6 +164,7 @@ Nota: A efecto de verificar o destinatario, evite cambiar esta configuración un
 $string['badgesdisabled'] = 'As insignias non están activas neste sitio.';
 $string['badgesearned'] = 'Número de insignias gañadas: {$a}';
 $string['badgesettings'] = 'Configuración de insignias';
+$string['badgesnavigation'] = 'Navegación das insignias';
 $string['badgestatus_0'] = 'Non dispoñíbel';
 $string['badgestatus_1'] = 'Dispoñíbel';
 $string['badgestatus_2'] = 'Non dispoñíbel (criterios bloqueados)';
@@ -181,6 +183,9 @@ $string['bmessage'] = 'Mensaxe';
 $string['boverview'] = 'Vista xeral';
 $string['brelated'] = 'Insignias relacionadas ({$a})';
 $string['bydate'] = 'completado por';
+$string['canvascredentialsprovider'] = 'Canvas Credentials';
+$string['canvasregions'] = 'Rexións de Canvas Credentials';
+$string['canvasregions_desc'] = 'Pode configurar o contido das rexións de Canvas Credentials. Cada liña está separada por barras verticais e contén 1) o nome da rexión, 2) o URL da mochila e 3) o URL da API da mochila.';
 $string['claim'] = 'Reclamación';
 $string['claimcomment'] = 'Comentario á aprobación';
 $string['claimid'] = 'URL da reclamación';
@@ -273,7 +278,7 @@ $string['dateawarded'] = 'Data da emisión';
 $string['dateearned'] = 'Data: {$a}';
 $string['day'] = 'Día(s)';
 $string['deactivate'] = 'Desactivar o acceso';
-$string['deactivatesuccess'] = 'O acceso ás insignias desactivouse correctamente.';
+$string['deactivatesuccess'] = 'Desactivouse o acceso á insignia «{$a}».';
 $string['defaultissuercontact'] = 'Enderezo de correo do emisor da insignia';
 $string['defaultissuercontact_desc'] = 'Un enderezo de correo asociado co emisor da insignia. Para unha mochila Open Badges v2.0, úsase para a autenticación ao publicar insignias nunha mochila.';
 $string['defaultissuername'] = 'Nome do emisor da insignia';
@@ -301,6 +306,9 @@ $string['error:cannotact'] = 'Non foi posíbel activar a insignia.';
 $string['error:cannotawardbadge'] = 'Non foi posíbel conceder a insignia a un usuario.';
 $string['error:cannotdeletecriterion'] = 'Non é posíbel eliminar este criterio.';
 $string['error:cannotrevokebadge'] = 'Non foi posíbel revogar a insignia dun usuario.';
+$string['error:cannotsendtobackpack'] = '<strong>Non é posíbel engadir a insignia á mochila</strong><br />
+O seu provedor de mochila envía esta mensaxe: «{$a}».<br /><br />
+Pode probar a descargar a insignia e engadila manualmente á mochila ou tentalo de novo máis tarde.';
 $string['error:clone'] = 'Non foi posíbel clonar a insignia.';
 $string['error:connectionunknownreason'] = 'Fracasou a conexión, mais non se coñecen as razóns.';
 $string['error:duplicatename'] = 'Xa existe unha insignia con ese nome no sistema.';
@@ -325,7 +333,7 @@ $string['error:nosuchfield'] = 'Advertencia: este campo de usuario xa non está 
 $string['error:nosuchmod'] = 'Advertencia: Esta actividade xa non está dispoñíbel.';
 $string['error:nosuchrole'] = 'Advertencia: Este rol xa non está dispoñíbel.';
 $string['error:nosuchuser'] = 'O usuario con este enderezo de correo non ten unha conta no fornecedor de mochilas actual.';
-$string['error:notifycoursedate'] = 'Advertencia: As insignias asociadas co completado de curso e actividade non se emitiran ata a data de comezo do curso.';
+$string['error:notifycoursedate'] = 'As insignias asociadas á completación do curso e das actividades non se emitirán ata a data de inicio do curso ({$a}).';
 $string['error:parameter'] = 'Advertencia: Cando menos, debería seleccionarse un dos parámetros para asegurar o correcto fluxo de emisión da insignia.';
 $string['error:relatedbadgedoesntexist'] = 'Non hai unha insignia pública con este identificador';
 $string['error:requesterror'] = 'A solicitude de conexión fracasou (código de erro {$a}).';
@@ -352,10 +360,10 @@ $string['expired'] = 'Caducada';
 $string['expiredate'] = 'Esta insignia caduca o {$a}.';
 $string['expireddate'] = 'Esta insignia caducou o {$a}.';
 $string['expiredin'] = 'Caducou o {$a}';
-$string['expireperiod'] = 'Esta insignia caduca {$a} día(s) após ser emitida.';
-$string['expireperiodh'] = 'Esta insignia caduca {$a} hora(s) após ser emitida.';
-$string['expireperiodm'] = 'Esta insignia caduca {$a} minuto(s) após ser emitida.';
-$string['expireperiods'] = 'Esta insignia caduca {$a} segundo(s) após ser emitida.';
+$string['expireperiod'] = 'Esta insignia caduca {$a} día(s) despois de ser emitida.';
+$string['expireperiodh'] = 'Esta insignia caduca {$a} hora(s) despois de ser emitida.';
+$string['expireperiodm'] = 'Esta insignia caduca {$a} minuto(s) despois de ser emitida.';
+$string['expireperiods'] = 'Esta insignia caduca {$a} segundo(s) despois de ser emitida.';
 $string['expiresin'] = 'Caduca o {$a}';
 $string['expirydate'] = 'Data de caducidade';
 $string['expirydate_help'] = 'Opcionalmente, as insignias poden caducar nunha data específica, ou a data pode calcularse segundo a data na que se emitiu a insignia para un usuario.';
@@ -378,6 +386,12 @@ $string['imageauthorurl_help'] = 'Se se especifica, a ligazón do autor da imaxe
 $string['imagecaption'] = 'Lenda da imaxe';
 $string['imagecaption_help'] = 'Se se especifica, a lenda da imaxe amosase na páxina de insignias.';
 $string['includeauthdetails'] = 'Incluír detalles de autenticación coa mochila';
+$string['includeauthdetails_desc'] = 'Introduza as credenciais do emisor das insignias para conectarse ao seu provedor de mochila.';
+$string['includeauthdetails_help'] = 'Envía as credenciais do emisor con cada insignia que se exporta a esta mochila.';
+$string['includeauthdetailscanvas'] = 'Conectarse a unha conta de emisor de Canvas Credentials';
+$string['includeauthdetailscanvas_desc'] = 'Introduza os datos de Canvas Credentials para conectar a súa conta de emisor.';
+$string['includeauthdetailscanvas_help'] = 'As insignias exportadas a Canvas Credentials amosarán a súa organización como emisora. Isto tamén permite saber quen recibiu as insignias e xestionar as actualizacións.';
+$string['includeauthdetailscanvas_subtitle'] = '(Require un plan de pago de Canvas Credentials)';
 $string['invalidurl'] = 'URL incorrecto';
 $string['issuancedetails'] = 'Caducidade da insignia';
 $string['issuedbadge'] = 'Información da insignia emitida';
@@ -420,10 +434,13 @@ $string['month'] = 'Mes(es)';
 $string['moredetails'] = 'Máis detalles';
 $string['mybackpack'] = 'Configuración da mochila persoal';
 $string['mybadges'] = 'Insignias persoais';
+$string['namewithimagelink'] = 'Nome con imaxe e ligazón';
 $string['namewithlink'] = 'Nome con ligazón';
 $string['never'] = 'Nunca';
 $string['newbackpack'] = 'Engade unha nova mochila';
 $string['newbadge'] = 'Engadir unha nova insignia';
+$string['newbadgedeprecated'] = 'Redirixiuse dende badges/newbadge.php. Teña en conta que badges/newbadge.php desaparecerá proximamente.
+<br/>Actualice as ligazóns e os marcadores para que usen a páxina actual, badges/edit.php.';
 $string['newimage'] = 'Nova imaxe';
 $string['noalignment'] = 'Esta insignia non ten habilidades externas ou estándares especificadas.';
 $string['noawards'] = 'Aínda non gañou esta insignia.';
@@ -436,6 +453,8 @@ $string['nocompetencies'] = 'Non hai ningunha competencia seleccionada.';
 $string['nocriteria'] = 'Os criterios para esta insignia aínda non foron configurados.';
 $string['noendorsement'] = 'Esta insignia non ten un aprobado.';
 $string['noexpiry'] = 'Esta insignia non ten unha data de caducidade.';
+$string['nomatchingawards'] = 'Aínda non hai ningún destinatario que coincida e que obtivese esta insignia.';
+$string['nomatchingbadges'] = 'Non hai ningunha insignia que coincida dispoñíbel para que a obteñan os usuarios.';
 $string['noparamstoadd'] = 'Non hai parámetros adicionais dispoñíbeis para engadir a este requisito da insignia.';
 $string['norelated'] = 'Esta insignia non ten ningunha insignia relacionada.';
 $string['notacceptedrole'] = 'O seu rol de tarefas non está entre os roles que poden emitir manualmente esta insignia.<br/>
@@ -463,13 +482,14 @@ $string['notifydaily'] = 'Diaria';
 $string['notifyevery'] = 'Sempre';
 $string['notifymonthly'] = 'Mensual';
 $string['notifyweekly'] = 'Semanal';
-$string['numawards'] = 'Esta insignia foi emitida para <a href="{$a->link}">{$a->count}</a> usuarios(s).';
-$string['numawardstat'] = 'Esta insignia foi emitida para {$a} usuario(s).';
+$string['numawards'] = 'Usuarios que recibiron a insignia «{$a->badgename}»: <a href="{$a->link}">{$a->count}</a>.';
+$string['numawardstat'] = 'Usuarios que recibiron a insignia «{$a->badgename}»: {$a->awards}.';
 $string['oauth2issuer'] = 'Servizos de OAuth 2';
 $string['openbadgesv1'] = 'Open Badges v1.0';
 $string['openbadgesv2'] = 'Open Badges v2.0';
 $string['openbadgesv2p1'] = 'Open Badges v2.1';
 $string['othernavigation'] = 'Outra navegación…';
+$string['otherprovider'] = 'Outro';
 $string['overallcrit'] = 'dos criterios seleccionados están completados.';
 $string['password_required'] = 'O contrasinal non pode estar en branco';
 $string['potentialrecipients'] = 'Destinatarios potenciais da insignia';
@@ -508,9 +528,11 @@ $string['privacy:metadata:manualaward:datemet'] = 'A data na que se lle outorgou
 $string['privacy:metadata:manualaward:issuerid'] = 'O ID do usuario que outorga a insignia';
 $string['privacy:metadata:manualaward:issuerrole'] = 'O rol do usuario que outorga a insignia';
 $string['privacy:metadata:manualaward:recipientid'] = 'O ID do usuario ao que se lle outorgou manualmente unha insignia';
+$string['provider'] = 'Provedor';
 $string['recipient'] = 'Destinatario da insignia';
 $string['recipients'] = 'Destinatarios da insignia';
 $string['recipientvalidationproblem'] = 'Non é posíbel confirmar que o usuario é o receptor desta insignia.';
+$string['region'] = 'Rexión';
 $string['relatedbages'] = 'Insignias relacionadas';
 $string['relative'] = 'Data relativa';
 $string['requiredbadge'] = 'Debe engadirse, polo menos, unha insignia ao criterio de insignia.';
@@ -520,7 +542,7 @@ $string['requiredcourse'] = 'Cando menos, debería engadirse un curso ao criteri
 $string['reviewbadge'] = 'Cambios no acceso as insignias';
 $string['reviewconfirm'] = '<p>Con isto, fará que a súa insignia sexa visíbel para os usuarios e permítelles comezar a gañala.</p>
 
-<p>É posíbel que algúns usuarios xa cumpran os criterios desta insignia e que se lles entregue inmediatamente após que a active.</p>
+<p>É posíbel que algúns usuarios xa cumpran os criterios desta insignia e que se lles entregue inmediatamente despois de que a active.</p>
 
 <p>Unha vez que a insignia sexa emitida será <strong>bloqueada</strong>, certos axustes, incluíndo os criterios e os axustes de caducidade, xa non se poderán modificar.</p>
 
@@ -592,4 +614,5 @@ $string['version_help'] = 'O campo de versión pode usarse para seguir o desenvo
 $string['viewbadge'] = 'Ver a insignia emitida';
 $string['visible'] = 'Visíbel';
 $string['warnexpired'] = '(Esta insignia caducou!)';
+$string['wrongrole'] = 'O rol que quere usar non o ten asignado.';
 $string['year'] = 'Ano(s)';

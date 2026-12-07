@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['activitychooseractivefooter'] = 'Pie de página del selector de actividad';
-$string['activitychooseractivefooter_desc'] = 'El selector de actividad puede soportar plugins que añaden elementos al pie de página.';
+$string['activitychooseractivefooter_desc'] = 'El selector de actividad puede admitir extensiones que añaden elementos al pie de página.';
 $string['activitychoosercategory'] = 'Selector de actividades';
 $string['activitychooserhidefooter'] = 'Sin pie de página';
 $string['activitychooserrecommendations'] = 'Actividades recomendadas';
@@ -89,7 +89,7 @@ $string['customfield_islocked'] = 'Bloqueado';
 $string['customfield_islocked_help'] = 'Cuando el campo está bloqueado, solamente los usuarios con la capacidad para "Modificar campos bloqueados" (por defecto solamente los usuarios con el rol de Mánager) podrán cambiarlo en las configuraciones del curso.';
 $string['customfield_notvisible'] = 'Nadie';
 $string['customfield_visibility'] = 'Visible para';
-$string['customfield_visibility_help'] = 'Este parámetro determina quién puede ver el nombre y el valor del campo personalizado en la lista de cursos o en el filtro de campo personalizado disponible en el Tablero.';
+$string['customfield_visibility_help'] = 'Este parámetro determina quién puede ver el nombre y el valor del campo personalizado en la lista de cursos o en el filtro de campo personalizado disponible en el Área personal.';
 $string['customfield_visibletoall'] = 'Todos';
 $string['customfield_visibletoteachers'] = 'Profesores';
 $string['customfieldsettings'] = 'Configuraciones para campos comunes personalizados del curso';
@@ -111,6 +111,7 @@ $string['gotosection'] = 'Ir a sección {$a}';
 $string['gradetopassnotset'] = 'Este curso no tiene configurada una calificación para superarlo. Puede configurarse en el elemento de calificación del curso (Configuración del Libro de calificaciones).';
 $string['hideendedcoursestask'] = 'Ocultar cursos el día de finalización';
 $string['informationformodule'] = 'Información acerca de la actividad {$a}';
+$string['locked'] = 'Bloqueado';
 $string['module'] = 'Actividad';
 $string['namewithlink'] = 'Nombre de la categoría con enlace';
 $string['noaccesssincestartinfomessage'] = 'Hola {$a->userfirstname},

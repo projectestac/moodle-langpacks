@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Probas de PHPUnit';
-$string['privacy:metadata'] = 'O engadido de Probas de PHPUnit non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de Probas de PHPUnit non almacena ningún dato persoal.';

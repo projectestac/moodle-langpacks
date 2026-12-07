@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Área de texto simple';
-$string['privacy:metadata'] = 'O engadido de Área de texto simple non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de Área de texto simple non almacena ningún dato persoal.';

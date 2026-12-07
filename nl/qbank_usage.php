@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['attempts'] = 'Pogingen';
-$string['coursename'] = 'Cursus naam';
+$string['coursename'] = 'Cursusnaam';
 $string['modulename'] = 'Naam activiteit';
 $string['notused'] = 'Nooit';
 $string['pluginname'] = 'Vraaggebruik';

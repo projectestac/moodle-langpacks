@@ -26,6 +26,6 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Atšaukti/Pakartoti';
-$string['privacy:metadata'] = 'Atto_undo papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys atto_undo nesaugo jokių asmeninių duomenų.';
 $string['redo'] = 'Pakartoti';
 $string['undo'] = 'Atšaukti';

@@ -169,8 +169,8 @@ $string['badgesettings'] = 'Instellingen badges';
 $string['badgesnavigation'] = 'Badges navigatie';
 $string['badgestatus_0'] = 'Niet beschikbaar';
 $string['badgestatus_1'] = 'Beschikbaar';
-$string['badgestatus_2'] = 'Niet beschikbaar (criteria geblokkeerd)';
-$string['badgestatus_3'] = 'Beschikbaar (criteria geblokkeerd)';
+$string['badgestatus_2'] = 'Niet beschikbaar (criteria vergrendeld)';
+$string['badgestatus_3'] = 'Beschikbaar (criteria vergrendeld)';
 $string['badgestatus_4'] = 'Gearchiveerd';
 $string['badgestoearn'] = 'Aantal beschikbare badges: {$a}';
 $string['badgesview'] = 'Cursusbadges';
@@ -325,7 +325,7 @@ $string['error:noactivities'] = 'Er zijn geen activiteiten met voltooiingscriter
 $string['error:nobadges'] = 'Er zijn geen badges waarvan de toegang is ingeschakeld om als criterium te worden toegevoegd. Een site-badge kan alleen andere site-badges als criterium hebben. Een cursus-badge kan andere cursus-badges of site-badges als criterium hebben.';
 $string['error:nocohorts'] = 'Geen site-groepen';
 $string['error:nocourses'] = 'Cursus voltooien is voor geen enkele cursus op deze site  ingeschakeld. Er kunnen er dus geen getoond worden. Cursus voltooien kan ingeschakeld worden in de cursusinstellingen.';
-$string['error:nogroupslink'] = '<p>Alleen publieke verzamelingen worden getoond. <a href="{$a}" target="_blank" rel="nofollow">Bezoek je backpack </a> om openbare collecties te maken.';
+$string['error:nogroupslink'] = '<p>Alleen publieke verzamelingen worden getoond. <a href="{$a}" target="_blank" rel="nofollow">Bezoek je backpack </a> om openbare collecties te maken.</p>';
 $string['error:nogroupssummary'] = '<p> Er zijn geen publieke verzamelingen met badges beschikbaar in je backpack. </ P>';
 $string['error:nopermissiontoview'] = 'Je hebt het recht niet om badge ontvangers te bekijken.';
 $string['error:nosuchbadge'] = 'Badge met id {$a} bestaat niet.';
@@ -545,7 +545,7 @@ $string['reviewconfirm'] = '<p>Dit maakt jouw badges zichtbaar voor gebruikers e
 
 <p>Het zou kunnen dat sommige gebruikers al aan de criteria voldoen en onmiddellijk een badge uitgereikt krijgen nadat je dit ingeschakeld hebt.</p>
 
-<p>Als er een badge uitgereikt is, dan wordt die geblokkeerd - sommige instellingen zoals de criteria en de verloopdatum kan dan niet meer gewijzigd worden.</p>
+<p>Als er een badge uitgereikt is, dan wordt die <strong>vergrendeld</strong> - sommige instellingen zoals de criteria en de verloopdatum kan dan niet meer gewijzigd worden.</p>
 
 <p>Weet je zeker dat je toegang tot badge \'{$a}\' wil inschakelen?</p>';
 $string['revoke'] = 'Badge intrekken';
@@ -578,8 +578,8 @@ Zodra een badge is uitgegeven aan tenminste één gebruiker, wordt deze automati
 We willen zeker stellen dat alle gebruikers aan dezelfde criteria voldoen om een badge te verdienen. Op dit moment is het niet mogelijk om badges te herroepen. Als we toestaan dat de eisen aan badges steeds aangepast kunnen worden, ontstaat er zeer waarschijnlijk een situatie waarin gebruikers dezelfde badge hebben verdiend, terwijl ze aan heel andere eisen hebben voldaan.';
 $string['statusmessage_0'] = 'Deze badge is niet beschikbaar voor je gebruikers. Schakel toegang in als je wil dat gebruikers deze badge kunnen verdienen.';
 $string['statusmessage_1'] = 'Deze badge is beschikbaar voor je gebruikers. Schakel toegang uit als je wijzigingen wil aanbrengen.';
-$string['statusmessage_2'] = 'Deze badge is niet beschikbaar voor gebruikers en de criteria ervan zijn geblokkeerd. Schakel toegang in als je wil dat gebruikers deze badge kunnen verdienen.';
-$string['statusmessage_3'] = 'Deze badge is beschikbaar voor gebruikers en de criteria zijn geblokkeerd.';
+$string['statusmessage_2'] = 'Deze badge is niet beschikbaar voor gebruikers en de criteria ervan zijn vergrendeld. Schakel toegang in als je wil dat gebruikers deze badge kunnen verdienen.';
+$string['statusmessage_3'] = 'Deze badge is beschikbaar voor gebruikers en de criteria zijn vergrendeld.';
 $string['statusmessage_4'] = 'Deze badge is gearchiveerd';
 $string['subject'] = 'Bericht onderwerp';
 $string['tagarea_badge'] = 'Badges';

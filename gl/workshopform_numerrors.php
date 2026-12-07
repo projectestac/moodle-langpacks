@@ -42,4 +42,4 @@ $string['maperror'] = 'O número ponderado de erros é menor ou igual';
 $string['mapgrade'] = 'Cualificación para a entrega';
 $string['pluginname'] = 'Número de erros';
 $string['privacy:export:metadata:map'] = 'Se o número de erros ponderado chega a {$a->nonegative}, a cualificación é de {$a->grade} por cento.';
-$string['privacy:metadata'] = 'O engadido de Número de erros só almacena os detalles do formulario de avaliación. O propio módulo de Obradoiro almacena os datos persoais auténticos do cumprimento do formulario e están anexados ás avaliacións exportadas.';
+$string['privacy:metadata'] = 'O complemento de Número de erros só almacena os detalles do formulario de avaliación. O propio módulo de Obradoiro almacena os datos persoais auténticos do cumprimento do formulario e están anexados ás avaliacións exportadas.';

@@ -31,5 +31,5 @@ $string['emptyfilelist'] = 'No hay archivos que mostrar';
 $string['notitle'] = 'sin título';
 $string['pluginname'] = 'Archivos de curso heredados';
 $string['pluginname_help'] = 'Archivos de curso heredados';
-$string['privacy:metadata'] = 'El plugin de Archivos de curso heredados no almacena ni transmite ningún dato personal.';
+$string['privacy:metadata'] = 'La extensión de repositorio de archivos de curso heredados no almacena ni transmite ningún dato personal.';
 $string['remember'] = 'Recordarme';

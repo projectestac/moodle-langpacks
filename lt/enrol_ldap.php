@@ -101,7 +101,7 @@ $string['objectclass_key'] = 'Objektų klasė';
 $string['ok'] = 'Gerai!';
 $string['opt_deref'] = 'Jei grupėje yra narių su išskirtiniais vardais, nusakykite kaip kitaip jie bus atpažįstami paieškoje. Pasirinkite vieną iš šių reikšmių: \'No\' (LDAP_DEREF_NEVER) arba \'Yes\' (LDAP_DEREF_ALWAYS)';
 $string['opt_deref_key'] = 'Slapyvardžiai';
-$string['phpldap_noextension'] = 'Atrodo, kad PHP LDAP modulio nėra. Jei norite naudoti šį registracijos papildinį, įsitikinkite, kad jis įdiegtas ir įgalintas.';
+$string['phpldap_noextension'] = 'Atrodo, kad PHP LDAP modulio nėra. Jei norite naudoti šį registracijos papildinį, įsitikinkite, kad jis įdiegtas ir įjungtas.';
 $string['pluginname'] = 'LDAP registracijos';
 $string['pluginname_desc'] = '<p>Jūs galite naudoti LDAP serverį registracijos kontrolei. Manoma kad jūsų LDAP medyje yra grupės susietos su kursais ir kad kiekviena tų grupių/kursų turi narystės įrašus susietus su besimokantiejis</p><p>Kursai yra apibrėžt kaip grupės LDAP\'e, kur kiekviena grupė turi kelias narystės sritis (<em>member</em> arba <em>memberUid</em>) kuriuose yra unikalus naudotojo ID. </p><p> Jei norite naudoti LDAP registraciją jūsų naudotojai <strong>privalo</strong> turėti galiojantį ID numerio sritį. LDAP grupės privalo turėti tą ID numerį narių srityse jeigu nori kad tie naudotojai būtų priregistruoti. Dažniausiai tai suveiks gerai, jeigu jūs jau naudojate LDAP patvirtinimą.</p><p>Registracija bus atnaujinta kai naudotojas prisijungs. Jūs taip pat galite naudoti scenarijų kad registracijos būtu suderintos. Žiūrėkite <em>enrol/ldap/cli/sync.php</em>.</p><p>Šis papildinys taip pat gali būti nustatytas į režimą kai automatiškai yra sukuriamos naujos paskaitos kai naujos grupės atsiranda LDAP. </p>';
 $string['pluginnotenabled'] = 'Papildinys neįjungtas!';
@@ -120,7 +120,7 @@ $string['unassignrole'] = 'Atskiriama rolė  \'{$a->role_shortname}\' naudotojui
 $string['unassignrolefailed'] = 'Nepavyko atskirti rolės \'{$a->role_shortname}\' naudotojui  \'{$a->user_username}\'  iš kurso \'{$a->course_shortname}\' (id {$a->course_id})';
 $string['unassignroleid'] = 'Atskiriama rolė id  \'{$a->role_id}\' naudotojui id  \'{$a->user_id}';
 $string['updatelocal'] = 'Atnaujinti vietinius duomenis';
-$string['user_attribute'] = 'Jei grupės nariai turi išskirtinių vardų, apibūdinkite atributus naudojamus įvardijant / ieškant naudotojų. Jei naudojate LDAP autentifikavimą, ši reikšmė turėtų sutapti su atributu, apibūdintu \'ID Number\' atvaizdavimu LDAP autentifikavimo papildinyje.';
+$string['user_attribute'] = 'Jei grupės nariai turi išskirtinių vardų, apibūdinkite atributus naudojamus įvardijant / ieškant naudotojų. Jei naudojate LDAP autentifikavimą, ši reikšmė turėtų sutapti su atributu, apibūdintu „ID numeris“ atvaizdavimu LDAP autentifikavimo papildinyje.';
 $string['user_attribute_key'] = 'ID numerio atributas';
 $string['user_contexts'] = 'Jei grupėje yra narių su išskirtiniais vardais, nurodykite kontekstus, kuriuose naudotojai yra, sąrašą. Skirtingus kontekstus atskirkite kabliataškiu \';\'. Pvz.: \'ou=users,o=org; ou=others,o=org';
 $string['user_contexts_key'] = 'Kontekstai';

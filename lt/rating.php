@@ -60,6 +60,6 @@ $string['rating'] = 'Įvertinimas';
 $string['ratinginvalid'] = 'Įvertinimas neleistinas';
 $string['ratings'] = 'Vertinimas';
 $string['ratingtime'] = 'Neleisti vertinti elementų, kurių datos patenka į šį laikotarpį:';
-$string['rolewarning'] = 'Vaidmenys, kuriems suteikta teisė vertinti pažymiais';
+$string['rolewarning'] = 'Vaidmenys su leidimu vertinti';
 $string['rolewarning_help'] = 'Vaidmenys su leidimu vertinti yra vaidmenys su galimybe moodle/rating:rate ir bet kokios konkrečios veiklos įvertinimo galimybėmis. Puslapyje Leidimai galite suteikti leidimą vertinti daugiau vaidmenų.';
 $string['scaleselectionrequired'] = 'Pasirinkdami suvestinių įvertinimų tipą taip pat turite pasirinkti naudoti skalę arba nustatyti maksimalų taškų skaičių.';

@@ -25,10 +25,10 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['commentinline'] = 'Geef inline commentaar';
-$string['commentinline_help'] = 'Indien ingeschakeld zal de ingestuurde tekst in het feedback commentaarveld gekopiëerd worden tijdens het beoordelen. Dit maakt het makkelijker om inline commentaar te geven (bijvoorbeeld in een andere kleur) of om de originele tekst te bewerken.';
-$string['commentinlinedefault'] = 'Geef standaard inline commentaar';
-$string['commentinlinedefault_help'] = 'Indien ingesteld, zal de inline-commentaarfunctie voor alle nieuwe opdrachten standaard ingesteld worden.';
+$string['commentinline'] = 'Geef inline opmerkingen';
+$string['commentinline_help'] = 'Indien ingeschakeld zal de ingestuurde tekst in het feedback opmerkingenveld gekopieerd worden tijdens het beoordelen. Dit maakt het makkelijker om inline commentaar te geven (bijvoorbeeld in een andere kleur) of om de originele tekst te bewerken.';
+$string['commentinlinedefault'] = 'Geef standaard inline opmerkingen';
+$string['commentinlinedefault_help'] = 'Indien ingesteld, zal de inline-opmerkingenfunctionaliteit voor alle nieuwe opdrachten standaard ingesteld worden.';
 $string['default'] = 'Standaard ingeschakeld';
 $string['default_help'] = 'Indien ingesteld zal deze feedbackmethode als standaardmethode gebruikt worden voor alle nieuwe opdrachten';
 $string['enabled'] = 'Feedback tekstvak';

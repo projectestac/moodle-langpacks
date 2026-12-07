@@ -26,13 +26,13 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['allowadditionalcssclasses'] = 'Permitir clases CSS adicionais';
-$string['configallowadditionalcssclasses'] = 'Engadir unha opción de configuración ás instancias de bloque de texto que permite establecer clases CSS adicionais.';
+$string['configallowadditionalcssclasses'] = 'Engade ás instancias do bloque Texto unha opción de configuración que permite estabelecer clases CSS adicionais.';
 $string['configclasses'] = 'Clases CSS adicionais';
-$string['configclasses_help'] = 'O propósito desta configuración é axudar coa temática axudando a distinguir os bloques de texto entre si. Calquera clase CSS introducida aquí (delimitada por espazos) engadirase ás clases predeterminadas do bloque.';
+$string['configclasses_help'] = 'O propósito desta configuración é axudar cos temas, facilitando que se distingan os bloques de texto entre si. As clases CSS introducidas aquí (separadas por espazos) engadiranse ás clases predeterminadas do bloque.';
 $string['configcontent'] = 'Contido';
 $string['configtitle'] = 'Título do bloque de texto';
-$string['html:addinstance'] = 'Engade un novo bloque de texto';
-$string['html:myaddinstance'] = 'Engade un novo bloque de texto ao Taboleiro';
+$string['html:addinstance'] = 'Engadir un novo bloque de texto';
+$string['html:myaddinstance'] = 'Engadir un novo bloque de texto ao Taboleiro';
 $string['newhtmlblock'] = '(novo bloque de texto)';
 $string['pluginname'] = 'Texto';
 $string['privacy:metadata:block'] = 'O bloque de texto almacena todos os seus datos dentro do subsistema de bloques.';

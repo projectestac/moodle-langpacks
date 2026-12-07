@@ -31,7 +31,7 @@ $string['errorbehatcommand'] = 'Klaida vykdant behat CLI komandą. Pabandykite r
 $string['errorcomposer'] = '„Composer“ priklausomybės neįdiegtos.';
 $string['errordataroot'] = '$CFG->behat_dataroot nenustatytas arba neteisingas.';
 $string['errorsetconfig'] = '$CFG->behat_dataroot, $CFG->behat_prefix ir $CFG->behat_wwwroot reikia nustatyti config.php.';
-$string['erroruniqueconfig'] = '$CFG->behat_dataroot, $CFG->behat_prefix ir $CFG->behat_wwwroot reikšmės turi skirtis nuo $CFG->dataroot, $CFG->prefix, $CFG->wwwroot, $CFG->phpunit_dataroot ir $CFG- >phpunit_prefix reikšmės.<br/>Arba, jei $CFG->behat_prefix yra toks pats, $CFG->behat_dbname arba $CFG->behat_dbhost turi skirtis nuo $CFG->phpunit_dbname ir $CFG->phpunit_dbhost ir $ CFG->dbname ir $CFG->dbhost.';
+$string['erroruniqueconfig'] = '$CFG->behat_dataroot, $CFG->behat_prefix ir $CFG->behat_wwwroot reikšmės turi skirtis nuo $CFG->dataroot, $CFG->prefix, $CFG->wwwroot, $CFG->phpunit_dataroot ir $CFG->phpunit_prefix reikšmės.<br/>Arba, jei $CFG->behat_prefix yra toks pats, $CFG->behat_dbname arba $CFG->behat_dbhost turi skirtis nuo $CFG->phpunit_dbname ir $CFG->phpunit_dbhost ir nuo $CFG->dbname ir $CFG->dbhost.';
 $string['fieldvalueargument'] = 'Lauko vertės argumentai';
 $string['fieldvalueargument_help'] = 'Šis argumentas turėtų būti užbaigtas lauko reikšme. Yra daug laukų tipų, įskaitant paprastus, pvz., žymimuosius laukelius, pasirinkimus arba teksto sritis, arba sudėtingus, pvz., datos parinkiklius. Jei reikia išsamios informacijos apie numatomas lauko vertes, žr. dev dokumentaciją <a href="https://moodledev.io/general/development/tools/behat" target="_blank">Acceptance_testing</a>.';
 $string['giveninfo'] = 'Duota. Aplinkos nustatymo procesai';
@@ -47,7 +47,7 @@ $string['stepsdefinitionscontains'] = 'Sudėtyje yra';
 $string['stepsdefinitionsfilters'] = 'Žingsnių apibrėžimai';
 $string['stepsdefinitionstype'] = 'Tipas';
 $string['theninfo'] = 'Tada. Patikrinimai, siekiant užtikrinti, kad rezultatai būtų tokie, kokių tikimasi';
-$string['unknownexceptioninfo'] = 'Kilo problemų dėl "Selenium" arba jūsų naršyklės. Įsitikinkite, kad naudojate naujausią "Selenium" versiją. Klaida:';
+$string['unknownexceptioninfo'] = 'Kilo problemų dėl „Selenium“ arba jūsų naršyklės. Įsitikinkite, kad naudojate naujausią „Selenium“ versiją. Klaida:';
 $string['viewsteps'] = 'Filtras';
 $string['warndirrootconfigfound'] = 'Konfigūracijos failas rastas adresu {$a}. Šis failas nėra automatiškai atnaujinamas ir gali pasenti. Rekomenduojame pašalinti šį failą.';
 $string['wheninfo'] = 'Kada. Veiksmas, kuris provokuoja įvykį';

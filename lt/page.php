@@ -33,7 +33,7 @@ $string['displayoptions'] = 'Galimos rodymo parinktys';
 $string['displayselect'] = 'Rodyti';
 $string['displayselectexplain'] = 'Pasirinkite rodymo tipą.';
 $string['indicator:cognitivedepth'] = 'Kognityvinis puslapis';
-$string['indicator:cognitivedepth_help'] = 'Šis rodiklis pagrįstas pažinimo gyliu, kurį besimokantysis pasiekia Puslapio šaltinyje.';
+$string['indicator:cognitivedepth_help'] = 'Šis rodiklis pagrįstas pažinimo gyliu, kurį besimokantysis pasiekia Puslapio ištekliuje.';
 $string['indicator:cognitivedepthdef'] = 'Kognityvinis puslapis';
 $string['indicator:cognitivedepthdef_help'] = 'Dalyvis per šį analizės intervalą pasiekė šį kognityvinio įsitraukimo procentą, kurį siūlo Puslapio ištekliai (Lygiai = Nėra peržiūros, Peržiūra)';
 $string['indicator:cognitivedepthdef_link'] = 'Learning_analytics_indicators#Cognitive_depth';

@@ -36,5 +36,5 @@ $string['pathdvisvgm'] = 'Ruta ao binario <i>dvisvgm</i>';
 $string['pathlatex'] = 'Ruta ao binario <i>latex</i>';
 $string['pathmimetex'] = 'Ruta ao binario <i>mimetex</i>';
 $string['pathmimetexdesc'] = 'Moodle empregará o seu propio binario mimetex a non ser que se especifique outra ruta válida.';
-$string['privacy:metadata'] = 'O engadido de notación en TeX non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de notación en TeX non almacena ningún dato persoal.';
 $string['source'] = 'Orixe TeX';

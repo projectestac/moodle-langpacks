@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['access'] = 'Toegang';
-$string['actions'] = 'Actions';
+$string['actions'] = 'Acties';
 $string['addaudience'] = 'Doelgroep \'{$a}\' toevoegen';
 $string['addcolumn'] = 'Kolom \'{$a}\' toevoegen';
 $string['addusers'] = 'Gebruikers handmatig toevoegen';

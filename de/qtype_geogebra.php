@@ -32,6 +32,8 @@ $string['answermissing'] = 'Die Antwort in der Rückgabe fehlt. Wahrscheinlich i
 $string['answervar'] = 'Variablen für die automatische Bewertung';
 $string['answervar_help'] = 'Für die automatische Benotung: Ein Name eines Parameters (boolean) in GeoGebra, der wahr ist, wenn der Schüler die Frage (teilweise) gelöst hat. Summiert alle Bewertungen für alle booleschen Variablen. Die Frage ist richtig, wenn irgendeine Kombination 100 % übersteigt, aber es sollte mindestens eine Kombination geben, die sich auf genau 100 % aufsummiert. Für die manuelle Bewertung leer lassen.';
 $string['applet_advanced_settings'] = 'Erweiterte Einstellungen...';
+$string['codebase'] = 'Ort der GeoGebra HTML5 Codebasis';
+$string['codebase_description'] = 'Lassen Sie das Feld leer, um die aktuelle Codebasis zu verwenden. Setzen Sie eine spezifische URI wie beispielsweise https://www.geogebra.org/apps/5.0.744.0/web3d um diese als Codebasis für alle Fragen zu verwenden.';
 $string['constraints'] = 'Einschränkungen (Bedingungen)';
 $string['constraints_help'] = 'Gibt es Einschränkungen für Variablen, wie z. B. a < b, die nicht mit den Schieberegleroptionen deklariert werden konnten? Durch Komma getrennt. Unterstützte Relationen sind: <, <=, >, >=. Wenn Sie eine Gleichheit benötigen, müssen Sie die gleiche Variable beim Erstellen des GeoGebra Arbeitsblattes verwenden. Dynamische Bereiche, d.h. die Verwendung von Variablen für Schieberegler min/max werden nicht unterstützt.';
 $string['constraintswrongortoohard'] = '{$a->inequalities} sind falsch oder zu schwer zu erfüllen, wir haben es mittels Brute-Force {$a->tries} mal in {$a->time} Sekunden versucht. Vielleicht werden wir in Zukunft eine bessere Methode verwenden...';

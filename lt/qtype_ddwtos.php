@@ -29,8 +29,10 @@ $string['addmorechoiceblanks'] = 'Dar {no} tušti pasirinkimai';
 $string['answer'] = 'Atsakymas';
 $string['blank'] = 'tuščias';
 $string['blanknumber'] = 'Tuščia {$a}';
+$string['choicesacceptedtext'] = 'Įrašykite atsakymus, kurie bus tempiami į tarpus. Kad užduotis būtų sunkesnė, galite įtraukti papildomų atsakymų. <br/>
+Leidžiamas teksto formatavimas: &lt;sub&gt;, &lt;sup&gt;, &lt;b&gt;, &lt;i&gt;, &lt;em&gt;, &lt;strong&gt;. Taip pat galima naudoti TeX, pradžioje ir pabaigoje rašant $$.';
 $string['correctansweris'] = 'Teisingas atsakymas yra: {$a}';
-$string['errorlimitedchoice'] = 'Pasirinkimas [[{$a}]] buvo panaudotas daugiau nei vieną kartą, tačiau nenustatytas kaip "Neribotas". Prašome dar kartą patikrinti šį klausimą';
+$string['errorlimitedchoice'] = 'Pasirinkimas [[{$a}]] buvo panaudotas daugiau nei vieną kartą, tačiau nenustatytas kaip „Neribotas“. Prašome dar kartą patikrinti šį klausimą';
 $string['infinite'] = 'Neribota';
 $string['pleaseputananswerineachbox'] = 'Prašome įdėti atsakymą į kiekvieną laukelį.';
 $string['pluginname'] = 'Vilkti ir palikti tekste';
@@ -39,8 +41,8 @@ Pasirinkimų atsakymai gali būti grupuojami taip, kad visi tam tikros grupės a
 $string['pluginname_link'] = 'question/type/ddwtos';
 $string['pluginnameadding'] = 'Įtraukiamas vilkti ir palikti tekste';
 $string['pluginnameediting'] = 'Redaguojamas vilkti ir palikti tekste';
-$string['pluginnamesummary'] = 'Trūkstami žodžiai klausimo tekste užpildomi "vilkti ir palikti" būdu.';
+$string['pluginnamesummary'] = 'Trūkstami žodžiai klausimo tekste užpildomi „vilkti ir palikti“ būdu.';
 $string['privacy:metadata'] = 'Vilkti ir palikti tekste klausimo tipo papildinys leidžia klausimų autoriams nustatyti numatytąsias parinktis kaip naudotojo nuostatas.';
 $string['privacy:preference:defaultmark'] = 'Numatytasis nurodyto klausimo įvertinimas.';
-$string['privacy:preference:penalty'] = 'Bauda už kiekvieną neteisingą bandymą, kai klausimai vykdomi naudojant „Interaktyvus su keliais bandymais“ arba „Adaptyvusis režimas“ elgseną.';
+$string['privacy:preference:penalty'] = 'Nuobauda už kiekvieną neteisingą bandymą, kai klausimai vykdomi naudojant elgseną „Sąveikaujantis su keliais bandymais“ arba „Adaptuotas režimas“.';
 $string['privacy:preference:shuffleanswers'] = 'Ar atsakymai turi būti automatiškai maišomi.';

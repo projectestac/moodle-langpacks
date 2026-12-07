@@ -29,11 +29,15 @@ $string['activitypost'] = 'Publicaciones de actividad';
 $string['activityview'] = 'Vistas de actividad';
 $string['add'] = 'Añadir';
 $string['addreport'] = 'Añadir informe';
+$string['allowedsqlusers'] = 'Usuarios de informes SQL';
+$string['allowedsqlusersinfo'] = 'Si desea permitir que solo determinados administradores gestionen informes SQL, añada una lista de nombres de usuario separados por comas. Además, deben tener la capacidad block/configurable_reports:managesqlreports.';
 $string['anyone'] = 'Cualquiera';
 $string['anyone_summary'] = 'Cualquier usuario en el Campus podra ver este informe';
 $string['availablemarks'] = 'Puntuaciones disponibles';
 $string['average'] = 'Promedio';
+$string['badcomponent'] = 'Componente de informe no válido';
 $string['badconditionexpr'] = 'Expresión de condición incorrecta';
+$string['badpermissions'] = 'No tiene permiso para realizar esta acción';
 $string['badsize'] = 'Tamaño incorrecto, debe ser en % o pixeles';
 $string['badtablewidth'] = 'Ancho incorrecto, debe ser en % o valor absoluto';
 $string['bar'] = 'Barra';
@@ -48,7 +52,7 @@ $string['cellalign'] = 'Alineación de celda';
 $string['cellsize'] = 'Tamaño de celda';
 $string['cellwrap'] = 'Justificado en celda';
 $string['checksql_execution'] = 'Bloquear ejecución SQL de informes configurables';
-$string['checksql_execution_details'] = 'Al permitir la ejecución de código SQL, existe un problema de seguridad potencial con los usuarios que agregan código arbitrario. La ejecución de código SQL debe deshabilitarse para permitir solo consultas SQL de lectura / recuperación de datos. La ejecución de SQL se puede deshabilitar en su archivo config.php configurando $ CFG-> block_configurable_reports_enable_sql_execution a 0';
+$string['checksql_execution_details'] = 'Al permitir la ejecución de código SQL, existe un posible problema de seguridad con los usuarios que añaden código arbitrario. La ejecución de código SQL debe deshabilitarse para permitir únicamente consultas SQL de lectura/recuperación de datos. La ejecución de SQL se puede deshabilitar en su archivo config.php estableciendo $CFG->block_configurable_reports_enable_sql_execution en 0';
 $string['checksql_execution_ok'] = 'La ejecución de SQL está deshabilitada.';
 $string['checksql_execution_warning'] = 'Se recomienda deshabilitar la ejecución de SQL para evitar la ejecución de código SQL arbitrario en su servidor.';
 $string['cohorts'] = 'Cohortes';
@@ -73,15 +77,18 @@ $string['comp_conditions_help'] = '<p>Aquí puede definir las condiciones (ejemp
 
 <p>Más ayuda: <a href="http://docs.moodle.org/en/blocks/configurable_reports/" target="_blank">Plugin documentation</a></p>';
 $string['comp_customsql'] = 'SQL Personalizado';
-$string['comp_customsql_help'] = '<p>Añadir una petición de trabajo SQL. No use el prefijo de base de datos $CFG->prefix ; en su lugar use "prefix_" sin las comillas</p>
+$string['comp_customsql_help'] = '<p>Añada una consulta SQL funcional. No utilice el prefijo de la base de datos de Moodle $CFG->prefix; en su lugar use "prefix_" sin comillas</p>
+<p>Ejemplo: SELECT * FROM prefix_course</p>
 
-<p>Ejemplo:: SELECT * FROM prefix_course</p> <p>Usted puede encontrar muchos informes de SQL Aquí: <a href="http://docs.moodle.org/en/ad-hoc_contributed_reports" target="_blank">ad-hoc contributed reports</a></p>
+<p>Puede encontrar una gran cantidad de informes SQL aquí: <a href="http://docs.moodle.org/en/ad-hoc_contributed_reports" target="_blank">ad-hoc contributed reports</a></p>
 
-<p>Dado que este bloque soporta los "CustomSQL Queries Reports" de Tim Hunts, usted puede usar cualquier petición.</p>
+<p>Un esquema actualizado de las tablas de Moodle y sus relaciones interconectadas: <a href="https://docs.moodle.org/dev/Database_Schema" target="_blank">Database schema</a></p>
 
-<p>Acuérdese de añadir un filtro de tiempo si es que va a usar informes con "testigos" (tokens) de tiempo. </p>
+<p>Dado que este bloque admite los informes de consultas CustomSQL de Tim Hunt, puede utilizar cualquier consulta.</p>
 
-<p>Para usar filtros vea: <a href="http://docs.moodle.org/en/blocks/configurable_reports/#Creating_a_SQL_Report" target="_blank">Creating a SQL Report Tutorial</a></p>';
+<p>Recuerde añadir un "Filtro de tiempo" si va a utilizar informes con marcadores de tiempo. </p>
+
+<p>Para el uso de filtros, consulte: <a href="http://docs.moodle.org/en/blocks/configurable_reports/#Creating_a_SQL_Report" target="_blank">Creating a SQL Report Tutorial</a></p>';
 $string['comp_filters'] = 'Filtros';
 $string['comp_filters_help'] = '<p>Aquí puede elegir qué filtros se mostrarán</p>
 
@@ -110,6 +117,10 @@ $string['comp_template_help'] = '<p>Usted puede modificar el diseño del informe
 <p>Para crear una plantilla vea las marcas para reemplazar que puede emplear en el encabezado, pie de paginas y para cada registro del informe usando los botones de ayuda o la información que se muestra en la misma página</p>
 
 <p>Más ayuda: <a href="http://docs.moodle.org/en/blocks/configurable_reports/" target="_blank">Plugin documentation</a></p>';
+$string['comp_timeline'] = 'Línea de tiempo';
+$string['comp_timeline_help'] = '<p>Aquí puede elegir el periodo de tiempo que cubre el informe y la duración del intervalo que representa cada fila</p>
+
+<p>Más ayuda: <a href="http://docs.moodle.org/en/blocks/configurable_reports/" target="_blank">Documentación del plugin</a></p>';
 $string['competencyframeworks'] = 'Marcos de competencia';
 $string['competencytemplates'] = 'Plantillas de competencias';
 $string['componenthelp'] = 'Ayuda de componente';
@@ -145,7 +156,14 @@ $string['cron'] = 'Auto ejecución Diaria';
 $string['cron_help'] = 'Programe esta consulta para ejecutarse cada día (por la noche)';
 $string['crondescription'] = 'Programe esta consulta para ejecutarse cada día (por la noche)';
 $string['crrepository'] = 'Repositorio de Reportes';
-$string['crrepositoryinfo'] = 'Repositorio remoto compartido con informes de ejemplo completamente funcionales';
+$string['crrepositoryinfo'] = 'Repositorio remoto compartido con informes de ejemplo completamente funcionales (nombre del propietario de la cuenta de GitHub + barra inclinada + nombre del repositorio)';
+$string['csvdelimiter'] = 'Delimitador CSV';
+$string['csvdelimiter_cfg'] = 'cfg';
+$string['csvdelimiter_colon'] = 'dos puntos';
+$string['csvdelimiter_comma'] = 'coma';
+$string['csvdelimiter_semicolon'] = 'punto y coma';
+$string['csvdelimiter_tab'] = 'tabulación';
+$string['csvdelimiterinfo'] = 'Delimitador CSV: "dos puntos" para ":", "coma" para ",", "punto y coma" para ";", "tabulación" para "\\t" y "cfg" para el carácter configurado en "CFG->CSV_DELIMITER" del archivo config.php.';
 $string['currentreportcourse'] = 'informe de curso actual';
 $string['currentreportcourse_summary'] = 'El curso en donde se ha creado el informe';
 $string['currentuser'] = 'Usuario actual';
@@ -191,15 +209,22 @@ $string['description_help'] = 'Texto usado para describir el filtro que será mo
 $string['direction'] = 'Instruccion';
 $string['disabled'] = 'Deshabilitado';
 $string['displayglobalreports'] = 'Visualización Global de los Reportes';
+$string['displayprintbutton'] = 'Botón de imprimir';
+$string['displayprintbuttondescription'] = 'Muestra el botón de imprimir en la parte inferior del informe';
 $string['displayreportslist'] = 'Mostrar la lista de los informes en el cuerpo del bloque';
+$string['displaytotalrecords'] = 'Total de registros';
+$string['displaytotalrecordsdescription'] = 'Muestra el número total de resultados en el informe';
 $string['donotshowtime'] = 'No mostrar información de fecha';
 $string['download'] = 'Descargar';
 $string['downloadreport'] = 'Descargar informe';
 $string['email_message'] = 'Mensaje';
 $string['email_send'] = 'Enviar';
 $string['email_subject'] = 'Asunto';
+$string['embedlink'] = 'Enlace para incrustar';
+$string['embedlinkdescription'] = 'Puede copiar este enlace para incrustar el informe en un bloque HTML';
+$string['embedoptions'] = 'Opciones para incrustar';
 $string['enabled'] = 'Habilitado';
-$string['enableglobal'] = 'Este es un reporte global (accesible desde cualquier curso)';
+$string['enableglobal'] = 'Este es un informe global (accesible desde cualquier curso)';
 $string['enablejsordering'] = 'Habilitar ordenar con JavaScript';
 $string['enablejspagination'] = 'Habilitar paginar con JavaScript';
 $string['endtime'] = 'Fecha de término';
@@ -207,12 +232,20 @@ $string['enrolledstudents'] = 'Estudiantes matriculados';
 $string['error_field'] = 'Campo no permitido';
 $string['error_operator'] = 'Operdor no permitido';
 $string['error_value_expected_integer'] = 'Valor entero esperado';
+$string['errorimporting'] = 'Error al importar el informe';
+$string['errorremotereport'] = 'El repositorio no devolvió ningún informe con ese nombre.';
+$string['eventreportcreated'] = 'Informe creado';
+$string['eventreportdeleted'] = 'Informe eliminado';
+$string['eventreportexported'] = 'Informe exportado';
+$string['eventreportupdated'] = 'Informe actualizado';
+$string['eventreportviewed'] = 'Informe visto';
 $string['excludedeletedusers'] = 'Excluir usuarios eliminados (sólo para informes SQL)';
 $string['executeat'] = 'Ejecutarse a';
 $string['executeatinfo'] = 'El CRON de Moodle se ejecutará sobre las consultas SQL a la hora especificada. Una vez cada 24 horas.';
 $string['export_csv'] = 'Exportar en formato CSV';
 $string['export_json'] = 'Exportar en formato JSON';
 $string['export_ods'] = 'Exportar en formato ODS';
+$string['export_slk'] = 'Exportar en formato SYLK';
 $string['export_xls'] = 'Exportar en formato XLS';
 $string['exportoptions'] = 'Opciones para exportar';
 $string['exportreport'] = 'Exportar informe';
@@ -247,12 +280,13 @@ $string['filtersemester_list'] = 'Otoño, Primavera, Otoño C, Seminario';
 $string['filtersemester_summary'] = 'Permite el filtrado antes de semestres (en hebreo, por ejemplo: Primer cuatrimestre, segundo semestre)';
 $string['filterstartendtime_summary'] = 'Filtro de fecha inicio/fin';
 $string['filtersubcategories'] = 'Categoría ( subcategorías incluidas)';
-$string['filtersubcategories_summary'] = 'Uso: %%FILTER_CATEGORIES:mdl_course_category.path%%';
+$string['filtersubcategories_summary'] = 'Uso: %%FILTER_SUBCATEGORIES:mdl_course_category.path%%';
 $string['filteruser'] = 'Usuario del curso actual';
 $string['filteruser_summary'] = 'Filtrar un usuario (id) de los usuarios del curso actual';
 $string['filterusers'] = 'Usuario del sistema';
 $string['filterusers_summary'] = 'Filtrar un usuario (por id) de la lista de usuarios del sistemaFiltrar un usuario (por id) de la lista de usuarios del sistema';
 $string['filteryearhebrew'] = 'Año (hebreo)';
+$string['filteryearhebrew_list'] = 'תשע,תשעא,תשעב,תשעג,תשעד,תשעה';
 $string['filteryearhebrew_summary'] = 'Filtrar usando años Hebreos (תשעג,...)';
 $string['filteryearnumeric'] = 'Año (Numérico)';
 $string['filteryearnumeric_summary'] = 'El filtro está utilizando años numéricos (2013,...)';
@@ -263,6 +297,7 @@ $string['finalgradeincurrentcourse'] = 'Evaluación final en el curso';
 $string['fixeddate'] = 'Fecha fija';
 $string['footer'] = 'Pie de página';
 $string['forcemidnight'] = 'Forzar medianoche';
+$string['freetypenotfound'] = 'La extensión GD se compiló sin soporte para freetype, por lo que los gráficos se dibujarán sin texto. Recompile GD con freetype para etiquetarlos.';
 $string['fsearchuserfield'] = 'Caja de búsqueda de campo del usuario';
 $string['fuserfield'] = 'Filtro de campo del usuario';
 $string['generalcolorpalette'] = 'Paleta no mapeada';
@@ -284,6 +319,7 @@ $string['importfromrepository'] = 'Importar informe desde repositorio';
 $string['importreport'] = 'Importar informe';
 $string['includesubcats'] = 'Incluir subcategorias';
 $string['invalidcolorcode'] = 'Código de color inválido';
+$string['invalidfiltervar'] = 'El valor del parámetro filter_var no es válido para este informe.';
 $string['jsordering'] = 'Ordenar por JavaScript';
 $string['jsordering_help'] = 'Ordenamiento con JavaScript le permite ordenar la tabla del informe sin volver a cargar la página';
 $string['label'] = 'Etiqueta';
@@ -297,7 +333,7 @@ $string['legendheaderdesc'] = 'Mapear códigos de color para especificar claves 
 $string['limitcategories'] = 'Limitar categorías en un gráfico';
 $string['line'] = 'Gráfica de lineas';
 $string['linesummary'] = 'Una gráfica de líneas con varias series de datos';
-$string['listofsqlreports'] = '<a href="http://docs.moodle.org/en/ad-hoc_contributed_reports" target="_blank">Lista de informes contribuidos SQL</a>';
+$string['listofsqlreports'] = 'Pulse F11 cuando el cursor esté en el editor para activar o desactivar la edición a pantalla completa. También puede utilizar la tecla Esc para salir de la edición a pantalla completa.<br/><br/><a href="http://docs.moodle.org/en/ad-hoc_contributed_reports" target="_blank">Lista de informes SQL contribuidos</a>';
 $string['managereports'] = 'Gestionar informes';
 $string['max'] = 'Máximo';
 $string['min'] = 'Mínimo';
@@ -317,7 +353,9 @@ $string['norecordsfound'] = 'No se encontraron registros';
 $string['noreportsavailable'] = 'Sin informes disponibles';
 $string['norowsreturned'] = 'No se devolvieron filas';
 $string['nosemicolon'] = 'Sin punto y coma';
+$string['nosqlpermissions'] = 'No tiene permiso para gestionar informes SQL';
 $string['notallowedwords'] = 'Palabras no permitidas';
+$string['notselectquery'] = 'Solo se permiten consultas de lectura de datos: la consulta debe empezar por SELECT o WITH';
 $string['operator'] = 'Operador';
 $string['ordering'] = 'Orden';
 $string['others'] = 'Otros';
@@ -366,8 +404,9 @@ $string['report_users'] = 'Informe de usuarios';
 $string['reportcategories'] = '1) Elegir una categoría  de los informes remotos';
 $string['reportcolumn'] = 'Columna de otro informe';
 $string['reportcreated'] = 'Informe creado con éxito';
+$string['reportdoesnotexists'] = 'El informe no existe';
 $string['reportlimit'] = 'Límite de filas del informe';
-$string['reportlimitinfo'] = 'Limite el número de filas que se muestran en la tabla de informes (El valor predeterminado es 5000 filas. Es mejor tener algún límite, así los usuarios no sobrecargarán el motor de la base de datos)';
+$string['reportlimitinfo'] = 'Limite el número de filas que se muestran en la tabla del informe (el valor predeterminado es 5000 filas; es preferible tener algún límite para que los usuarios no sobrecarguen el motor de la base de datos)';
 $string['reports'] = 'informes';
 $string['reportscapabilities'] = 'Capacidades del informe';
 $string['reportscapabilities_summary'] = 'Usuarios con la capacidad moodle/site:viewreports habilitada';
@@ -377,7 +416,11 @@ $string['reporttable_help'] = '<p>Este es el ancho de la tabla que mostrará los
 
 <p>Si usted usa una plantilla, esta opción no tiene efecto</p>';
 $string['reporttableui'] = 'Visualización de la tabla de informe';
-$string['reporttableuiinfo'] = 'Muestra la tabla de informe como: Una tabla HTML simple con scroll, tabla jQuery con ordenación por columnas o librería DataTables JS (Ordenación por columnas, cabecera superior fija, búsqueda, paginación...)';
+$string['reporttableui_datatables'] = 'DataTables JS';
+$string['reporttableui_html'] = 'Simple';
+$string['reporttableui_jquery'] = 'jQuery';
+$string['reporttableuiinfo'] = 'Muestra la tabla del informe como: tabla HTML simple con desplazamiento, jQuery con ordenación por columnas o biblioteca DataTables JS (ordenación por columnas, encabezado fijo, búsqueda, paginación...)';
+$string['reporttruncated'] = 'Este informe está incompleto. La consulta devolvió más de {$a} filas, que es el límite de filas del informe, por lo que se omitieron las restantes. Acote la consulta para que devuelva menos filas o pida a un administrador que aumente el límite de filas del informe.';
 $string['repository'] = 'Repositorio de informes';
 $string['repository_help'] = 'Puede importar informes de ejemplo desde un repositorio público compartido.
 
@@ -389,6 +432,7 @@ $string['roleincourse'] = 'Usuarios con el/los rol(es) en el informe actual de c
 $string['roleusersn'] = 'Número de usuarios con rol....';
 $string['searchtext'] = 'Búsqueda de texto';
 $string['semester'] = 'Semestre (Hebreo)';
+$string['sendemail'] = 'Enviar correo electrónico';
 $string['serieid'] = 'Columna de serie';
 $string['sessionlimittime'] = 'Límite entre clics (en minutos)';
 $string['sessionlimittime_help'] = 'El límite entre los clics define si dos clics son parte de la misma sesión o no';
@@ -413,6 +457,7 @@ $string['tablecellpadding'] = 'Justificado de tabla';
 $string['tablecellspacing'] = 'Espaciado de tabla';
 $string['tableclass'] = 'Clase de tabla';
 $string['tablewidth'] = 'Ancho de tabla';
+$string['taskruncronreports'] = 'Ejecutar los informes SQL programados diariamente';
 $string['template'] = 'Plantilla';
 $string['template_marks'] = 'Marcas en plantilla';
 $string['template_marks_help'] = '<p>Usted puede usar cualquiera de estas marcas de reemplazo:</p> <ul>
@@ -452,7 +497,8 @@ $string['usersincurrentcourse_summary'] = 'Usuario con el/los rol(es) selecciona
 $string['userstats'] = 'Estadisticas del usuario';
 $string['value'] = 'Valor';
 $string['value_fields'] = 'Campos de valor';
-$string['value_fields_help'] = 'Campos que deben representarse en el gráfico. Ctrl + clic (Cmd + clic en Mac) para seleccionar varios. Si selecciona un campo Etiqueta o un campo con valores no numéricos se ignorará';
+$string['value_fields_help'] = 'Campos que deben representarse en el gráfico. Ctrl+clic (Cmd+clic en Mac) para seleccionar varios.
+Si selecciona el campo Etiqueta o un campo con valores no numéricos, se ignorará';
 $string['viewreport'] = 'Ver informe';
 $string['width'] = 'Anchura';
 $string['xandynotequal'] = 'Los ejes X e Y deben ser diferentes';

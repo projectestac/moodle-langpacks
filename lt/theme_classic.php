@@ -33,7 +33,7 @@ $string['pluginname'] = 'Klasikinė';
 $string['preset'] = 'Temos išankstinių nustatymų rinkinys';
 $string['preset_desc'] = 'Pasirinkti išankstinių nustatymų rinkinį, norėdami iš esmės pakeisti temos išvaizdą.';
 $string['presetfiles'] = 'Papildomi temos išankstinių nustatymų rinkinio failai';
-$string['presetfiles_desc'] = 'Išankstinių nustatymų rinkinio failai gali būti naudojami dramatiškai pakeisti temos išvaizdą. Norėdami gauti informacijos apie išankstinių nustatymų rinkinio failo kūrimą ir bendrinimą, žr. <a href="https://docs.moodle.org/dev/Boost_Presets">Boost išankstinių nustatymų rinkinys</a> ir žr. <a href="https://moodle.net/search?q=boost+presets">Išankstinių nustatymų rinkinių saugykla</a>, kuriuos bendrino kiti.';
+$string['presetfiles_desc'] = 'Išankstinių nustatymų rinkinio failai gali būti naudojami dramatiškai pakeisti temos išvaizdą. Norėdami gauti informacijos apie išankstinių nustatymų rinkinio failo kūrimą ir bendrinimą, žr. <a href="https://docs.moodle.org/dev/Boost_Presets">Boost išankstinių nustatymų rinkinys</a> ir žr. <a href="https://archive.moodle.net/boost">Išankstinių nustatymų rinkinių saugykla</a>, kuriuos bendrino kiti.';
 $string['privacy:metadata'] = 'Klasikinė tema nesaugo jokių asmeninių duomenų.';
 $string['region-side-post'] = 'Dešinė';
 $string['region-side-pre'] = 'Kairė';

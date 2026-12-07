@@ -132,4 +132,4 @@ $string['thisdirection'] = 'ltr';
 $string['thisdirectionvertical'] = 'снизу вверх';
 $string['thislanguage'] = 'Русский';
 $string['thislanguageint'] = 'Russian';
-$string['thousandssep'] = '&nbsp;';
+$string['thousandssep'] = ' ';

@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['csv:view'] = 'Importar cualificacións dende CSV';
 $string['pluginname'] = 'ficheiro CSV';
-$string['privacy:metadata'] = 'O engadido de Importar cualificacións dende CSV non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de Importar cualificacións dende CSV non almacena ningún dato persoal.';

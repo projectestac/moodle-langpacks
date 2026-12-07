@@ -822,7 +822,6 @@ $string['presetbutton'] = 'Definir as predefinições no Boost';
 $string['presetheading'] = 'Predefinições de tema';
 $string['presetheading_desc'] = 'As predefinições do tema podem ser utilizadas para alterar drasticamente a aparência do tema. O Boost Union não reimplementa a configuração das predefinições do tema. Se pretender utilizar predefinições do tema, defina-os diretamente no Boost. O Boost Union herdará e utilizará a predefinição configurada.';
 $string['primarynavigationheading'] = 'Navegação primária';
-$string['privacy:metadata'] = 'O tema Boost Union não armazena quaisquer dados pessoais de nenhum utilizador.';
 $string['region-content-lower'] = 'Conteúdo (inferior)';
 $string['region-content-upper'] = 'Conteúdo (superior)';
 $string['region-footer-center'] = 'Rodapé (centro)';

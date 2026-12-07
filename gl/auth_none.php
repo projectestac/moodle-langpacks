@@ -25,9 +25,10 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['auth_nonedescription'] = 'Os usuarios poden rexistrarse e crear contas válidas inmediatamente, sen autenticación contra un servidor externo e sen confirmación por correo. Vaia con tino ao empregar esta opción; pense nos problemas de seguridade e de administración que pode ocasionar.';
-$string['checknoauthdetails'] = '<p>O engadido <em>Sen autenticación</em> non está pensado para sitios en produción. Desactíveo a non ser que este sexa un sitio de probas de desenvolvemento.</p>';
-$string['checknoautherror'] = 'Non é posíbel utilizar o engadido «Sen autenticación» en sitios en produción.';
-$string['checknoauthok'] = 'O engadido «Sen autenticación» está desactivado.';
+$string['auth_nonedescription'] = 'Os usuarios poden rexistrarse e crear contas válidas inmediatamente, sen autenticación contra un servidor externo e sen confirmación por correo. Teña coidado ao usar esta opción: pense nos problemas de seguranza e de administración que pode causar.';
+$string['checknoauth'] = 'Sen autenticación';
+$string['checknoauthdetails'] = '<p>O complemento <em>Sen autenticación</em> non está pensado para sitios en produción. Desactíveo a non ser que este sexa un sitio de probas de desenvolvemento.</p>';
+$string['checknoautherror'] = 'Non é posíbel utilizar o complemento «Sen autenticación» en sitios en produción.';
+$string['checknoauthok'] = 'O complemento «Sen autenticación» está desactivado.';
 $string['pluginname'] = 'Sen autenticación';
-$string['privacy:metadata'] = 'O engadido de sen autenticación non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de sen autenticación non almacena ningún dato persoal.';

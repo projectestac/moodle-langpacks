@@ -25,17 +25,18 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['automaticenddate'] = 'Calcule a data de remate a partires do número de seccións';
-$string['automaticenddate_help'] = 'Se está activado, a data de remate do curso calcúlase automaticamente a partires do número de seccións e da data de inicio do curso.';
-$string['currentsection'] = 'Esta semana';
-$string['hidefromothers'] = 'Agochar a semana';
+$string['addsection'] = 'Engadir semana';
+$string['automaticenddate'] = 'Calcular a data de remate a partir do número de seccións';
+$string['automaticenddate_help'] = 'Se está activado, a data de remate do curso calcularase automaticamente a partir do número de seccións e da data de inicio do curso.';
+$string['currentsection'] = 'Semana actual';
+$string['hidefromothers'] = 'Agochar';
 $string['indentation'] = 'Permitir o sangrado na páxina do curso';
-$string['indentation_help'] = 'Permitir que o profesorado, e outros usuarios con capacidade de xestión de actividades, sangrar elementos na páxina do curso.';
+$string['indentation_help'] = 'Permitir que o profesorado e outros usuarios co permiso para xestionar actividades sangren elementos na páxina do curso.';
 $string['page-course-view-weeks'] = 'Calquera páxina principal dun curso en formato de seccións semanais';
 $string['page-course-view-weeks-x'] = 'Calquera páxina dun curso en formato de seccións semanais';
-$string['plugin_description'] = 'O curso divídese en apartados correspondentes a cada semana, a partir da data de inicio do curso.';
+$string['plugin_description'] = 'O curso divídese en seccións correspondentes a cada semana, a partir da data de inicio do curso.';
 $string['pluginname'] = 'Seccións semanais';
 $string['privacy:metadata'] = 'O complemento de formato de seccións semanais non almacena ningún dato persoal.';
 $string['section0name'] = 'Xeral';
-$string['sectionname'] = 'semana';
-$string['showfromothers'] = 'Amosar a semana';
+$string['sectionname'] = 'Semana';
+$string['showfromothers'] = 'Amosar';

@@ -61,7 +61,7 @@ $string['formerror_droprequired'] = 'Šiam klausimui turite nustatyti bent vien�
 $string['formerror_nobgimage'] = 'Jūs turite pasirinkti paveiksliuką, kuri naudosite kaip foną "vilkti ir palikti" plotui.';
 $string['formerror_noitemselected'] = 'Jūs nurodėte metimo zoną, bet nepasirinkote žymės, kuri turi būti perkelta į zoną.';
 $string['formerror_nosemicolons'] = 'Jūsų koordinačių eilutėje nėra kabliataškių. Jūsų koordinatės {$a->shape} turėtų būti išreikštos kaip - {$a->coordsstring}.';
-$string['formerror_onlysometagsallowed'] = 'Tik „{$a}“ žymės leidžiamos vertintojo žymoje.';
+$string['formerror_onlysometagsallowed'] = 'Žymės užraše leidžiamos tik „{$a}“ HTML žymės.';
 $string['formerror_onlyusewholepositivenumbers'] = 'Prašome naudoti tik sveikus teigiamus skaičius apibrėžti x, y koordinatėms ir/ar formos pločiui ir aukščiui. Jūsų koordinatės {$a->shape} turėtų būti išreikštos kaip - {$a->coordsstring}.';
 $string['formerror_polygonmusthaveatleastthreepoints'] = 'Daugiakampiui Jūs turite nurodyti bent 3 taškus. Jūsų koordinatės {$a->shape} turėtų būti išreikštos kaip - {$a->coordsstring}.';
 $string['formerror_repeatedpoint'] = 'Jūs įvedėte tas pačias koordinates du kartus. Kiekvienas taškas turi būti unikalus. Jūsų koordinatės {$a->shape} turėtų būti išreikštos kaip - {$a->coordsstring}.';
@@ -77,18 +77,18 @@ $string['nolabel'] = 'Nėra žymės teksto';
 $string['noofdrags'] = 'Skaičius';
 $string['pleasedragatleastonemarker'] = 'Jūsų atsakymas yra nebaigtas; Jūs turite padėti bent vieną žymę ant paveiksliuko.';
 $string['pluginname'] = 'Vilkti ir palikti žymes';
-$string['pluginname_help'] = '"Vilkti ir palikti žymes" reikalauja respondentų imti teksto žymes ir mesti jas ant numatytos metimo zonos, ant fono paveiksliuko.';
+$string['pluginname_help'] = '„Vilkti ir palikti žymes“ reikalauja respondentų imti teksto žymes ir mesti jas ant numatytos metimo zonos, ant fono paveiksliuko.';
 $string['pluginname_link'] = 'question/type/ddmarker';
 $string['pluginnameadding'] = 'Pridedamas vilkti ir palikti žymes';
 $string['pluginnameediting'] = 'Redaguojamas vilkti ir palikti žymes';
 $string['pluginnamesummary'] = 'Žymės yra velkamos ir paliekamos ant fono paveiksliuko.
 
-Pastaba: šio tipo klausimai nepasiekiami žmonėms, turintiems regos negalią.';
+Pastaba: šio tipo klausimai neprieinami žmonėms, turintiems regos negalią.';
 $string['previewareaheader'] = 'Peržiūra';
 $string['previewareamessage'] = 'Pasirinkite fono paveiksliuko failą, įveskite tekstą žymėms ir apibrėžkite metimo zonas ant fono paveiksliuko, kur jos turėtų būti velkamos.';
 $string['privacy:metadata'] = 'Vilkti ir palikti žymes klausimo tipo papildinys leidžia klausimų autoriams nustatyti numatytąsias parinktis kaip naudotojo nuostatas.';
 $string['privacy:preference:defaultmark'] = 'Numatytasis tam tikro klausimo įvertinimas.';
-$string['privacy:preference:penalty'] = 'Bauda už kiekvieną neteisingą bandymą, kai klausimai vykdomi naudojant "Interaktyvus su keliais bandymais" arba "Prisitaikantis režimas".';
+$string['privacy:preference:penalty'] = 'Nuobauda už kiekvieną neteisingą bandymą, kai klausimai vykdomi naudojant elgseną „Sąveikaujantis su keliais bandymais“ arba „Adaptuotas režimas“.';
 $string['privacy:preference:shuffleanswers'] = 'Ar atsakymai turi būti automatiškai maišomi.';
 $string['refresh'] = 'Atnaujinti peržiūrą';
 $string['shape'] = 'Forma';

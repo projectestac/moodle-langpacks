@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Pažymėti klausimą';
-$string['privacy:metadata'] = 'Žymos klausimo klausimų banko papildinys nesaugo jokių asmens duomenų.';
+$string['privacy:metadata'] = 'Žymės klausimo klausimų banko papildinys nesaugo jokių asmens duomenų.';

@@ -29,50 +29,41 @@ $string['accountexists'] = 'Xa existe un usuario neste sitio con este nome de us
 $string['alreadylinked'] = 'Esta conta externa xa está ligada a unha conta neste sitio';
 $string['auth_oauth2description'] = 'Autenticación baseada en estándares OAuth 2';
 $string['auth_oauth2settings'] = 'Axustes de autenticación OAuth 2.';
-$string['confirmaccountemail'] = 'Ola, {$a->fullname},
+$string['confirmaccountemail'] = 'Ola, {$a->firstname}:
 
-Alguén solicitou unha nova conta en «{$a->sitename}»
-co seu enderezo de correo electrónico.
+Solicitouse unha conta nova en «{$a->sitename}» co seu enderezo de correo.
 
-Para confirmar a súa nova conta visite este enderezo web:
+Para confirmar a súa conta nova, prema na seguinte ligazón:
 
-{$a->link}
+<a href="{$a->link}">Confirmar a súa conta</a>
 
-Na maioría de programas de correo electrónico esta
-ligazón debería aparecer en azul, para poder premer nela.
-Se non funciona, cópiea e péguea na barra de enderezos
-do seu navegador.
 
-Se precisa axuda, contacte co administrador do sitio,
+Se precisa axuda, póñase en contacto co administrador do sitio.
 {$a->admin}
 
-Se non foi vostede quen fixo a solicitude, alguén podería estar tentando comprometer a súa conta.
-Póñase en contacto inmediatamente co administrador do sitio.';
+Se non foi vostede, pode que alguén estea intentando comprometer a súa conta.
+Póñase en contacto co administrador do sitio inmediatamente.';
 $string['confirmaccountemailsubject'] = 'Confirmación da conta: {$a}';
 $string['confirmationinvalid'] = 'A ligazón de confirmación non é válida ou caducou. Inicie o proceso de acceso para xerar un novo correo de confirmación.';
 $string['confirmationpending'] = 'Esta conta está pendente de confirmación por correo.';
-$string['confirmlinkedloginemail'] = 'Ola, {$a->fullname},
+$string['confirmlinkedloginemail'] = 'Ola, {$a->firstname}:
 
-Realizouse unha solicitude para relacionar o acceso de {$a->issuername}
+Solicitouse ligar o acceso de {$a->issuername}
 {$a->linkedemail} á súa conta en «{$a->sitename}»
-usando o seu enderezo de correo-e.
+co seu enderezo de correo.
 
-Para confirmar esta solicitude e relacionar estes accesos, diríxase a este enderezo web:
+Para confirmar esta solicitude e ligar estes accesos, prema na seguinte ligazón:
 
-{$a->link}
+<a href="{$a->link}">Ligar as súas contas</a>
 
-Na maioría de programas de correo electrónico esta
-ligazón debería aparecer en azul, para poder premer nela.
-Se non funciona, cópiea e péguea na barra de enderezos
-do seu navegador.
 
-Se precisa axuda, contacte co administrador do sitio,
+Se precisa axuda, póñase en contacto co administrador do sitio.
 {$a->admin}
 
-Se non foi vostede quen fixo a solicitude, alguén podería estar tentando comprometer a súa conta.
-Póñase en contacto inmediatamente co administrador do sitio.';
+Se non foi vostede, pode que alguén estea intentando comprometer a súa conta.
+Póñase en contacto co administrador do sitio inmediatamente.';
 $string['confirmlinkedloginemailsubject'] = 'Confirmación de acceso ligada: {$a}';
-$string['createaccountswarning'] = 'Este engadido de autenticación permite aos usuarios crear contas no seu sitio. Pode querer activar o axuste «authpreventaccountcreation» se usa este engadido.';
+$string['createaccountswarning'] = 'Este complemento de autenticación permite aos usuarios crear contas no seu sitio. Pode querer activar o axuste «authpreventaccountcreation» se usa este complemento.';
 $string['createnewlinkedlogin'] = 'Ligar unha nova conta ({$a})';
 $string['emailconfirmlink'] = 'Ligaras súas contas';
 $string['emailconfirmlinksent'] = '<p>Atopouse unha conta existente con este enderezo de correo mais aínda non está ligadaa.</p>
@@ -92,22 +83,25 @@ $string['emailpasswordchangeinfosubject'] = '{$a}: información sobre o cambio d
 $string['info'] = 'Conta externa';
 $string['issuer'] = 'Servizo OAuth 2';
 $string['issuernologin'] = 'O emisor non pode ser usado para acceder';
+$string['key'] = 'Chave';
 $string['linkedlogins'] = 'Accesos ligados';
 $string['linkedloginshelp'] = 'Axuda cos accesos ligados';
+$string['loggedin'] = 'O usuario autenticouse correctamente co provedor.';
 $string['loginerror_authenticationfailed'] = 'Fallou o proceso de autenticación.';
 $string['loginerror_cannotcreateaccounts'] = 'Non foi posíbel atopar unha conta co enderezo de correo.';
 $string['loginerror_invaliddomain'] = 'Non se permite o enderezo de correo neste sitio.';
 $string['loginerror_nouserinfo'] = 'Non se devolveu ningunha información do usuario. É probábel que o servizo OAuth 2 estea configurado incorrectamente.';
 $string['loginerror_userincomplete'] = 'A información do usuario devolta non contén un nome de usuario e enderezo de correo. É probábel que o servizo OAuth 2 estea configurado incorrectamente.';
+$string['noconfiguredidps'] = 'Non hai ningún provedor de OAuth2 configurado.';
 $string['noissuersavailable'] = 'Ningún dos servizos configurados de OAuth2 permítelle ligar as contas de acceso';
-$string['notenabled'] = 'O engadido de autenticación OAuth 2 non está activado';
+$string['notenabled'] = 'O complemento de autenticación OAuth 2 non está activado';
 $string['notloggedindebug'] = 'Fallou o intento de acceso. Razón: {$a}';
 $string['notwhileloggedinas'] = 'Os accesos ligados non se poden administrar ao acceder coma outro usuario.';
 $string['oauth2:managelinkedlogins'] = 'Administrar contas propias de acceso ligadas';
-$string['plugindescription'] = 'Este engadido de autenticación amosa unha lista dos provedores de identidade configurados na páxina de acceso. A selección dun provedor de identidade permite aos usuarios acceder coas súas credenciais dende un provedor OAuth 2.';
+$string['plugindescription'] = 'Este complemento de autenticación amosa unha lista dos provedores de identidade configurados na páxina de acceso. A selección dun provedor de identidade permite aos usuarios acceder coas súas credenciais dende un provedor OAuth 2.';
 $string['pluginname'] = 'OAuth 2';
 $string['privacy:metadata:auth_oauth2'] = 'Autenticación OAuth 2';
-$string['privacy:metadata:auth_oauth2:authsubsystem'] = 'Este engadido está conectado ao subsistema do autenticación.';
+$string['privacy:metadata:auth_oauth2:authsubsystem'] = 'Este complemento está conectado ao subsistema do autenticación.';
 $string['privacy:metadata:auth_oauth2:confirmtoken'] = 'O testemuño de confirmación.';
 $string['privacy:metadata:auth_oauth2:confirmtokenexpires'] = 'O testemuño de tempo cando caduca o testemuño de confirmación.';
 $string['privacy:metadata:auth_oauth2:email'] = 'O correo externo que se asigna a esta conta.';
@@ -118,3 +112,6 @@ $string['privacy:metadata:auth_oauth2:timemodified'] = 'A marca de tempo cando e
 $string['privacy:metadata:auth_oauth2:userid'] = 'O ID da conta de usuario ao que está ligado o acceso OAuth 2.';
 $string['privacy:metadata:auth_oauth2:usermodified'] = 'O ID do usuario que modificou esta conta.';
 $string['privacy:metadata:auth_oauth2:username'] = 'O nome de usuario externo que se asigna a esta conta.';
+$string['testidplogin'] = 'Probar o acceso con:';
+$string['userinfo'] = 'Datos do usuario do provedor:';
+$string['value'] = 'Valor';

@@ -28,4 +28,4 @@ defined('MOODLE_INTERNAL') || die();
 $string['edit_question_name_hint'] = 'Redaguoti klausimo pavadinimą';
 $string['edit_question_name_label'] = 'Nauja {$a->name} vertė';
 $string['pluginname'] = 'Peržiūrėti klausimo pavadinimą';
-$string['privacy:metadata'] = '"Klausimo pavadinimas" klausimų banko papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = '„Klausimo pavadinimas“ klausimų banko papildinys nesaugo jokių asmeninių duomenų.';

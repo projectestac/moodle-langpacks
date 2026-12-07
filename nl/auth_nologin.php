@@ -25,6 +25,6 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['auth_nologindescription'] = 'Hulpplugin die gebruikers verhindert aan te melden en die ook de e-mail naar die gebruiker stopt. Kan gebruikt worden om gebruikersaccounts te blokkeren';
+$string['auth_nologindescription'] = 'Hulpplugin die gebruikers verhindert aan te melden en die ook de e-mail naar die gebruiker stopt. Kan gebruikt worden om gebruikersaccounts te <em>blokkeren</em>.';
 $string['pluginname'] = 'Geen login';
 $string['privacy:metadata'] = 'De geen login authenticatie-plugin bewaart geen persoonlijke gegevens.';

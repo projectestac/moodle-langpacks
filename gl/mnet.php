@@ -38,6 +38,7 @@ $string['addtoacl'] = 'Engadir ao control de acceso';
 $string['allhosts'] = 'Todos os servidores';
 $string['allhosts_no_options'] = 'Non hai opcións dispoñíbeis cando se ven varios servidores';
 $string['allow'] = 'Permitir';
+$string['allowaccess'] = 'Permitir o acceso';
 $string['applicationtype'] = 'Tipo de aplicación';
 $string['authfail_nosessionexists'] = 'Erro na autorización: A sesión mnet non existe.';
 $string['authfail_sessiontimedout'] = 'Erro na autorización: A sesión mnet acabou.';
@@ -59,9 +60,10 @@ $string['deletedhosts'] = 'Srrvidores eliminados: {$a}';
 $string['deletehost'] = 'Eliminar servidor';
 $string['deletekeycheck'] = 'Está realmente certo de que desexa eliminar esta chave?';
 $string['deleteoutoftime'] = 'A súa xanela de 60 segundos para eliminar esta chave caducou. Comece de novo.';
-$string['deleteuserrecord'] = 'SSO ACL: eliminar rexistro do usuario «{$a}[0]» de {$a}[1].';
+$string['deleteuserrecord'] = 'ACL de SSO: eliminar o rexistro do usuario «{$a->user}» de {$a->host}.';
 $string['deletewrongkeyvalue'] = 'Ocorreu un erro. Se non estaba a tentar eliminar a chave SSL do seu servidor, é posíbel que fose suxeito dun ataque malicioso. Non se executou ningunha acción.';
 $string['deny'] = 'Denegar';
+$string['denyaccess'] = 'Denegar o acceso';
 $string['description'] = 'Descrición';
 $string['duplicate_usernames'] = 'Produciuse un erro ao crear un índice nas columnas «mnethostid» e »username» na súa táboa de usuarios.<br />Isto pode acontecer cando ten <a href="{$a}" target="_blank">nomes de usuarios duplicados na súa táboa de usuarios</a>.<br />A súa autorización aínda debería completarse correctamente. Prema na ligazón de arriba e logo aparecerá este problema nunha nova xanela en instrucións de arranxo. Vostede pode atendelo ao final da actualización.<br />';
 $string['enabled_for_all'] = '(Este servizo foi activado para todos os servidores).';
@@ -111,7 +113,7 @@ $string['installreflectionfunctionerror'] = 'Produciuse un erro de codificación
 $string['invalidaccessparam'] = 'Parámetro de acceso non válido.';
 $string['invalidactionparam'] = 'Parámetro de acción non válido.';
 $string['invalidhost'] = 'Forneza un identificador de servidor válido';
-$string['invalidpubkey'] = 'A chave non é unha SSL válida.';
+$string['invalidpubkey'] = 'A chave non é unha chave SSL válida. ({$a})';
 $string['invalidurl'] = 'Parámetro URL non válido.';
 $string['ipaddress'] = 'Enderezo IP';
 $string['is_in_range'] = 'O enderezo IP  <code>{$a}</code>  constitúe un servidor de confianza válido.';
@@ -154,7 +156,7 @@ $string['noaddressforhost'] = 'Vaites, non foi posíbel resolver o nome da máqu
 $string['nocurl'] = 'A biblioteca PHP cURL non está instalada';
 $string['nolocaluser'] = 'Non existe ningún rexistro local para usuario remoto, e non é posíbel crealo xa esta máquina no crea usuarios automaticamente. Contacte co seu administrador.';
 $string['nomodifyacl'] = 'Non ten permiso para modificar a lista de control de acceso MNET.';
-$string['nonmatchingcert'] = 'O asunto do certificado <br /><em>{$a}[0]</em><br />non coincide co servidor de que procede:<br /><em>{$a}[1]</em>.';
+$string['nonmatchingcert'] = 'O asunto do certificado: <br /><em>{$a->subject}</em><br />non coincide co servidor do que procede:<br /><em>{$a->host}</em>.';
 $string['nopubkey'] = 'Houbo un problema durante o proceso de recuperación da chave pública.<br />Talvez o servidor non acepte a rede de Moodle ou a chave non sexa válida.';
 $string['nosite'] = 'Non foi posíbel atopar curso a nivel do sitio';
 $string['nosuchfile'] = 'O ficheiro/función {$a} non existe.';
@@ -217,16 +219,16 @@ $string['servicesavailableonhost'] = 'Servizos dispoñíbeis en {$a}';
 $string['serviceswepublish'] = 'Servizos que publicamos para {$a}.';
 $string['serviceswesubscribeto'] = 'Servizos en {$a} aos que nos subscribimos.';
 $string['settings'] = 'Axustes';
-$string['showlocal'] = 'Mostrar usuarios locais';
-$string['showremote'] = 'Mostrar usuarios remotos';
-$string['ssl_acl_allow'] = 'SSO ACL: Permitir usuario {$a}[0] de {$a}[1]';
-$string['ssl_acl_deny'] = 'SSO ACL: Denegar usuario {$a}[0] de {$a}[1]';
+$string['showlocal'] = 'Amosar os usuarios locais';
+$string['showremote'] = 'Amosar os usuarios remotos';
+$string['ssl_acl_allow'] = 'ACL de SSO: permitir o usuario «{$a->user}» de «{$a->host}»';
+$string['ssl_acl_deny'] = 'ACL de SSO: denegar o usuario «{$a->user}» de «{$a->host}»';
 $string['sslverification'] = 'Verificación SSL';
-$string['sslverification_help'] = 'Esta opción permítelle configurar o nivel de seguridade ao conectarse a un par usando HTTPS.
+$string['sslverification_help'] = 'Esta opción permítelle configurar o nivel de seguranza ao conectarse a un par mediante HTTPS.
 
-* Ningún: sen nivel de seguridade
+* Ningún: sen ningún nivel de seguranza
 * Verificar só o servidor: valida o dominio do certificado SSL
-* Verificar o servidor e o par (recomendado): valida o dominio e o emisor do certificado SSL.';
+* Verificar o servidor e o par (recomendado): valida o dominio e o emisor do certificado SSL';
 $string['ssoaccesscontrol'] = 'Control de acceso SSO';
 $string['ssoacldescr'] = 'Use esta páxina para garantir/denegar o acceso a determinados usuarios de servidores remotos de rede Moodle. Isto é funcional cando se ofrecen servizos SSO a usuarios remotos. Para controlar a capacidade dos seus usuarios <em>locais</em> para se moveren a outros servidores de rede Moodle, use o sistema de papeis para lles garantir a funcionalidade <em>mnetcanroam</em>.';
 $string['ssoaclneeds'] = 'Para que esta opción funcione, a rede de Moodle ten que estar activa, así como o seu complemento de autenticación activado.';

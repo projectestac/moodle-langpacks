@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['authpluginnotfound'] = 'No se ha encontrado el plugin de identificación {$a}.';
+$string['authpluginnotfound'] = 'No se ha encontrado la extensión de autenticación {$a}.';
 $string['blocknotexist'] = 'El bloque {$a} no existe';
 $string['cannotbenull'] = '{$a} no puede ser null';
 $string['cannotdowngrade'] = 'No se puede pasar {$a->plugin} de {$a->oldversion} a {$a->newversion}.';

@@ -30,4 +30,4 @@ $string['dimensioncommentfor'] = 'Comentario para {$a}';
 $string['dimensiondescription'] = 'Descrición';
 $string['dimensionnumber'] = 'Aspecto {$a}';
 $string['pluginname'] = 'Comentarios';
-$string['privacy:metadata'] = 'O engadido de Cualificación de comentarios só almacena os detalles do formulario de avaliación. O propio módulo de Obradoiro almacena os datos persoais auténticos do cumprimento do formulario e están anexados ás avaliacións exportadas.';
+$string['privacy:metadata'] = 'O complemento de Cualificación de comentarios só almacena os detalles do formulario de avaliación. O propio módulo de Obradoiro almacena os datos persoais auténticos do cumprimento do formulario e están anexados ás avaliacións exportadas.';

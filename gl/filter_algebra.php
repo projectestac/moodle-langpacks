@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['algebraicexpression'] = 'Expresión alxébrica';
 $string['filtername'] = 'Notación alxébrica';
-$string['privacy:metadata'] = 'O engadido de notación alxébrica non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de notación alxébrica non almacena ningún dato persoal.';

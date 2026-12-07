@@ -28,6 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['author'] = 'Autor';
 $string['choosecontext'] = 'Escolla curso ou categoría…';
 $string['contentbank'] = 'Banco de contidos';
+$string['contentbankcustomfields'] = 'Campos personalizados do banco de contido';
 $string['contentbankpreferences'] = 'Preferencias do banco de contidos';
 $string['contentcopied'] = 'Contido copiado.';
 $string['contentcreated'] = 'Contido creado.';
@@ -50,6 +51,7 @@ $string['deletecontentconfirm'] = 'Confirma que quere eliminar o contido <em>«{
 $string['deletecontentconfirmlinked'] = 'O contido só se eliminará do banco de contidos. Calquera lugar que actualmente teña ligazón con el actualizarase automaticamente para usar unha copia do contido.';
 $string['displaydetails'] = 'Amosar o banco de contido con detalles do ficheiro';
 $string['displayicons'] = 'Amosar banco de contido con iconas';
+$string['displayunlisted'] = 'Amosar o contido non listado';
 $string['emptynamenotallowed'] = 'Non se permite o nome baleiro';
 $string['errordeletingcontentfromcategory'] = 'Produciuse un erro ao eliminar contido da categoría {$a}.';
 $string['errornofile'] = 'Necesítase un ficheiro compatíbel para crear contido.';

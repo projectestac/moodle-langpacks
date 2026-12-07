@@ -29,5 +29,5 @@ $string['numberdiscussions'] = 'Número de debates';
 $string['numberdiscussions_help'] = 'Estes axustes especifican cantos debates deberían amosarse.';
 $string['plugin_description'] = 'O curso céntrase nun foro principal na páxina do curso. Pódense engadir actividades e recursos adicionais mediante o bloque Actividades sociais.';
 $string['pluginname'] = 'Social';
-$string['privacy:metadata'] = 'O engadido de formato social non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato social non almacena ningún dato persoal.';
 $string['sectionname'] = 'sección';

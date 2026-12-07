@@ -28,7 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['configplugin'] = 'Įkėlimo papildinio konfigūracija';
 $string['pluginname'] = 'Įkelti failą';
 $string['pluginname_help'] = 'Įkelti failą į „Moodle“';
-$string['privacy:metadata'] = 'Papildinys "Įkelti failų saugyklą" nesaugo ir neperduoda jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys „Įkelti failų saugyklą“ nesaugo ir neperduoda jokių asmeninių duomenų.';
 $string['upload:view'] = 'Naudoti įkėlimą failų parinkiklyje';
 $string['upload_error_cant_write'] = 'Nepavyko įrašyti į diską';
 $string['upload_error_extension'] = 'PHP plėtinys sustabdė failo įkėlimą.';

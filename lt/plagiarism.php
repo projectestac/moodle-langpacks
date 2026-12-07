@@ -26,10 +26,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['availableplugins'] = 'Galimi papildiniai';
-$string['configenableplagiarism'] = 'Jis leidžia administratoriams konfigūruoti plagijavimo papildinius (jei tokių įdiegta)';
+$string['configenableplagiarism'] = 'Leidžia administratoriams konfigūruoti plagiato papildinius (jei jie įdiegti)';
 $string['configplagiarismplugins'] = 'Pasirinkite plagijavimo papildinį, kurį norite konfigūruoti';
-$string['enableplagiarism'] = 'Leisti plagijavimo papildinius';
-$string['manageplagiarism'] = 'Tvarkyti plagijavimo papildinius';
+$string['enableplagiarism'] = 'Įjungti plagiato papildinius';
+$string['manageplagiarism'] = 'Tvarkyti plagiato papildinius';
 $string['nopluginsinstalled'] = 'Plagijavimo papildinių neįdiegta.';
 $string['plagiarism'] = 'Plagiatas';
 $string['privacy:metadata:plagiarism'] = 'Plagiato posistemis veikia kaip kanalas, perduodantis užklausas iš papildinių įvairiems plagiato papildiniams.';

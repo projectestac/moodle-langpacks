@@ -28,6 +28,6 @@ defined('MOODLE_INTERNAL') || die();
 $string['embedimages'] = 'Įdėti atvaizdą';
 $string['embedimages_desc'] = 'Pakeisti atvaizdžių URL su atvaizdžiu pasirinktame teksto formate.';
 $string['filtername'] = 'Konvertuoti URL į saitus';
-$string['privacy:metadata'] = 'Papildinys "Konvertuoti URL į nuorodas ir vaizdus" nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys „Konvertuoti URL į nuorodas ir vaizdus“ nesaugo jokių asmeninių duomenų.';
 $string['settingformats'] = 'Taikyti formatams';
 $string['settingformats_desc'] = 'Filtras bus taikomas tik jei buvo įterptas pradinis tekstas vienu iš pasirinktų formatų.';

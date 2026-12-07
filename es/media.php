@@ -33,9 +33,9 @@ $string['defaultwidthdesc'] = 'La anchura del reproductor de medios si no está 
 $string['extensions'] = 'Extensiones: {$a}';
 $string['managemediaplayers'] = 'Gestionar reproductores de medios';
 $string['mediaformats'] = 'Reproductores disponibles';
-$string['mediaformats_desc'] = 'Cuando se habilitan reproductores en estas configuraciones, los archivos pueden incrustarse empleando el plugin de filtro multimedia (si está habilitado) o mediante un recurso de Archivo o URL. Cuando no están habilitados, estos formatos no son incrustables y los usuarios pueden descargarlos manualmente o seguir los enlaces hacia estos recursos.
+$string['mediaformats_desc'] = 'Cuando los reproductores están habilitados, los archivos multimedia se pueden incrustar utilizando el filtro de extensiones multimedia (si está habilitado) o mediante un recurso de archivo o URL. Cuando no están habilitados, estos formatos no se incrustan y los usuarios pueden descargarlos o seguir los enlaces a estos recursos.
 
-Cuando dos reproductores soportan el mismo formato, el habilitar ambos aumenta la compatibilidad entre diferentes dispositivos como teléfonos móviles. Es posible aumentar aún más la compatibilidad al proporcionar archivos múltiples en diferentes formatos para cada clip de audio  o video.';
+Cuando dos reproductores admiten el mismo formato, habilitar ambos aumenta la compatibilidad entre diferentes dispositivos, como los teléfonos móviles. Es posible aumentar aún más la compatibilidad proporcionando varios archivos en diferentes formatos para un mismo clip de audio o vídeo.';
 $string['privacy:metadata'] = 'La incrustación de medios no almacena ningún dato personal.';
 $string['supports'] = 'Soporta';
 $string['videoextensions'] = 'Video: {$a}';

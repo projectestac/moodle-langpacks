@@ -46,11 +46,9 @@ $string['aggregatemin'] = 'Calificación más baja';
 $string['aggregatemode'] = 'Moda de calificaciones';
 $string['aggregatenotonlygraded'] = 'Incluye calificaciones vacías';
 $string['aggregateonlygraded'] = 'Excluir calificaciones vacías';
-$string['aggregateonlygraded_help'] = 'Una calificación vacía o faltante es la que no está presente en el libro de calificación. Puede ser de una tarea que todavía no se entregado, o de un examen que no se ha hecho o que no se hizo en su fecha.
+$string['aggregateonlygraded_help'] = 'Una calificación vacía es una calificación que falta en el libro de calificaciones. Puede corresponder a la entrega de una tarea que aún no se ha calificado, a un cuestionario que todavía no se ha intentado, etc.
 
-Esta configuración determina si las calificaciones vacías (faltantes) NO serán incluidas en la agregación o si serán contadas como calificaciones mínimas, por ejemplo 0 para una tarea con puntaje entre 0 y 100.
-
-Nota del traductor: Dependiento de este ajuste, los cálculos de media, mediana y moda podrían no toman en cuenta las calificaciones faltantes, por lo que si existieran alumnos que faltan a algunos/varios/muchos exámenes sin justificación válida, la suma de calificaciones puede ser una mejor forma (pero más estricta) de evaluar su desempeño real (y la calificación que merecen) que media, mediana o moda donde exámenes no hechos no afectaron la calificación. Por favor corra pruebas con datos reales en su servidor antes de extender alguna estrategia de calificación a su institución...';
+Este ajuste determina si las calificaciones vacías no se incluyen en el cálculo total o si se cuentan como calificaciones mínimas; por ejemplo, 0 para una tarea calificada entre 0 y 100.';
 $string['aggregateoutcomes'] = 'Incluir resultados en cálculo total';
 $string['aggregateoutcomes_help'] = '<p>La inclusión de resultados en la agregación puede no conducir a la calificación global deseada, de modo que usted tiene la opción de incluirlos o desecharlos.</p>';
 $string['aggregatesonly'] = 'Mostrar sólo totales';

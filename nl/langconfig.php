@@ -196,4 +196,4 @@ $string['thisdirection'] = 'ltr';
 $string['thisdirectionvertical'] = 'btt';
 $string['thislanguage'] = 'Nederlands';
 $string['thislanguageint'] = 'Dutch';
-$string['thousandssep'] = '&nbsp;';
+$string['thousandssep'] = ' ';

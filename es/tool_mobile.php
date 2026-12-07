@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['adodbdebugwarning'] = 'Depuración ADOdb está habilitada. Debería de ser deshabilitada en la configuración del plugin de inscripción por base de datos externa o autenticación de base de datos externa.';
+$string['adodbdebugwarning'] = 'La depuración ADOdb está habilitada. Debería deshabilitarse en los ajustes de la extensión de autenticación por base de datos externa o de matriculación por base de datos externa.';
 $string['androidappid'] = 'Identificador único de aplicación de Android';
 $string['androidappid_desc'] = 'Esta configuración puede dejarse como predeterminada a menos que tenga una aplicación de Android personalizada.';
 $string['apppolicy'] = 'URL de la política de la aplicación';

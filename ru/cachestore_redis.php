@@ -71,10 +71,10 @@ $string['task_ttl'] = 'Освободить память, используему
 $string['test_clustermode'] = 'Режим кластера';
 $string['test_clustermode_desc'] = 'Включить тестирование режима кластера Redis.';
 $string['test_password'] = 'Пароль сервера';
-$string['test_password_desc'] = 'Пароль сервера тестирования Redis.';
+$string['test_password_desc'] = 'Пароль тестового сервера Redis.';
 $string['test_serializer'] = 'Сериализатор';
 $string['test_serializer_desc'] = 'Сериализатор для тестирования.';
-$string['test_server'] = 'Сервер тестирования';
+$string['test_server'] = 'Тестовый сервер';
 $string['test_server_desc'] = 'Сервер Redis для тестирования.
 
 Некоторые примеры значений:
@@ -90,7 +90,7 @@ $string['test_server_desc'] = 'Сервер Redis для тестировани�
    172.23.0.12<br>
    172.23.0.13<br>
 
-Для получения дополнительной информации см. разделы <a href="https://redis.io/docs/reference/clients/#accepting-client-connections" target="_new">Принятие клиентских подключений</a> и <a href="https://". redis.io/resources/clients/#php" target="_new">PHP-клиенты Redis</a>.';
+Для получения дополнительной информации см. разделы <a href="https://redis.io/docs/reference/clients/#accepting-client-connections" target="_new">Принятие клиентских подключений</a> и <a href="https://redis.io/resources/clients/#php">PHP-клиенты Redis</a>.';
 $string['test_ttl'] = 'Тестирование TTL';
 $string['test_ttl_desc'] = 'Запустить тест производительности с использованием кэша, для которого требуется TTL (более медленные наборы).';
 $string['usecompressor'] = 'Использовать сжатие';

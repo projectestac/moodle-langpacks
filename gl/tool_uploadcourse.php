@@ -35,7 +35,7 @@ $string['cachedef_helper'] = 'Axudante de almacenamento na memoria caché';
 $string['cannotdeletecoursenotexist'] = 'Non é posíbel eliminar un curso que non existe';
 $string['cannotforcelang'] = 'Non hai permiso para forzar o idioma para este curso';
 $string['cannotgenerateshortnameupdatemode'] = 'Non é posíbel xerar un nome abreviado cando están permitidas as actualizacións';
-$string['cannotreadbackupfile'] = 'Non é posíbel ler o ficheiro de copia de seguridade';
+$string['cannotreadbackupfile'] = 'Non é posíbel ler o ficheiro da copia de seguranza';
 $string['cannotrenamecoursenotexist'] = 'Non é posíbel renomear un curso que non existe';
 $string['cannotrenameidnumberconflict'] = 'Non é posíbel renomear o curso, hai conflito co número ID dun curso que xa existe';
 $string['cannotrenameshortnamealreadyinuse'] = 'Non é posíbel renomear o curso, o nome abreviado xa existe';
@@ -66,10 +66,12 @@ $string['courseshortnamegenerated'] = 'Xerado no nome abreviado de curso: {$a}';
 $string['courseshortnameincremented'] = 'Nome abreviado de curso incrementado {$a->from} -> {$a->to}';
 $string['coursestotal'] = 'Total de cursos: {$a}';
 $string['coursesupdated'] = 'Cursos actualizados: {$a}';
-$string['coursetemplatename'] = 'Restaurar dende este curso após envialo';
+$string['coursetemplatename'] = 'Restaurar dende este curso despois de cargalo';
 $string['coursetemplatename_help'] = 'Escriba un nome abreviado de curso para usar como modelo para a creación de todos os cursos.';
 $string['coursetorestorefromdoesnotexist'] = 'Non existe o curso a partires do que restaurar';
 $string['courseupdated'] = 'Curso actualizado';
+$string['courseuploadnotallowed'] = 'Non ten permiso para cargar cursos na categoría: {$a}';
+$string['courseuploadupdatenotallowed'] = 'Existe un curso con este nome curto, pero non ten permiso para usar a función de carga de cursos para actualizalo.';
 $string['createall'] = 'Crear todos, incrementar o nome abreviado se for necesario';
 $string['createnew'] = 'Soamente crear cursos novos, omitir os existentes';
 $string['createorupdate'] = 'Crear cursos novos, ou actualizar os existentes';
@@ -77,9 +79,16 @@ $string['csvdelimiter'] = 'Delimitador CSV';
 $string['csvdelimiter_help'] = 'Delimitador CSV do ficheiro CSV.';
 $string['csvfileerror'] = 'Algo está mal no formato do ficheiro CSV. Revise que coincidan o número de cabeceiras e o número de columnas, e que o delimitador e a codificación do ficheiro sexan correctas: {$a}';
 $string['csvline'] = 'Liña';
+$string['customfieldinvalid'] = 'O campo personalizado «{$a}» está baleiro ou contén datos non válidos';
 $string['defaultvalues'] = 'Valores predeterminados do curso';
+$string['defaultvaluescustomfieldcategory'] = 'Valores predeterminados de «{$a}»';
+$string['downloadcontentnotallowed'] = 'Non se permite configurar a descarga do contido do curso';
 $string['encoding'] = 'Codificación';
 $string['encoding_help'] = 'Codificación para o ficheiro CSV.';
+$string['errorcannotcreateorupdateenrolment'] = 'Non é posíbel crear nin actualizar o método de matriculación «{$a}»';
+$string['errorcannotdeleteenrolment'] = 'Non é posíbel eliminar o método de matriculación «{$a}»';
+$string['errorcannotdisableenrolment'] = 'Non é posíbel desactivar o método de matriculación «{$a}»';
+$string['errorunsupportedmethod'] = 'O método de matriculación «{$a}» non se admite na carga por CSV';
 $string['errorwhiledeletingcourse'] = 'Produciuse un erro ao eliminar o curso';
 $string['errorwhilerestoringcourse'] = 'Produciuse un erro ao restaurar o curso';
 $string['generatedshortnamealreadyinuse'] = 'O nome abreviado xerado xa está a ser empregado';
@@ -87,9 +96,10 @@ $string['generatedshortnameinvalid'] = 'O nome abreviado xerado é incorrecto';
 $string['id'] = 'ID';
 $string['idnumberalreadyinuse'] = 'O número ID xa está a ser usado por un curso';
 $string['importoptions'] = 'Opcións de importación';
-$string['invalidbackupfile'] = 'O ficheiro de copia de seguridade non é válido';
+$string['invalidbackupfile'] = 'O ficheiro da copia de seguranza non é válido';
 $string['invalidcourseformat'] = 'Formato incorrecto de curso';
 $string['invalidcsvfile'] = 'Ficheiro CVS de entrada incorrecto';
+$string['invaliddownloadcontent'] = 'O valor da descarga do contido do curso non é válido';
 $string['invalidencoding'] = 'A codificación non é válida';
 $string['invalideupdatemode'] = 'O modo de actualización seleccionado non é válido';
 $string['invalidfullnametoolong'] = 'O campo nome completo está limitado a {$a} caracteres';
@@ -103,18 +113,18 @@ $string['missingshortnamenotemplate'] = 'Falta o nome abreviado e non foi estabe
 $string['mode'] = 'Modo de envío';
 $string['mode_help'] = 'Isto permítelle especificar se os cursos poden crearse e/ou actualizarse';
 $string['nochanges'] = 'Sen cambios';
-$string['pluginname'] = 'Curso enviado';
+$string['pluginname'] = 'Carga de cursos';
 $string['preview'] = 'Vista previa';
-$string['privacy:metadata'] = 'O engadido de Curso enviado non almacena ningún dato persoal.';
-$string['reset'] = 'Reiniciar o curso após envialo';
-$string['reset_help'] = 'Reiniciar ou non o curso após crealo/actualizalo.';
-$string['restoreafterimport'] = 'Restaurar após importar';
+$string['privacy:metadata'] = 'O complemento Carga de cursos non almacena ningún dato persoal.';
+$string['reset'] = 'Restabelecer o curso despois de cargalo';
+$string['reset_help'] = 'Reiniciar ou non o curso despois de crealo/actualizalo.';
+$string['restoreafterimport'] = 'Restaurar despois de importar';
 $string['result'] = 'Resultado';
 $string['rowpreviewnum'] = 'Vista previa das filas';
 $string['rowpreviewnum_help'] = 'Número de filas do ficheiro CSV que se verán na páxina seguinte. Esta opción é para limitar o tamaño da páxina seguinte.';
 $string['shortnametemplate'] = 'Modelo para xerar o nome abreviado';
 $string['shortnametemplate_help'] = 'O nome abreviado do curso é o amosado na navegación. Pode usar a sintaxe de modelo aquí (%f = fullname, %i = idnumber), ou escribir un valor inicial que é incrementado.';
-$string['templatefile'] = 'Restaurar dende este ficheiro após envialo';
+$string['templatefile'] = 'Restaurar dende este ficheiro despois de cargalo';
 $string['templatefile_help'] = 'Seleccionar un ficheiro para usalo como modelo para a creación de todos os cursos.';
 $string['unknownimportmode'] = 'Modo de importación descoñecido';
 $string['updatemissing'] = 'Encher os datos que faltan dende os datos CSV e os valores predeterminados';
@@ -124,12 +134,13 @@ $string['updatemodedoessettonothing'] = 'O modo de actualización non permite qu
 $string['updateonly'] = 'Actualizar só os cursos existentes';
 $string['updatewithdataonly'] = 'Actualizar soamente con datos CSV';
 $string['updatewithdataordefaults'] = 'Actualizar con datos CSV e con valores predeterminados';
-$string['uploadcourses'] = 'Enviar cursos';
-$string['uploadcourses_help'] = 'Pode enviar os cursos mediante dun ficheiro de texto. O formato debe ser o seguinte:
+$string['uploadcourse:use'] = 'Usar a ferramenta de carga de cursos';
+$string['uploadcourses'] = 'Cargar cursos';
+$string['uploadcourses_help'] = 'Os cursos pódense cargar mediante un ficheiro de texto. O formato do ficheiro debe ser o seguinte:
 
-* Cada liña contén só un rexistro.
-* Cada rexistro é unha serie de datos separados por comas (ou por calquera outro delimitador)
-* El primeiro rexistro contén unha lista de nomes de campo que definen o formato do resto do ficheiro
-* Os nomes de campo necesarios son nome abreviado, nome completo e categoría';
-$string['uploadcoursespreview'] = 'Vista previa do envío de cursos';
-$string['uploadcoursesresult'] = 'Resultado do envío de cursos';
+* Cada liña do ficheiro contén un rexistro
+* Cada rexistro é unha serie de datos separados polo separador seleccionado
+* O primeiro rexistro contén unha lista de nomes de campo que definen o formato do resto do ficheiro
+* Os nomes de campo obrigatorios son shortname, fullname e category';
+$string['uploadcoursespreview'] = 'Vista previa da carga de cursos';
+$string['uploadcoursesresult'] = 'Resultados da carga de cursos';

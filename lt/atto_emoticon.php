@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['insertemoticon'] = 'Įterpti emociją';
 $string['pluginname'] = 'Emocija';
-$string['privacy:metadata'] = 'Atto_emoticon papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys atto_emoticon nesaugo jokių asmeninių duomenų.';

@@ -37,6 +37,6 @@ $string['logoutdesc'] = '(Cerrar a sesión cando remate de usar Dropbox)';
 $string['notitle'] = 'sen-título';
 $string['oauth2redirecturi'] = 'URI de redirección OAuth 2';
 $string['pluginname'] = 'Dropbox';
-$string['privacy:metadata:repository_dropbox'] = 'O engadido de repositorio en Dropbox almacena as preferencias do usuario e transmite os datos do usuario de Moodle ao sistema remoto.';
+$string['privacy:metadata:repository_dropbox'] = 'O complemento de repositorio en Dropbox almacena as preferencias do usuario e transmite os datos do usuario de Moodle ao sistema remoto.';
 $string['privacy:metadata:repository_dropbox:query'] = 'A consulta de busca de texto de usuario do repositorio Dropbox.';
 $string['remember'] = 'Lémbreme';

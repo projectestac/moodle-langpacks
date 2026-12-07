@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['comments:addinstance'] = 'Voeg een nieuw commentaarblok toe';
-$string['comments:myaddinstance'] = 'Voeg een nieuw commentaarblok toe aan de Mijn startpagina';
-$string['pluginname'] = 'Commentaar';
+$string['comments:addinstance'] = 'Voeg een nieuw Opmerkingenblok toe';
+$string['comments:myaddinstance'] = 'Voeg een nieuw opmerkingenblok toe aan de Mijn startpagina';
+$string['pluginname'] = 'Opmerkingen';
 $string['privacy:metadata:core_comment'] = 'Bewaart toegevoegde opmerkingen';

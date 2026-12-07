@@ -26,8 +26,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['configplugin'] = 'Configuración do repositorio de ficheiros privados do usuario';
-$string['emptyfilelist'] = 'Non hai ficheiros que amosar.';
+$string['emptyfilelist'] = 'Non hai ficheiros que amosar';
 $string['pluginname'] = 'Ficheiros privados';
 $string['pluginname_help'] = 'Ficheiros na área privada do usuario';
-$string['privacy:metadata'] = 'O engadido de repositorio de ficheiros privados non almacena ou transmite datos persoais.';
+$string['privacy:metadata'] = 'O complemento de repositorio de ficheiros privados non garda nin transmite ningún dato persoal.';
 $string['user:view'] = 'Ver os ficheiros privados do usuario';

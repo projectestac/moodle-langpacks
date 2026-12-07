@@ -25,6 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['defaultdisplaymode'] = 'Modo de visualización predeterminado';
 $string['manageplugins'] = 'Xestionar restricións';
 $string['pluginname'] = 'Xestión de condicións de dispoñibilidade';
-$string['privacy:metadata'] = 'O engadido de Xestión de condicións de dispoñibilidade non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de Xestión de condicións de dispoñibilidade non almacena ningún dato persoal.';

@@ -78,7 +78,6 @@ $string['removemessages'] = 'Διαγραφή όλων των καταχωρήσ
 $string['saveallfeedback'] = 'Αποθήκευση όλων των ανατροφοδοτήσεών μου';
 $string['search:activity'] = 'Χρονικό - πληροφορίες δραστηριότητας';
 $string['search:entry'] = 'Χρονικό - καταχωρήσεις';
-$string['showoverview'] = 'Εμφάνιση επισκόπησης χρονικών στο Moodle μου';
 $string['showrecentactivity'] = 'Εμφάνιση πρόσφατης δραστηριότητας';
 $string['startoredit'] = 'Έναρξη ή επεξεργασία της καταχώρησής μου χρονικού';
 $string['viewallentries'] = 'Εμφάνιση {$a} καταχωρήσεων χρονικού';

@@ -270,7 +270,7 @@ $string['purpose_help'] = 'Het doel beschrijft de reden voor het verwerken van d
 $string['purposecreated'] = 'Doel aangemaakt';
 $string['purposedefault'] = 'Standaard doel';
 $string['purposedefault_help'] = 'Het standaard doel is het doel dat toegepast wordt op elke nieuwe instantie. Als overerven is ingeschakeld, dan zal het doel van een hogere context toegepast worden. Contexten zijn (van laag naar hoog): Blokken > Activiteitsmodules > Cursussen > Cursuscategorieën > Gebruikers > Site.';
-$string['purposeoverview'] = 'Een doel beschrijft het beoogde gebruik en bewaarbeleid voor opgeslagen gegevens. De basis voor het opslaan en bewaren van die gegevens wordt ook beschreven in het doel.';
+$string['purposeoverview'] = 'Een doel beschrijft het beoogde gebruik en bewaarbeleid voor opgeslagen gegevens. De basis voor het bewaren en behouden van die gegevens wordt ook beschreven in het doel.';
 $string['purposes'] = 'Doeleinden';
 $string['purposeslist'] = 'Lijst van gegevensdoeleinden';
 $string['purposeupdated'] = 'Doel bijgewerkt';
@@ -333,7 +333,7 @@ $string['selectdatarequests'] = 'Selecteer gegevensverzoeken.';
 $string['selectuserdatarequest'] = 'Selecteer het gegevensverzoek {$a->requesttype} van {$a->username}.';
 $string['send'] = 'Verstuur';
 $string['sensitivedatareasons'] = 'Reden voor het verwerken van gevoelige persoonlijke gegevens';
-$string['sensitivedatareasons_help'] = 'Selecteer één of meerdere redenen of doelen die het verwerken van gevoelige persoonlijke gegevens voor dit doel rechtvaardigen. Zie <a href="https://www.privacy-regulation.eu/nl/artikel-9-verwerking-van-bijzondere-categorieen-van-persoonsgegevens-EU-AVG.htm" target="_blank">AVG Art. 9.2</a';
+$string['sensitivedatareasons_help'] = 'Selecteer één of meerdere redenen of doelen die het verwerken van gevoelige persoonlijke gegevens voor dit doel rechtvaardigen. Zie <a href="https://www.privacy-regulation.eu/nl/artikel-9-verwerking-van-bijzondere-categorieen-van-persoonsgegevens-EU-AVG.htm" target="_blank">AVG Art. 9.2</a>';
 $string['setdefaults'] = 'Stel de standaardwaarden in';
 $string['showdataretentionsummary'] = 'Toon samenvatting gegevensretentie';
 $string['showdataretentionsummary_desc'] = 'Indien ingeschakeld wordt er een link naar de samenvatting van dataretentie getoond onderaan de pagina en op de pagina van het gebruikersprofiel.';

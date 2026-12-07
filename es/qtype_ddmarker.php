@@ -79,7 +79,7 @@ $string['nolabel'] = 'Sin texto de etiqueta';
 $string['noofdrags'] = 'Número';
 $string['pleasedragatleastonemarker'] = 'Su respuesta no es completa; debe situar al menos un marcador en la imagen.';
 $string['pluginname'] = 'Arrastrar y soltar marcadores';
-$string['pluginname_help'] = 'Arrastrar y soltar marcadores requiere que el usuario arrastre etiquetas de texto y las suelte dentro de zonas para soltar definidas sobre de una imagen de fondo.';
+$string['pluginname_help'] = 'Arrastrar y soltar marcadores requiere que el usuario arrastre etiquetas de texto y las suelte dentro de zonas para soltar definidas sobre una imagen de fondo.';
 $string['pluginname_link'] = 'question/type/ddmarker';
 $string['pluginnameadding'] = 'Añadiendo arrastrar y soltar marcadores';
 $string['pluginnameediting'] = 'Editando arrastrar y soltar marcadores';
@@ -88,7 +88,7 @@ $string['pluginnamesummary'] = 'Los marcadores se arrastran y sueltan sobre una 
 Nota: Este tipo de pregunta no es accesible para usuarios con problemas de visión.';
 $string['previewareaheader'] = 'Previsualizar';
 $string['previewareamessage'] = 'Elija un archivo de imagen de fondo, escriba etiquetas de texto para los marcadores y defina las zonas para soltar sobre la imagen de fondo en donde deberán arrastrarse.';
-$string['privacy:metadata'] = 'El plugin del tipo de pregunta arrastrar y soltar sobre texto permite a los autores de preguntas definir opciones por defecto como preferencias de usuario.';
+$string['privacy:metadata'] = 'La extensión de tipo de pregunta Arrastrar y soltar marcadores permite a los autores de preguntas establecer opciones por defecto como preferencias de usuario.';
 $string['privacy:preference:defaultmark'] = 'La puntuación por defecto para una pregunta dada.';
 $string['privacy:preference:penalty'] = 'La penalización para cada intento incorrecto cuando la pregunta se usa con los comportamientos \'Interactivo con varios intentos\' o \'Modo adaptativo\'.';
 $string['privacy:preference:shuffleanswers'] = 'Si las respuestas deben ser barajadas automáticamente.';

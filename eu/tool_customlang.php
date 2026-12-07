@@ -83,7 +83,7 @@ $string['notice_inexitentstring'] = 'Ez da {$a->component}/{$a->stringid} katea 
 $string['notice_missingcomponent'] = '{$a->component} osagaia falta da.';
 $string['notice_success'] = '{$a->component}/{$a->stringid} katea ondo eguneratu da.';
 $string['placeholder'] = 'Hitz-gakoak';
-$string['placeholder_help'] = 'Hitz-gakoak `{$a}` edo `{$a->zerbait}` moduko adierazpen bereziak dira. Katea erakusten denean balio batekin ordezkatzen dira.
+$string['placeholder_help'] = 'Hitz-gakoak `{$a}` edo `{$a->something}` moduko adierazpen bereziak dira. Katea erakusten denean balio batekin ordezkatzen dira.
 
 Garrantzitsua da gakoa jatorrizko katean dagoen modu zehatzean kopiatzea. Ez ezazu euskaratu edo aldatu bere norabidea.';
 $string['placeholderwarning'] = 'kateak hitz-gakoren bat dauka';

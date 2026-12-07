@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['actual'] = 'Real';
 $string['addpersistent'] = 'Add mandatory persistent fields';
-$string['aftertable'] = 'Após a táboa:';
+$string['aftertable'] = 'Despois da táboa:';
 $string['back'] = 'Volver';
 $string['backtomainview'] = 'Volver ao principal';
 $string['cannotuseidfield'] = 'Non é posíbel inserir o campo "id". É unha columna de numeración automática';
@@ -44,13 +44,13 @@ $string['checkforeignkeys'] = 'Comprobar as chaves externas';
 $string['checkindexes'] = 'Comprobar índices';
 $string['checkoraclesemantics'] = 'Revisar semántica';
 $string['completelogbelow'] = '(ver abaixo o rexistro completo da busca)';
-$string['confirmcheckbigints'] = 'This functionality will search for <a href="https://tracker.moodle.org/browse/MDL-11038">potential wrong integer fields</a> in your Moodle server, generating (but not executing!) automatically the needed SQL statements to have all the integers in your DB properly defined.
+$string['confirmcheckbigints'] = 'Esta función buscará <a href="https://tracker.moodle.org/browse/MDL-11038">posíbeis campos de enteiros incorrectos</a> no seu servidor Moodle e xerará automaticamente (pero non executará!) as instrucións SQL necesarias para que todos os enteiros da súa BD estean ben definidos.
 
-Once generated you can copy such statements and execute them safely with your favourite SQL interface (don\'t forget to backup your data before doing that).
+Unha vez xeradas, pode copiar esas instrucións e executalas con seguranza na súa interface SQL favorita (non esqueza facer antes unha copia de seguranza dos datos).
 
-It\'s highly recommended to be running the latest (+ version) available of your Moodle release before executing the search of wrong integers.
+É moi recomendábel ter instalada a última versión (+) dispoñíbel da súa versión de Moodle antes de buscar os enteiros incorrectos.
 
-This functionality doesn\'t perform any action against the DB (just reads from it), so can be safely executed at any moment.';
+Esta función non fai ningunha acción na BD (só le dela), así que se pode executar con seguranza en calquera momento.';
 $string['confirmcheckdefaults'] = 'Esta funcionalidade buscará valores predeterminados inconsistentes no seu servidor Moodle, xerando (non executando) as ordes SQL precisas para manter os valores predeterminados adecuadamente definidos.
 
 Unha vez xerados, pode copiar as ordes e executalas con seguridade na súa interface SQL favorita (non esqueza facer copias de seguridade dos seus datos antes de facer iso).
@@ -176,6 +176,13 @@ $string['persistentfieldsexist'] = 'The following fields already exist:';
 $string['pluginname'] = 'Editor XMLDB';
 $string['primarykeyonlyallownotnullfields'] = 'As chaves primarias non poden ser nulas';
 $string['privacy:metadata'] = 'The XMLDB editor plugin does not store any personal data.';
+$string['reconcile_files'] = 'Buscar ficheiros XMLDB que necesiten conciliación';
+$string['reconcile_files_intro'] = 'Esta función revisa o contido de todos os ficheiros XMLDB para verificar que coinciden co resultado de xeralos co editor XMLDB.
+
+Amosarase unha lista dos ficheiros que hai que conciliar (xerar de novo), e pódese usar o editor XMLDB para arranxalos.';
+$string['reconcile_files_no'] = 'Todos os ficheiros están ben. Non fai falta ningunha conciliación.';
+$string['reconcile_files_yes'] = 'Atopáronse ficheiros que conciliar:';
+$string['reconcilefiles'] = 'Conciliar os ficheiros XMLDB';
 $string['reserved'] = 'Reservadas';
 $string['reservedwords'] = 'Palabras reservadas';
 $string['revert'] = 'Reverter';
@@ -221,7 +228,7 @@ $string['yesmissingindexesfound'] = '<p>Na súa BD atopáronse algúns índices 
 <p>Unha vez feito isto, recoméndase que execute de novo esta utilidade para comprobar que non se atopan máis índices ausentes.</p>';
 $string['yeswrongdefaultsfound'] = '<p>Na súa BD atopáronse algúns valores predeterminados inconsistentes. Aquí pode ver os seus detalles, así como as ordes SQL para executar coa súa interface SQL favorita para arranxalos. Lémbrese de facer antes unha copia de seguridade</p>
 <p>Unha vez feito isto, recoméndase que execute de novo esta utilidade para comprobar que non se atopan máis valores predeterminados inconsistentes.</p>';
-$string['yeswrongintsfound'] = '<p>Some wrong integers have been found in your DB. Here are their details and the needed SQL statements to be executed with your favourite SQL interface to fix them. Remember to backup your data first!</p>
-<p>After fixing them, it is highly recommended to execute this utility again to check that no more wrong integers are found.</p>';
+$string['yeswrongintsfound'] = '<p>Atopáronse algúns enteiros incorrectos na súa BD. Aquí ten os seus detalles e as instrucións SQL que debe executar na súa interface SQL favorita para arranxalos. Lembre facer antes unha copia de seguranza dos datos!</p>
+<p>Despois de arranxalos, é moi recomendábel executar de novo esta utilidade para comprobar que xa non hai máis enteiros incorrectos.</p>';
 $string['yeswrongoraclesemanticsfound'] = '<p>Some Oracle columns using BYTE semantics have been found in your DB. Here are their details and the needed SQL statements to be executed with your favourite SQL interface to convert them all. Remember to backup your data first!</p>
 <p>After doing that, it\'s highly recommended to execute this utility again to check that no more wrong semantics are found.</p>';

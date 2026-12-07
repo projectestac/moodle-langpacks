@@ -26,5 +26,6 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['filtername'] = 'Contido multi-idioma';
+$string['forceoldsyntax'] = 'Forzar a sintaxe antiga';
 $string['forceoldsyntax_desc'] = 'Forzar a antiga sintaxe mulyi-idioma &lt;span&gt; sen a class="multilang" e &lt;lang&gt;';
-$string['privacy:metadata'] = 'O engadido de Contido multi-idioma non almacena ningunha información persoal.';
+$string['privacy:metadata'] = 'O complemento de Contido multi-idioma non almacena ningunha información persoal.';

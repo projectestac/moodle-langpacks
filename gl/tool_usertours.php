@@ -46,7 +46,7 @@ $string['content_heading'] = 'Contido';
 $string['content_help'] = 'O contido que describe o paso pode engadirse como texto simple, incluído en etiquetas multilingües (para o seu uso co filtro de contido multilingüe) se é necesario.';
 $string['content_type'] = 'Tipo de contido';
 $string['content_type_help'] = '* Manual: o contido introdúcese mediante un editor de texto
-* ID de cadea de idioma: no formato de cadea identificador, compoñente (sen espazo após a coma)';
+* ID de cadea de idioma: no formato de cadea identificador, compoñente (sen espazo despois da coma)';
 $string['content_type_langstring'] = 'ID de cadea de idioma';
 $string['content_type_manual'] = 'Manual';
 $string['cssselector'] = 'Selector CSS';
@@ -58,7 +58,7 @@ Este atraso é de milisegundos.';
 $string['description'] = 'Descrición';
 $string['description_help'] = 'A descrición dun percorrido pódese engadir como texto simple, encerrado en etiquetas multilingües (para usar co filtro de contido multilingüe) se é necesario.
 
-Como alternativa, pódese introducir un ID de cadea de idioma co formato identificador, compoñente (sen corchetes nin espazos após a coma).';
+Como alternativa, pódese introducir un ID de cadea de idioma co formato identificador, compoñente (sen corchetes nin espazos despois da coma).';
 $string['displaystepnumbers'] = 'Amosar os números de pasos';
 $string['displaystepnumbers_help'] = 'Indica se se debe amosar un reconto de número de pasos, por exemplo, 1/4, 2/4, etc. para indicar a duración da visita guiada do usuario.';
 $string['done'] = 'Feito';
@@ -109,7 +109,7 @@ $string['movetourup'] = 'Mover a visita guiada cara arriba';
 $string['name'] = 'Nome';
 $string['name_help'] = 'O nome dunha visita guiada pódese engadir como texto simple, encerrado en etiquetas multilingües (para usar co filtro de contido multilingüe) se é necesario.
 
-Como alternativa, pódese introducir un ID de cadea de idioma co formato identificador, compoñente (sen corchetes nin espazos após a coma).';
+Como alternativa, pódese introducir un ID de cadea de idioma co formato identificador, compoñente (sen corchetes nin espazos despois da coma).';
 $string['newstep'] = 'Novo paso';
 $string['newtour'] = 'Crea unha nova visita guiada';
 $string['next'] = 'Seguinte';
@@ -150,6 +150,9 @@ $string['selector_defaulttitle'] = 'Introduza un título descritivo';
 $string['selectordisplayname'] = 'Un selector CSS que coincida con «{$a}»';
 $string['selecttype'] = 'Seleccionar o tipo de paso';
 $string['sharedtourslink'] = 'Repositorio de visitas guiadas';
+$string['showtoureachtime'] = 'cada vez que coincida un filtro';
+$string['showtouruntilcomplete'] = 'ata que se peche';
+$string['showtourwhen'] = 'Amosar a visita guiada';
 $string['skip'] = 'Omitir';
 $string['skip_tour'] = 'Omitir a visita guiada';
 $string['target'] = 'Destino';
@@ -168,7 +171,7 @@ $string['targettype_help'] = 'Cada paso está asociado a unha parte da páxina, 
 $string['title'] = 'Título';
 $string['title_help'] = 'O título dun paso pode engadirse como texto simple, incluído en etiquetas multilingües (para o seu uso co filtro de contido multilingüe) se é necesario.
 
-Como alternativa, pode introducirse un ID de cadea de idioma no identificador de formato, compoñente (sen parénteses nin espazo após a coma).';
+Como alternativa, pode introducirse un ID de cadea de idioma no identificador de formato, compoñente (sen parénteses nin espazo despois da coma).';
 $string['tour1_content_addingblocks'] = 'De feito, pense detidamente en incluír calquera bloque nas súas páxinas. Os bloques non se amosan na apli Moodle, polo que por regra xeral é moito mellor asegurarse de que o seu sitio funcione ben sen bloques.';
 $string['tour1_content_blockregion'] = 'Aquí aínda hai unha área de bloques. Recomendamos eliminar completamente os bloques de Navegación e Administración, xa que toda a funcionalidade está noutros lugares do tema Boost.';
 $string['tour1_content_customisation'] = 'Para personalizar o aspecto do seu sitio e da páxina de inicio do sitio, utilice o menú de configuración no canto desta cabeceira. Probe a activar a edición agora mesmo.';
@@ -205,11 +208,11 @@ $string['tour3_content_overview'] = 'O bloque de vista xeral do curso amosa todo
 
 Pode escoller amosar os cursos que están actualmente en proceso, estiveron no pasado ou estarán no futuro, ou os cursos que destacou.';
 $string['tour3_content_recentcourses'] = 'O bloque de cursos de recente acceso amosa os cursos que visitou por última vez, permítelle ir directamente a el de novo.';
-$string['tour3_content_starring'] = 'Pode escoller entre marcar un curso para destacalo ou agochar un curso que xa non é importante para vostede.
+$string['tour3_content_starring'] = 'Pode destacar un curso cunha estrela para que sobresaia ou agochar un curso que xa non lle interese.
 
-Estas accións só afectan a túa vista.
+Estas accións só afectan á súa vista.
 
-Tamén pode optar por amosar os cursos nunha lista, ou con información resumida, ou a vista predeterminada da «tarxeta».';
+Tamén pode amosar os cursos nunha lista, con información de resumo ou coa vista predeterminada de «tarxetas».';
 $string['tour3_content_timeline'] = 'O bloque da liña temporal amosa os seus próximos eventos importantes.
 
 Pode escoller amosar as actividades na próxima semana, mes ou máis adiante.
@@ -281,7 +284,7 @@ $string['tour_navigation_mycourses_tour_name'] = 'Xestión do curso';
 $string['tour_resetforall'] = 'Restabeleceuse o estado da visita guiada. Amosarase de novo a todos os usuarios.';
 $string['tourconfig'] = 'Ficheiro de configuración da visita guiada para importar';
 $string['tourisenabled'] = 'A visita guiada está activada';
-$string['tourlist_explanation'] = 'Podes crear tantas visitas guiadas como queira e activalas para diferentes partes de Moodle. Só é posíbel pode crear unha visita guiada por páxina.';
+$string['tourlist_explanation'] = 'Pode crear tantas visitas guiadas como queira e activalas en distintas partes de Moodle. Só se pode crear unha visita guiada por páxina.';
 $string['tours'] = 'Visitas guiadas';
 $string['usertours'] = 'Visitas guiadas de usuario';
 $string['usertours:managetours'] = 'Crear, editar e retirar visitas guiadas de usuario';

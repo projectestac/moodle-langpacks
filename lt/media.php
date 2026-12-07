@@ -31,11 +31,11 @@ $string['defaultheightdesc'] = 'Medijos grotuvo aukštis, jei aukštis nenurodyt
 $string['defaultwidth'] = 'Numatytasis plotis';
 $string['defaultwidthdesc'] = 'Medijos grotuvo plotis, jei plotis nenurodytas, o grotuvas negali nustatyti tikrojo medijos failo pločio.';
 $string['extensions'] = 'Plėtiniai: {$a}';
-$string['managemediaplayers'] = 'Valdyti medijos grotuvus';
+$string['managemediaplayers'] = 'Tvarkyti medijos grotuvus';
 $string['mediaformats'] = 'Turimi grotuvai';
-$string['mediaformats_desc'] = 'Kai grotuvai įgalinti, medijos failus galima įterpti naudojant multimedijos papildinių filtrą (jei įjungtas) arba naudojant failą ar URL šaltinį. Kai neįjungta, šie formatai nėra įterpiami ir naudotojai gali atsisiųsti arba sekti nuorodas į šiuos išteklius.
+$string['mediaformats_desc'] = 'Kai grotuvai įgalinti, medijos failus galima įterpti naudojant multimedijos papildinių filtrą (jei įjungtas) arba naudojant failą ar URL išteklių. Kai neįjungta, šie formatai nėra įterpiami ir naudotojai gali atsisiųsti arba sekti nuorodas į šiuos išteklius.
 
 Kai du grotuvai palaiko tą patį formatą, abiejų įjungimas padidina skirtingų įrenginių, pvz., mobiliųjų telefonų, suderinamumą. Galima dar labiau padidinti suderinamumą pateikiant kelis skirtingų formatų failus vienam garso ar vaizdo įrašui.';
-$string['privacy:metadata'] = '"Medijos įterpimas" nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = '„Medijos įterpimas“ nesaugo jokių asmeninių duomenų.';
 $string['supports'] = 'Palaiko';
 $string['videoextensions'] = 'Vaizdo įrašas: {$a}';

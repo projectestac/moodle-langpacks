@@ -35,15 +35,15 @@ $string['categoryseparator'] = 'Carácter separador de categoría';
 $string['categoryseparator_desc'] = 'Obligatorio cuando el "Número de identificación de categoría" está habilitado. Carácter para separar el nombre de la categoría y el número de identificación.';
 $string['coursesettings'] = 'Opciones de datos del curso';
 $string['createnewcategories'] = 'Crear categorías nuevas (ocultas) de curso si no se encuentran en Moodle';
-$string['createnewcategories_desc'] = 'Si el elemento &lt;org&gt;&lt;orgunit&gt; está presente en los datos de entrada de un curso, su contenido se usará para especificar una categoría en el caso de que el curso haya sido creado desde cero. Este plugin NO vuelve a categorizar los cursos ya existentes.
+$string['createnewcategories_desc'] = 'Si el elemento &lt;org&gt;&lt;orgunit&gt; está presente en los datos de entrada de un curso, su contenido se utilizará para especificar una categoría si el curso se va a crear desde cero. La extensión NO vuelve a categorizar los cursos ya existentes.
 
 Si no existe ninguna categoría con el nombre deseado, se creará una categoría oculta.';
 $string['createnewcourses'] = 'Crear cursos nuevos (ocultas) si no se encuentran en Moodle';
 $string['createnewcourses_desc'] = 'Si está activado, la matriculación IMS Enterprise puede crear nuevos cursos para aquellos cursos que  encuentre en los datos de IMS, pero no en la base de datos de Moodle. Cualquier curso de nueva creación estará inicialmente oculto.';
 $string['createnewusers'] = 'Crear cuentas de usuario para usuarios aún no registrados en Moodle';
-$string['createnewusers_desc'] = 'Los datos de matriculación de IMS Enterprise típicamente describen a un conjunto de usuarios. Si esta opción está activada, pueden crearse cuentas para cualquier usuario que no se encuentre en la base de datos de Moodle.
+$string['createnewusers_desc'] = 'Los datos de matriculación de IMS Enterprise habitualmente describen un conjunto de usuarios. Si esta opción está habilitada, se pueden crear cuentas para cualquier usuario que no se encuentre en la base de datos de Moodle.
 
-Los usuarios se buscan en primer lugar por su "idnumber", y en segundo lugar por su nombre de usuario en Moodle. Las contraseñas no son importadas por el \'plugin\' de IMS Enterprise. Recomendamos utilizar los \'plugins\' de identificación de Moodle para autentificar a los usuarios.';
+Los usuarios se buscan en primer lugar por su número de ID y, en segundo lugar, por su nombre de usuario de Moodle. La extensión IMS Enterprise no importa las contraseñas. Se recomienda el uso de una extensión de autenticación para autenticar a los usuarios.';
 $string['cronfrequency'] = 'Frecuencia de procesamiento';
 $string['deleteusers'] = 'Eliminar cuentas de usuario cuando se especifique en los datos IMS';
 $string['deleteusers_desc'] = '<p>Los datos de matriculación de IMS Enterprise pueden especificar la eliminación de cuentas de usuario (si el ajuste de "recstatus" es 3, lo que indica la eliminación de una cuenta), en el caso de que tal opción esté activada.</p>
@@ -98,7 +98,7 @@ $string['truncatecoursecodes_desc'] = '<p>En determinadas situaciones usted tend
 $string['unenrolaction'] = 'Acción de des-inscribir';
 $string['unenrolaction_desc'] = 'Acción a ser tomada cuando un usuario es des-inscrito de un curso (aplicada solamente cuando la configuración des-inscribir de arriba está habilitada).';
 $string['updatecourses'] = 'Actualizar curso';
-$string['updatecourses_desc'] = 'Si está habilitado, el plugin de matrícula IMS Enterprise puede actualizar los nombres completo y corto del curso (si el marcador "recstatus" tiene valor 2, que representa una actualización).';
+$string['updatecourses_desc'] = 'Si está habilitado, la extensión de matriculación IMS Enterprise puede actualizar los nombres completo y corto del curso (si el indicador "recstatus" tiene el valor 2, que representa una actualización).';
 $string['updateusers'] = 'Actualizar cuentas de usuario cuando lo indique los datos IMS';
 $string['updateusers_desc'] = 'Si está habilitado, los datos de inscripción de IMS Enterprise pueden especificar cambios en las cuentas de usuario (si el indicador "recstatus" se establece en 2, lo que representa una actualización).';
 $string['usecapitafix'] = 'Marque esta casilla si usa Capita (ya que su formato XML es ligeramente diferente)';

@@ -68,4 +68,4 @@ $string['thisdirection'] = 'ltr';
 $string['thisdirectionvertical'] = 'btt';
 $string['thislanguage'] = 'Українська';
 $string['thislanguageint'] = 'Ukrainian';
-$string['thousandssep'] = '&nbsp;';
+$string['thousandssep'] = ' ';

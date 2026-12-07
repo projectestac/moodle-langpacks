@@ -72,5 +72,5 @@ $string['printintro'] = 'Presentar a descrición da páxina';
 $string['printintroexplain'] = 'Presentar a descrición da páxina sobre o contido?';
 $string['printlastmodified'] = 'Amosar a última data modificada';
 $string['printlastmodifiedexplain'] = 'Amosar a última data modificada baixo o contido?';
-$string['privacy:metadata'] = 'O engadido de recurso páxina non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de recurso páxina non almacena ningún dato persoal.';
 $string['search:activity'] = 'Páxina';

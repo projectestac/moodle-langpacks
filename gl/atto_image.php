@@ -25,4 +25,27 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['alignment'] = 'Aliñamento';
+$string['alignment_bottom'] = 'Abaixo';
+$string['alignment_left'] = 'Esquerda';
+$string['alignment_middle'] = 'Medio';
+$string['alignment_right'] = 'Dereita';
+$string['alignment_top'] = 'Arriba';
+$string['browserepositories'] = 'Examinar os repositorios…';
+$string['constrain'] = 'Tamaño automático';
+$string['createimage'] = 'Inserir unha imaxe';
+$string['customstyle'] = 'Estilo personalizado';
+$string['enteralt'] = 'Describa esta imaxe para alguén que non a poida ver';
+$string['enterurl'] = 'Introduza o URL';
+$string['height'] = 'Altura';
+$string['imageproperties'] = 'Propiedades da imaxe';
+$string['imageurlrequired'] = 'Unha imaxe ten que ter un URL.';
+$string['pluginname'] = 'Inserir ou editar unha imaxe';
+$string['presentation'] = 'Esta imaxe só é decorativa';
+$string['presentationoraltrequired'] = 'Unha imaxe debe ter unha descrición, a non ser que se marque como só decorativa.';
+$string['preview'] = 'Vista previa';
+$string['privacy:metadata'] = 'O complemento atto_image non almacena ningún dato persoal.';
+$string['saveimage'] = 'Gardar a imaxe';
 $string['size'] = 'Tamaño';
+$string['uploading'] = 'Cargando, agarde…';
+$string['width'] = 'Largura';

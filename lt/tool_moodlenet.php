@@ -68,4 +68,4 @@ $string['removedmnetprofilenotification_subject'] = 'MoodleNet profilio ID forma
 $string['saveandgo'] = 'Išsaugoti ir eiti';
 $string['searchcourses'] = 'Ieškoti kursų';
 $string['selectpagetitle'] = 'Pasirinkti puslapį';
-$string['uploadlimitexceeded'] = 'Failo dydis {$a->file size} viršija naudotojo įkėlimo limitą ({$a->upload limit} baitai).';
+$string['uploadlimitexceeded'] = 'Failo dydis {$a->filesize} viršija naudotojui leidžiamą įkėlimo ribą (baitais: {$a->uploadlimit}).';

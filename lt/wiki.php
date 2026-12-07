@@ -125,7 +125,7 @@ $string['indicator:cognitivedepthdef'] = 'Pažintinis Wiki';
 $string['indicator:cognitivedepthdef_help'] = 'Dalyvis per šį analizės intervalą pasiekė šį kognityvinio įsitraukimo procentą, kurį siūlo Viki veikla (lygiai = nėra peržiūros, peržiūra, pateikimas)';
 $string['indicator:cognitivedepthdef_link'] = 'Learning_analytics_indicators#Cognitive_depth';
 $string['indicator:socialbreadth'] = 'Socialinis Wiki';
-$string['indicator:socialbreadth_help'] = 'Šis rodiklis pagrįstas socialiniu platumu, kurį studentas pasiekė Wiki veikloje.';
+$string['indicator:socialbreadth_help'] = 'Šis rodiklis pagrįstas socialiniu platumu, kurį besimokantysis pasiekė Wiki veikloje.';
 $string['indicator:socialbreadthdef'] = 'Socialinis Wiki';
 $string['indicator:socialbreadthdef_help'] = 'Dalyvis pasiekė šį socialinio įsitraukimo procentą, kurį siūlo Wiki veikla per šį analizės intervalą (lygiai = nedalyvauja, dalyvis vienas, dalyvis su kitais)';
 $string['indicator:socialbreadthdef_link'] = 'Learning_analytics_indicators#Social_breadth';

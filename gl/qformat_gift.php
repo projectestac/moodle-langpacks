@@ -37,4 +37,4 @@ $string['nohandler'] = 'Non hai un manexador para o tipo de pregunta {$a}';
 $string['pluginname'] = 'Formato GIFT';
 $string['pluginname_help'] = 'O formato GIFT permite importar ou exportar preguntas de escolla múltiple, verdadeiro/falso, respostas curtas, coincidencias, palabras en falta, numéricas e prácticas a través dun ficheiro de texto.';
 $string['pluginname_link'] = 'qformat/gift';
-$string['privacy:metadata'] = 'O engadido de formato de preguntas GIFT non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato de preguntas GIFT non almacena ningún dato persoal.';

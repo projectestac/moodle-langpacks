@@ -77,7 +77,7 @@ $string['capabilitiesrequired'] = 'Norint aktyvuoti šį įrankį, reikia turėt
 $string['cleanaccesstokens'] = 'Išorinis įrankis pašalina pasibaigusio galiojimo prieigos raktus';
 $string['click_to_continue'] = '<a href="{$a->link}" target="_top">Spustelėkite, kad tęstumėte</a>';
 $string['clientidadmin'] = 'Kliento ID';
-$string['clientidadmin_help'] = 'Kliento ID yra unikali reikšmė, naudojama įrankiui identifikuoti. Jis sukuriamas automatiškai kiekvienam įrankiui, kuriame naudojamas JWT saugos profilis, įdiegtas LTI 1.3 versijoje, ir turėtų būti dalis informacijos, perduodamos įrankio tiekėjui, kad jie galėtų konfigūruoti ryšį.';
+$string['clientidadmin_help'] = 'Kliento ID yra unikali reikšmė, naudojama įrankiui identifikuoti. Jis sukuriamas automatiškai kiekvienam įrankiui, kuriame naudojamas JWT saugumo profilis, įdiegtas LTI 1.3 versijoje, ir turėtų būti dalis informacijos, perduodamos įrankio tiekėjui, kad jie galėtų konfigūruoti ryšį.';
 $string['comment'] = 'Komentaras';
 $string['configpassword'] = 'Numatytas nuotolinio įrankio slaptažodis';
 $string['configpreferheight'] = 'Numatytas pageidautinas aukštis';
@@ -113,7 +113,7 @@ $string['createdon'] = 'Sukurtas';
 $string['curllibrarymissing'] = 'PHP cURL plėtinys reikalingas išoriniam įrankiui.';
 $string['custom'] = 'Individualūs parametrai';
 $string['custom_config'] = 'Naudojama individuali įrankio konfigūracija';
-$string['custom_help'] = 'Tinkinti parametrai yra nustatymai, kuriuos naudoja įrankio teikėjas. Pavyzdžiui, tinkintas parametras gali būti naudojamas konkrečiam teikėjo ištekliui parodyti. Kiekvienas parametras turi būti įvestas atskiroje eilutėje, naudojant formatą „name=value"; for example, "chapter=3“.
+$string['custom_help'] = 'Pasirinktiniai parametrai yra nustatymai, kuriuos naudoja įrankio teikėjas. Pavyzdžiui, pasirinktinis parametras gali būti naudojamas konkrečiam teikėjo ištekliui parodyti. Kiekvienas parametras turi būti įvestas atskiroje eilutėje, naudojant formatą „name=value"; for example, "chapter=3“.
 
 Saugu palikti šį lauką nepakeistą, nebent įrankio tiekėjas nurodytų.';
 $string['custominstr'] = 'Individualūs parametrai';
@@ -158,6 +158,11 @@ $string['dynreg_update_url'] = 'Bazinis URL';
 $string['dynreg_update_version'] = 'LTI versija';
 $string['dynreg_update_warn_dupdomain'] = 'Nerekomenduojama tame pačiame domene turėti kelių išorinių įrankių.';
 $string['editdescription'] = 'Spustelėkite čia veiklos aprašymo peržiūrai';
+$string['editmanualinstancedeprecationwarning'] = 'Rankiniu būdu sukonfigūruotos išorinio įrankio veiklos nebepalaikomos. Nesijaudinkite, ši veikla ir toliau veiks taip, kaip yra, tačiau čia nebegalite keisti įrankio konfigūracijos.
+<br><br>
+Norėdami keisti įrankį arba kurti su juo naujas veiklas, įrankį reikia įtraukti į kursą skiltyje Kursas > Daugiau > LTI Išoriniai įrankiai. Tada galėsite kurti naujas veiklas, įrankį pasirinkdami tiesiai veiklos parinkiklyje.
+<br><br>
+Daugiau apie LTI išorinių įrankių įtraukimą skaitykite dokumentacijoje <a href="{$a}" target="_blank">External tool</a>.';
 $string['edittype'] = 'Redaguoti iš anksto sukonfigūruotą įrankį';
 $string['embed'] = 'Įdėti';
 $string['embed_no_blocks'] = 'Įdėti be blokų';
@@ -228,12 +233,12 @@ $string['keytype_rsa'] = 'RSA raktas';
 $string['launch_in_moodle'] = 'Paleidimo įrankis Moodle';
 $string['launch_in_popup'] = 'Paleidimo įrankis iššokančiame lange';
 $string['launch_url'] = 'Įrankio URL';
-$string['launch_url_help'] = 'Įrankio URL nurodo išorinio įrankio žiniatinklio adresą ir gali turėti papildomos informacijos, pvz., rodytino šaltinio.
+$string['launch_url_help'] = 'Įrankio URL nurodo išorinio įrankio žiniatinklio adresą ir gali turėti papildomos informacijos, pvz., rodytino ištekliaus.
 Jei nesate tikri, ką įvesti įrankio URL, daugiau informacijos teiraukitės įrankio teikėjo.
 
 Galite įvesti kasetės URL, jei tokį turite, o likusi formos informacija bus užpildyta automatiškai.
 
-Jei pasirinkote iš anksto sukonfigūruotą įrankį, jums gali nereikėti įvesti įrankio URL. Jei įrankio nuoroda naudojama tiesiog paleisti į įrankio tiekėjo sistemą, o ne nukreipti į konkretų šaltinį, greičiausiai taip ir bus.';
+Jei pasirinkote iš anksto sukonfigūruotą įrankį, jums gali nereikėti įvesti įrankio URL. Jei įrankio nuoroda naudojama tiesiog paleisti į įrankio tiekėjo sistemą, o ne nukreipti į konkretų išteklių, greičiausiai taip ir bus.';
 $string['launchinpopup'] = 'Paleidimo konteineris';
 $string['launchinpopup_help'] = 'Paleidimo konteineris turi įtakos įrankio ekranui, kai jis paleistas iš kurso. Kai kurie paleidimo konteineriai suteikia įrankiui daugiau ekrano vietos, o kiti suteikia labiau integruotą Moodle aplinkos pojūtį.
 
@@ -265,9 +270,9 @@ $string['lti_tool_request_existing'] = 'Įrankio konfigūracija įrankio domenui
 $string['ltisettings'] = 'LTI nustatymai';
 $string['ltiunknownserviceapicall'] = 'LTI nežinomos paslaugos API kreipimasis.';
 $string['ltiversion'] = 'LTI versija';
-$string['ltiversion_help'] = 'Pranešimams ir paslaugų užklausoms pasirašyti naudojama LTI versija: LTI 1.0/1.1 ir LTI 2.0 naudoja OAuth 1.0A saugos profilį; LTI 1.3.0 naudoja JWT.';
+$string['ltiversion_help'] = 'Pranešimams ir paslaugų užklausoms pasirašyti naudojama LTI versija: LTI 1.0/1.1 ir LTI 2.0 naudoja OAuth 1.0A saugumo profilį; LTI 1.3.0 naudoja JWT.';
 $string['main_admin'] = 'Bendra pagalba';
-$string['main_admin_help'] = 'Išoriniai įrankiai leidžia Moodle naudotojams bendrauti su nuotoliniu būdu priglobtais mokymosi ištekliais. Naudodamas specialų paleidimo protokolą, nuotolinis įrankis turi prieigą prie bendros informacijos apie paleidžiantį vartotoją. Pavyzdžiui, institucijos pavadinimo, kurso ID, naudotojo ID ir kitos informacijos, pvz., naudotojo vardo arba el. pašto adreso.
+$string['main_admin_help'] = 'Išoriniai įrankiai leidžia Moodle naudotojams bendrauti su nuotoliniu būdu priglobtais mokymosi ištekliais. Naudodamas specialų paleidimo protokolą, nuotolinis įrankis turi prieigą prie bendros informacijos apie paleidžiantį naudotoją. Pavyzdžiui, institucijos pavadinimo, kurso ID, naudotojo ID ir kitos informacijos, pvz., naudotojo vardo arba el. pašto adreso.
 
 Šiame puslapyje išvardyti įrankiai yra suskirstyti į tris kategorijas:
 
@@ -409,7 +414,7 @@ $string['share_email_admin_help'] = 'Nurodykite, ar įrankį paleidusio naudotoj
 Įrankio tiekėjui gali prireikti paleidimo priemonės el. pašto adresų, kad būtų galima atskirti naudotojus, turinčius tą patį vardą naudotojo sąsajoje, arba siųsti el. laiškus naudotojams pagal įrankio veiksmus.';
 $string['share_email_help'] = 'Nurodykite, ar įrankį paleidusio naudotojo el. pašto adresas bus bendrinamas su įrankio teikėju.
 
-Įrankio teikėjui gali prireikti paleidimo priemonės el. pašto adresų, kad atskirtų naudotojus su tuo pačiu vardu, arba siųsti el. laiškus naudotojams pagal įrankio veiksmus.
+Įrankio teikėjui gali prireikti paleidėjų el. pašto adresų, kad atskirtų naudotojus su tuo pačiu vardu, arba siųsti el. laiškus naudotojams pagal įrankio veiksmus.
 
 Atminkite, kad šis nustatymas gali būti pakeistas įrankio konfigūracijoje.';
 $string['share_name'] = 'Dalintis paleidėjo vardu su įrankiu.';
@@ -418,7 +423,7 @@ $string['share_name_admin_help'] = 'Nurodykite, ar visas įrankį paleidžianči
 Įrankio teikėjui gali prireikti paleidimo priemonių pavadinimų, kad įrankyje būtų rodoma reikšminga informacija.';
 $string['share_name_help'] = 'Nurodykite, ar visas įrankį paleidžiančio naudotojo vardas ir pavardė turi būti bendrinami su įrankio teikėju.
 
-Įrankio teikėjui gali prireikti paleidimo priemonių pavadinimų, kad įrankyje būtų rodoma prasminga informacija.
+Įrankio teikėjui gali prireikti paleidėjų vardų, kad įrankyje būtų rodoma prasminga informacija.
 
 Atminkite, kad šis nustatymas gali būti pakeistas įrankio konfigūracijoje.';
 $string['share_roster'] = 'Leisti įrankiui pasiekti šio kurso sąrašą.';
@@ -429,7 +434,7 @@ $string['share_roster_help'] = 'Nurodykite, ar įrankis gali pasiekti šiame kur
 Atminkite, kad šis nustatymas gali būti nepaisomas įrankio konfigūracijoje.';
 $string['show_in_course_activity_chooser'] = 'Rodyti veiklos parinkiklyje ir kaip sukonfigūruotą įrankį';
 $string['show_in_course_lti1'] = 'Įrankio konfigūracijos naudojimas';
-$string['show_in_course_lti1_help'] = 'Šis įrankis gali būti rodomas veiklos parinkiklyje, kad mokytojas galėtų pasirinkti, kad pridėtų prie kurso. Arba jis gali būti rodomas iš anksto sukonfigūruotame įrankių išskleidžiamajame meniu, kai prie kurso pridedamas išorinis įrankis. Kita parinktis – įrankio konfigūracija bus naudojama tik tuo atveju, jei į kursą įtraukiamas tikslus įrankio URL.';
+$string['show_in_course_lti1_help'] = 'Šis įrankis gali būti rodomas veiklos parinkiklyje, kad dėstytojas galėtų pasirinkti, kad pridėtų prie kurso. Arba jis gali būti rodomas iš anksto sukonfigūruotame įrankių išskleidžiamajame meniu, kai prie kurso pridedamas išorinis įrankis. Kita parinktis – įrankio konfigūracija bus naudojama tik tuo atveju, jei į kursą įtraukiamas tikslus įrankio URL.';
 $string['show_in_course_lti2'] = 'Įrankio konfigūracijos naudojimas';
 $string['show_in_course_lti2_help'] = 'Šis įrankis gali būti rodomas veiklos parinkiklyje, kurį dėstytojas gali pasirinkti pridėti prie kurso, arba iš anksto sukonfigūruotame įrankio išskleidžiamajame meniu, kai prie kurso pridedamas išorinis įrankis.';
 $string['show_in_course_no'] = 'Nerodyti; naudoti tik tada, kai įvedamas atitinkantis įrankio URL';

@@ -31,8 +31,8 @@ $string['check_antivirus_info'] = 'Actualmente non hai activado ningún escáner
 $string['check_antivirus_logstore_not_supported'] = 'Non foi posíbel verificar o estado dos escáneres antivirus por mor do tipo de almacén de rexistros escollido';
 $string['check_antivirus_name'] = 'Antivirus';
 $string['check_antivirus_ok'] = '{$a->scanners} escáner(es) antivirus activado(s), no se detectou ningún problema no último {$a->lookback}';
-$string['check_configrw_details'] = '<p>Recoméndase cambiar os permisos de ficheiro de <code>config.php</code> após a instalación para que o ficheiro non poida ser modificado polo servidor web.
-Teña en conta que esta medida non mellora seguridade do servidor de xeito significativo, aínda que pode retardar ou limitar os «exploits» xerais.</p>';
+$string['check_configrw_details'] = '<p>Recoméndase cambiar os permisos do ficheiro <code>config.php</code> despois da instalación para que o servidor web non o poida modificar.
+Teña en conta que esta medida non mellora moito a seguranza do servidor, aínda que pode atrasar ou limitar os ataques xerais.</p>';
 $string['check_configrw_name'] = 'Ficheiro config.php escribíbel';
 $string['check_configrw_ok'] = 'O config.php non pode ser modificado por scripts PHP.';
 $string['check_configrw_warning'] = 'Os scripts PHP poden modificar o config.php.';
@@ -60,7 +60,7 @@ $string['check_displayerrors_name'] = 'Presentación de erros de PHP';
 $string['check_displayerrors_ok'] = 'A presentación de erros de PHP está desactivada.';
 $string['check_dotfiles_info'] = 'Todos os ficheiros de punto agás /.well-known/* non deben ser públicos';
 $string['check_emailchangeconfirmation_details'] = '<p>Recoméndase que se requira pasar por un correo de confirmación para cambiar o enderezo de correo dos usuarios no seu perfil. De estar desactivado, os emisores de correo lixo tentarán explotar iso no servidor para enviar correo lixo.</p>
-<p>O campo de correo tamén se pode bloquear con engadidos de autenticación, esta posibilidade non se considera aquí.</p>';
+<p>O campo de correo tamén se pode bloquear con complementos de autenticación, esta posibilidade non se considera aquí.</p>';
 $string['check_emailchangeconfirmation_error'] = 'Os usuarios poden escribir calquera enderezo de correo.';
 $string['check_emailchangeconfirmation_info'] = 'Os usuarios só poden escribir enderezos de correo de dominios permitidos.';
 $string['check_emailchangeconfirmation_name'] = 'Confirmación do cambio de correo';
@@ -109,9 +109,9 @@ $string['check_riskadmin_name'] = 'Administradores';
 $string['check_riskadmin_ok'] = 'Atopouse {$a} administrador(es) do servidor.';
 $string['check_riskadmin_unassign'] = '<a href="{$a->url}">{$a->fullname} ({$a->email}) revisar as asignacións de rol</a>';
 $string['check_riskadmin_warning'] = 'Atopouse {$a->admincount} administrador(es) de servidor e {$a->unsupcount} asignacións de rol incompatíbeis.';
-$string['check_riskbackup_details_overriddenroles'] = '<p>Esas sobrescrituras activas dánlle aos usuarios a posibilidade de incluír datos de usuario na copia de seguridade. Asegúrese de que este permiso é necesario.</p> {$a}';
-$string['check_riskbackup_details_systemroles'] = '<p>Os seguintes roles do sistema permítenlle aos usuarios incluír datos de usuario nas copias de seguridade. Asegúrese de que este permiso é necesario.</p> {$a}';
-$string['check_riskbackup_details_users'] = '<p>Debido a roles superiores ou a sobrescrituras locais, as seguintes contas de usuario teñen permiso para facer copias de seguridade que conteñan datos privados de calquera dos usuarios matriculados no seu curso. Asegúrese de que sexan (a) de confianza e (b) teñan contrasinais fortes.:</p> {$a}';
+$string['check_riskbackup_details_overriddenroles'] = '<p>Estas substitucións activas permiten que os usuarios inclúan datos de usuario nas copias de seguranza. Asegúrese de que este permiso é necesario.</p> {$a}';
+$string['check_riskbackup_details_systemroles'] = '<p>Os seguintes roles do sistema permiten que os usuarios inclúan datos de usuario nas copias de seguranza. Asegúrese de que este permiso é necesario.</p> {$a}';
+$string['check_riskbackup_details_users'] = '<p>Por mor dos roles anteriores ou das substitucións locais, as seguintes contas de usuario teñen permiso para facer copias de seguranza que conteñan datos privados de calquera usuario matriculado no seu curso. Asegúrese de que son (a) de confianza e (b) teñen contrasinais seguros:</p> {$a}';
 $string['check_riskbackup_detailsok'] = 'Ningún rol permite explicitamente a copia de datos de usuario. No entanto, vexa que os administradores coa capacidade de «facer-calquera-cousa» adoitan ser quen de facelo.';
 $string['check_riskbackup_editoverride'] = '<a href="{$a->url}">{$a->name} en {$a->contextname}</a>';
 $string['check_riskbackup_editrole'] = '<a href="{$a->url}">{$a->name}</a>';
@@ -129,6 +129,7 @@ $string['check_unsecuredataroot_error'] = 'O seu cartafol dataroot <code>{$a}</c
 $string['check_unsecuredataroot_name'] = 'Dataroot inseguro';
 $string['check_unsecuredataroot_ok'] = 'O cartafol dataroot non debe ser accesíbel vía web.';
 $string['check_unsecuredataroot_warning'] = 'O seu cartafol dataroot <code>{$a}</code> está nunha localización inadecuada e pode estar exposto como web.';
+$string['check_upgradefile_info'] = 'Os ficheiros das notas de actualización non deben ser públicos';
 $string['check_vendordir_details'] = '<p>O directorio <code>{$a->path}</code> contén varias bibliotecas de terceiros e as súas dependencias, normalmente instaladas por PHP Composer. Estas bibliotecas poden ser necesarias para o desenvolvemento local de Moodle, ou para a instalación do marco de traballo PHPUnit. Non son necesarios para executar un sitio de Moodle en produción e poden conter código potencialmente perigoso que expón o seu sitio a ataques remotos.</p><p> Recoméndase encarecidamente eliminar o directorio se o sitio está dispoñíbel a través dun URL público, ou polo menos prohibir o acceso web a el na configuración do seu servidor web.</p>';
 $string['check_vendordir_info'] = 'O directorio do vendedor non debería estar presente en sitios públicos.';
 $string['check_vendordir_name'] = 'Directorio do vendedor';
@@ -139,9 +140,9 @@ $string['check_webcron_warning'] = 'Os usuarios anónimos poden acceder a cron.'
 $string['configuration'] = 'Configuración';
 $string['description'] = 'Descrición';
 $string['details'] = 'Detalles';
-$string['eventreportviewed'] = 'Viuse o informe de comprobación de seguridade';
+$string['eventreportviewed'] = 'Viuse o informe das comprobacións de seguranza';
 $string['issue'] = 'Incidencia';
-$string['pluginname'] = 'Comprobacións de seguridade';
+$string['pluginname'] = 'Comprobacións de seguranza';
 $string['privacy:metadata'] = 'O complemento de vista xeral do seguranza non almacena ningún dato persoal.';
 $string['security:view'] = 'Ver informe de seguranza';
 $string['timewarning'] = 'O procesamento dos datos poder levar un bo anaco, teña paciencia...';

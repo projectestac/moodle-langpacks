@@ -28,7 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['fallbackaudio'] = 'Enlace de audio';
 $string['fallbackvideo'] = 'Enlace de vídeo';
 $string['filtername'] = 'Complementos multimedia';
-$string['linktomedia'] = 'El filtro de plugins multimedia busca un enlace en el texto que apunte hacia un recurso multimedia y remplaza el enlace con un código del reproductor multimedia apropiado que pueda reproducir el recurso. También remplaza las etiquetas (tags) <video> y  <audio>  con los reproductores seleccionados de video y audio.
+$string['linktomedia'] = 'El filtro de extensiones multimedia busca un enlace en el texto que apunte a un recurso multimedia y reemplaza el enlace por un código de reproductor multimedia adecuado que pueda reproducir el recurso. También reemplaza las etiquetas &lt;video&gt; y &lt;audio&gt; por los reproductores de vídeo y audio seleccionados.
 
-<a href="{$a}">Gestionar reproductores de medios</a>';
+<a href="{$a}">Gestionar reproductores multimedia</a>';
 $string['privacy:metadata'] = 'El complemento de complementos multimedia no almacena ningún dato personal.';

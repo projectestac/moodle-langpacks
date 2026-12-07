@@ -27,10 +27,10 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['informationtext'] = 'Texto informativo';
 $string['pluginname'] = 'Descrición';
-$string['pluginname_help'] = 'Unha descrición non é realmente un tipo de pregunta. Simplemente activa que se presente un texto sen requirir ningunha resposta, como se fose unha etiqueta na páxina do curso.
+$string['pluginname_help'] = 'Unha descrición non é realmente un tipo de pregunta. Simplemente permite amosar un texto sen requirir ningunha resposta, de xeito semellante a unha etiqueta na páxina do curso.
 
-O texto da pregunta preséntase tanto durante o intento coma na páxina de revisión. Calquera comentario xeral se presenta unicamente na páxina de revisión.';
+O texto da pregunta amósase tanto durante o intento como na páxina de revisión. Os comentarios xerais só se amosan na páxina de revisión.';
 $string['pluginnameadding'] = 'Engadindo unha descrición';
 $string['pluginnameediting'] = 'Editando unha descrición';
-$string['pluginnamesummary'] = 'Esta non é actualmente unha pregunta. En lugar diso é unha maneira de engadir algunhas instrucións, sinaturas ou outro contido á actividade. Isto é semellante á maneira en se poden utilizar as etiquetas para engadir contido á páxina do curso.';
-$string['privacy:metadata'] = 'O engadido de descrición de pregunta non almacena ningún dato persoal.';
+$string['pluginnamesummary'] = 'Isto non é realmente unha pregunta. En cambio, é unha forma de engadir instrucións, unha rúbrica ou outro contido á actividade. É semellante á forma en que se poden usar as etiquetas para engadir contido á páxina do curso.';
+$string['privacy:metadata'] = 'O complemento de tipo de pregunta Descrición non garda ningún dato persoal.';

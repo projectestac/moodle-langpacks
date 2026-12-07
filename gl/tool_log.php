@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['actlogshdr'] = 'Almacéns de rexistro dispoñíbeis';
-$string['configlogplugins'] = 'Active todos os engadidos requiridos e arránxeos na orde apropiada.';
+$string['configlogplugins'] = 'Active todos os complementos requiridos e arránxeos na orde apropiada.';
 $string['exportlog'] = 'Incluír os rexistros ao exportar.';
 $string['exportlogdetail'] = 'Incluír os rexistros relacionados co usuario ao exportar.';
 $string['logging'] = 'Rexistrando';

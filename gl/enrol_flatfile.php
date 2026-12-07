@@ -27,15 +27,15 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['encoding'] = 'Codificación do ficheiro';
 $string['expiredaction'] = 'Acción de expiración da matrícula';
-$string['expiredaction_help'] = 'Seleccione a acción que se realizará cando expire a matrícula do usuario. Vexa que algúns datos de usuario e opcións se depuran do curso durante a matriculación no curso.';
+$string['expiredaction_help'] = 'Seleccione a acción que se realizará cando caduque a matrícula dun usuario. Teña en conta que ao dar de baixa un usuario dun curso elimínanse do curso algúns datos e axustes do usuario.';
 $string['filelockedmail'] = 'O ficheiro de texto que está a utilizar para as matriculacións baseadas no ficheiro({$a}) non poderá ser eliminado polo proceso cron.  Normalmente, isto significa que os permisos non son apropiados.  Sinale os permisos para que Moodle poida eliminar o ficheiro, no caso contrario poderá ser procesado repetidamente.';
 $string['filelockedmailsubject'] = 'Erro importante: Ficheiro de matriculación';
 $string['flatfile:manage'] = 'Xestionar manualmente a matriculación dos usuarios';
-$string['flatfile:unenrol'] = 'Desmatricular manualmente os usuarios do curso';
+$string['flatfile:unenrol'] = 'Dar de baixa manualmente usuarios do curso';
 $string['flatfileenrolments'] = 'Matriculacións por ficheiro simple (CSV)';
 $string['flatfilesync'] = 'Sincronización do ficheiro simple de matrícula';
 $string['location'] = 'Localización do ficheiro';
-$string['location_desc'] = 'Especifique a ruta completa ao ficheiro de matriculación. Este ficheiro elimínase automaticamente após o procesamento.';
+$string['location_desc'] = 'Especifique a ruta completa ao ficheiro de matriculación. Este ficheiro elimínase automaticamente despois do procesamento.';
 $string['mapping'] = 'Asignación do ficheiro simple de matrícula';
 $string['messageprovider:flatfile_enrolment'] = 'Mensaxes do ficheiro simple de matrícula';
 $string['notifyadmin'] = 'Notificarlle ao administrador';
@@ -53,8 +53,8 @@ onde:
 * role - student | teacher | teacheredit
 * user idnumber - idnumber na táboa de usuarios MAIS NON É Id
 * course idnumber - idnumber na táboa do curso MAIS NON É Id
-* starttime - hora de inicio (en segundos após o 1.1.1970 ás 0 h UTC) - opcional
-* endtime - hora de término (en segundos após o 1.1.1970 ás 0 h UTC) - opcional
+* starttime - hora de inicio (en segundos despois do 1.1.1970 ás 0 h UTC) - opcional
+* endtime - hora de término (en segundos despois do 1.1.1970 ás 0 h UTC) - opcional
 
 Podería resultar algo así:
 
@@ -66,7 +66,7 @@ Podería resultar algo así:
 del, student, 17, CF101
 add, student, 21, CF101, 1091115000, 1091215000
 </pre>';
-$string['privacy:metadata:enrol_flatfile'] = 'O engadido de matriculación por ficheiro simple (CSV) pode almacenar datos persoais relativos ás futuras matriculacións na táboa enrol_flatfile.';
+$string['privacy:metadata:enrol_flatfile'] = 'O complemento de matriculación por ficheiro simple (CSV) pode almacenar datos persoais relativos ás futuras matriculacións na táboa enrol_flatfile.';
 $string['privacy:metadata:enrol_flatfile:action'] = 'A acción de matriculación prevista na data determinada.';
 $string['privacy:metadata:enrol_flatfile:courseid'] = 'O ID do curso co que se relaciona a matriculación';
 $string['privacy:metadata:enrol_flatfile:roleid'] = 'O ID do rol a asignar ou sen asignar';

@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['helplinktext'] = 'Automatinis išsaugojimas';
 $string['pluginname'] = 'Automatinis išsaugojimas';
-$string['privacy:metadata:database:tiny_autosave'] = 'Lentelė, kurioje saugomi „TinyMCE“ redaktoriaus automatinio įrašymo sesijos duomenys';
+$string['privacy:metadata:database:tiny_autosave'] = 'Lentelė, kurioje saugomi „TinyMCE“ rengyklės automatinio įrašymo sesijos duomenys';
 $string['privacy:metadata:database:tiny_autosave:drafttext'] = 'Automatinio išsaugojimo sesijos tekstinis turinys';
 $string['privacy:metadata:database:tiny_autosave:timemodified'] = 'Laikas, kai paskutinį kartą buvo pakeista automatinio išsaugojimo sesija';
 $string['privacy:metadata:database:tiny_autosave:userid'] = 'Automatinio išsaugojimo sesiją sukūrusio naudotojo ID';

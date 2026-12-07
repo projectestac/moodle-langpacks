@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Cursiva';
-$string['privacy:metadata'] = 'O engadido atto_italic non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento atto_italic non almacena ningún dato persoal.';

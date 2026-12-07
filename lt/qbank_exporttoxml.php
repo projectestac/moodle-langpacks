@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Eksportuoti į XML';
-$string['privacy:metadata'] = 'Eksportuoti į xml klausimų banko papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Klausimų banko papildinys „Eksportuoti į XML“ nesaugo jokių asmeninių duomenų.';

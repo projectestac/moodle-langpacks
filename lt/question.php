@@ -247,7 +247,7 @@ $string['invalidcategoryidtomove'] = 'Neteisingas kategorijos ID norint perkelti
 $string['invalidconfirm'] = 'Neteisinga patvirtinimo eilutė';
 $string['invalidcontextinhasanyquestions'] = 'Į question_context_has_any_questions perduotas netinkamas kontekstas.';
 $string['invalidgrade'] = 'Įvertinimai neatitinka vertinimo parinkčių - klausimas praleistas';
-$string['invalidgradequestion'] = 'Įvertinimai ({$a->grades}) neatitinka įvertinimo parinkčių - praleistas klausimas \'{$a->question}\'.';
+$string['invalidgradequestion'] = 'Įvertinimai ({$a->grades}) neatitinka įvertinimo parinkčių - praleistas klausimas „{$a->question}“.';
 $string['invalidpenalty'] = 'Negaliojanti nuobauda';
 $string['invalidwizardpage'] = 'Nurodytas netinkamas puslapio vedlys arba jo nėra!';
 $string['lastmodifiedby'] = 'Paskutinį kartą modifikavo';
@@ -332,9 +332,9 @@ $string['partiallycorrectfeedbackdefault'] = 'Jūsų atsakymas dalinai teisingas
 $string['penaltyfactor'] = 'Baudos koeficientas';
 $string['penaltyfactor_help'] = 'Šis parametras nustato, kokia surinktų balų dalis atimama už kiekvieną neteisingą atsakymą. Tai taikoma tik tada, jei testas atliekamas adaptyviuoju režimu. Baudos koeficientas turi būti nuo 0 iki 1. Baudos koeficientas 1 reiškia, kad besimokantysis, norėdamas gauti už atsakymą kreditų, turi pateikti teisingą atsakymą pirmu bandymu. Baudos koeficientas 0 reiškia, kad besimokantysis gali bandyti tiek kartų, kiek nori, ir vis tiek gaus visus balus.';
 $string['penaltyforeachincorrecttry'] = 'Nuobauda už kiekvieną neteisingą bandymą';
-$string['penaltyforeachincorrecttry_help'] = 'Kai klausimai vykdomi naudojant elgseną „Interaktyvus su keliais bandymais“ arba „Adaptuotas režimas“ elgseną, kad besikomantysis kelis kartus bandytų teisingai atsakyti, ši parinktis valdo, kiek jis bus baudžiamas už kiekvieną neteisingą bandymą.
+$string['penaltyforeachincorrecttry_help'] = 'Kai klausimai vykdomi naudojant elgseną „Sąveikaujantis su keliais bandymais“ arba „Adaptuotas režimas“, kad besimokantysis kelis kartus bandytų teisingai atsakyti, ši parinktis valdo, kiek jis bus baudžiamas už kiekvieną neteisingą bandymą.
 
-Nuobauda yra viso klausimo įvertinimo dalis, taigi, jei klausimas yra vertas trijų balų, o nuobauda yra 0,3333333, tada studentas surinks 3 balus, jei teisingai atsakys pirmą kartą, 2, jei teisingai atsakys antrą kartą, ir 1 jei tai pavyksta trečiu bandymu.
+Nuobauda yra viso klausimo įvertinimo dalis, taigi, jei klausimas yra vertas trijų balų, o nuobauda yra 0,3333333, tada besimokantysis surinks 3 balus, jei teisingai atsakys pirmą kartą, 2, jei teisingai atsakys antrą kartą, ir 1 jei tai pavyksta trečiu bandymu.
 
 Kai kuriems klausimams iš kelių dalių ši taškų skaičiavimo logika taikoma atskirai kiekvienai klausimo daliai. Išsami informacija priklauso nuo klausimo tipo ir gali būti sudėtinga, tačiau principas yra suteikti besimokantiesiems nuopelnus už jų parodytas žinias kuo sąžiningiau.';
 $string['permissionedit'] = 'Redaguoti šį klausimą';
@@ -376,9 +376,9 @@ $string['questionbank'] = 'Klausimų bankas';
 $string['questionbanknavigation'] = 'Tretinė klausimų banko navigacija';
 $string['questionbehaviouradminsetting'] = 'Klausimų elgsenos nustatymai';
 $string['questionbehavioursdisabled'] = 'Klausimų elgsenos, kurias išjungti';
-$string['questionbehavioursdisabledexplained'] = 'Išskleidžiamajame meniu įveskite kableliais atskirtą veiksmų, kurių nenorite, sąrašą.';
+$string['questionbehavioursdisabledexplained'] = 'Įveskite kableliais atskirtą elgsenų, kurių nenorite rodyti išskleidžiamajame meniu, sąrašą.';
 $string['questionbehavioursorder'] = 'Klausimų elgsenos tvarka';
-$string['questionbehavioursorderexplained'] = 'Įveskite kableliais atskirtą veiksmų sąrašą tokia tvarka, kokia norite, kad jos būtų rodomos išskleidžiamajame meniu.';
+$string['questionbehavioursorderexplained'] = 'Įveskite kableliais atskirtą elgsenų sąrašą tokia tvarka, kokia jos turi būti rodomos išskleidžiamajame meniu.';
 $string['questioncategories'] = 'Klausimų kategorijos';
 $string['questioncategory'] = 'Klausimų kategorija';
 $string['questioncatsfor'] = '{$a} klausimų kategorijos';

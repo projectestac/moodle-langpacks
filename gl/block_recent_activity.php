@@ -28,7 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['cleanuptask'] = 'Tarefa de limpeza para o bloque de actividades recentes';
 $string['pluginname'] = 'Actividade recente';
 $string['privacy:metadata'] = 'O bloque de actividades recentes contén unha caché de datos almacenados noutro lugar de Moodle.';
-$string['privacy:metadata:block_recent_activity'] = 'Rexistro temporal da actividade docente recente. Retirada após dous días';
+$string['privacy:metadata:block_recent_activity'] = 'Rexistro temporal da actividade recente do profesorado. Elimínase despois de dous días';
 $string['privacy:metadata:block_recent_activity:action'] = 'Acción: creada, actualizada ou eliminada';
 $string['privacy:metadata:block_recent_activity:cmid'] = 'O ID da actividade do curso';
 $string['privacy:metadata:block_recent_activity:courseid'] = 'ID do curso';

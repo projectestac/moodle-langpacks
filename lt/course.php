@@ -77,9 +77,9 @@ $string['coursecommunication_desc'] = 'Numatytoji komunikacijos paslauga naujiem
 $string['coursecontentnotification'] = 'Siųsti pranešimą apie turinio pasikeitimą';
 $string['coursecontentnotification_help'] = 'Pažymėkite šį langelį, jei norite informuoti kursų dalyvius apie šią naują arba pakeistą veiklą ar išteklių. Pranešimą gaus tik tie naudotojai, kurie gali naudotis veikla ar ištekliu.';
 $string['coursecontentnotifnew'] = '{$a->coursename} naujas turinys';
-$string['coursecontentnotifnewbody'] = '<p>{$a->moduletypename} <a href="{$a->link}">{$a->modulename}</a> yra naujas kursas <a href="{$a->courselink}">{$a->coursename}</a>.</p><p><a href="{$a->notificationpreferenceslink}">Pakeisti pranešimų nuostatas</a></p>';
+$string['coursecontentnotifnewbody'] = '<p>Kurse <a href="{$a->courselink}">{$a->coursename}</a> pridėta: {$a->moduletypename} <a href="{$a->link}">{$a->modulename}</a>.</p><p><a href="{$a->notificationpreferenceslink}">Pakeisti pranešimų nuostatas</a></p>';
 $string['coursecontentnotifupdate'] = '{$a->coursename} turinio pakeitimas';
-$string['coursecontentnotifupdatebody'] = '<p>{$a->moduletypename} <a href="{$a->link}">{$a->modulename}</a> buvo pakeistas kurse <a href="{$a->courselink}">{$a->coursename}</a>.</p><p><a href="{$a->notificationpreferenceslink}">Pakeisti pranešimų nuostatas</a></p>';
+$string['coursecontentnotifupdatebody'] = '<p>Kurse <a href="{$a->courselink}">{$a->coursename}</a> pakeista: {$a->moduletypename} <a href="{$a->link}">{$a->modulename}</a>.</p><p><a href="{$a->notificationpreferenceslink}">Pakeisti pranešimų nuostatas</a></p>';
 $string['coursecount'] = 'Kursų kiekis';
 $string['coursenotyetfinished'] = 'Kursas dar nebaigtas';
 $string['coursenotyetstarted'] = 'Kursas dar neprasidėjęs';
@@ -91,18 +91,18 @@ $string['customfield_notvisible'] = 'Niekas';
 $string['customfield_visibility'] = 'Matoma';
 $string['customfield_visibility_help'] = 'Šis nustatymas nustato, kas gali peržiūrėti pasirinktinio lauko pavadinimą ir reikšmę kursų sąraše arba galimame „Mano pagrindinis“ pasirinktinio lauko filtre.';
 $string['customfield_visibletoall'] = 'Visiems';
-$string['customfield_visibletoteachers'] = 'Mokytojams';
+$string['customfield_visibletoteachers'] = 'Dėstytojams';
 $string['customfieldsettings'] = 'Įprasti kurso pasirinktinių laukų nustatymai';
 $string['daystakingcourse'] = 'Dienos kursui';
 $string['defaultsettingscategory'] = 'Numatytieji nustatymai';
 $string['downloadcontent'] = 'Įtraukti į kurso turinio atsisiuntimą';
-$string['downloadcontent_help'] = 'Ar ši veikla arba ištekliai turėtų būti įtraukti į kurso turinio ZIP failą, kurį galima atsisiųsti? Galima pilnai atsisiųsti failą, aplanką, puslapį ir žymą. Visoms kitoms veikloms ir ištekliams atsisiunčiamas tik pavadinimas ir aprašymas. Ši parinktis reikalauja, kad kurso nustatymuose būtų įjungtas kurso turinio atsisiuntimas.
+$string['downloadcontent_help'] = 'Ar ši veikla arba ištekliai turėtų būti įtraukti į kurso turinio ZIP failą, kurį galima atsisiųsti? Galima pilnai atsisiųsti failą, aplanką, puslapį ir teksto ir medijos sritį. Visoms kitoms veikloms ir ištekliams atsisiunčiamas tik pavadinimas ir aprašymas. Ši parinktis reikalauja, kad kurso nustatymuose būtų įjungtas kurso turinio atsisiuntimas.
 
 Šis nustatymas neturi įtakos programos mobiliesiems turinio atsisiuntimui, kai naudojama neprisijungus.';
 $string['downloadcourseconfirmation'] = 'Ketinate atsisiųsti kurso turinio ZIP failą (išskyrus elementus, kurių negalima atsisiųsti, ir failus, didesnius nei {$a}).';
 $string['downloadcoursecontent'] = 'Atsisiųsti kurso turinį';
 $string['downloadcoursecontent_help'] = 'Šis nustatymas nustato ar kurso turinį gali atsisiųsti naudotojai, turintys  šią teisę (pagal numatytuosius nustatymus atsisiųsti kurso turinį gali naudotojai turintys besimokančiojo ar dėstytojo vaidmenį).';
-$string['enabledownloadcoursecontent'] = 'Įgalinti kurso turinio atsisiuntimą';
+$string['enabledownloadcoursecontent'] = 'Įjungti kurso turinio atsisiuntimą';
 $string['errorendbeforestart'] = 'Pabaigos data({$a})  yra prieš kurso pradžios datą.';
 $string['favourite'] = 'Pažymėtas žvaigždute kursas';
 $string['filterbothactive'] = 'Vardas ({$a->first}) Pavardė ({$a->last})';
@@ -112,7 +112,8 @@ $string['filterlastactive'] = 'Pavardė ({$a->last})';
 $string['gotosection'] = 'Eiti į {$a} skyrių';
 $string['gradetopassnotset'] = 'Šiame kurse nėra išlaikymo įvertinimo. Jis gali būti nustatytas kurso įvertinimų elemente (Įvertinimų knygelės nuostatos).';
 $string['hideendedcoursestask'] = 'Slėpti kursus kursų pabaigos datą';
-$string['informationformodule'] = 'Informacija apie {$a} veiklą';
+$string['informationformodule'] = 'Informacija apie veiklą „{$a}“';
+$string['locked'] = 'Užrakinta';
 $string['module'] = 'Veikla';
 $string['namewithlink'] = 'Kategorijos pavadinimas su nuoroda';
 $string['noaccesssincestartinfomessage'] = 'Sveiki, {$a->userfirstname},
@@ -122,7 +123,7 @@ $string['nocourseendtime'] = 'Kursas neturi pabaigos laiko';
 $string['nocoursesections'] = 'Nėra kurso dalies';
 $string['nocoursestudents'] = 'Nėra besimokančiųjų';
 $string['norecentaccessesinfomessage'] = 'Sveiki, {$a->userfirstname},
-<p>yra besimokančiųjų, kurie jau kurį laiką nebuvo apsilankę kurse "{$a->coursename}".</p>';
+<p>yra besimokančiųjų, kurie jau kurį laiką nebuvo apsilankę kurse „{$a->coursename}“.</p>';
 $string['noteachinginfomessage'] = 'Sveiki, {$a->userfirstname},
 <p>kursuose, kurių pradžios data yra kita savaitė, nėra įtraukta dėstytojų ar besimokančiųjų.</p>';
 $string['participants:perpage'] = 'Dalyvių skaičius puslapyje';
@@ -144,7 +145,7 @@ $string['searchactivitiesbyname'] = 'Ieškoti veiklos pagal pavadinimą';
 $string['searchresults'] = 'Paieškos rezultatai: {$a}';
 $string['sectionlink'] = 'Nuolatinė nuoroda';
 $string['showstartedcoursestask'] = 'Rodyti kursus kursų pradžios datą';
-$string['studentsatriskincourse'] = 'Besimokančiųjų, kurie rizikuoja kurse "{$a}", įžvalga';
+$string['studentsatriskincourse'] = 'Besimokančiųjų, kurie rizikuoja kurse „{$a}“, įžvalga';
 $string['studentsatriskinfomessage'] = 'Sveiki, {$a->userfirstname},
 <p>nustatyta, jog besimokantiesiems kurse {$a->coursename} gresia mokymosi pavojus.</p>';
 $string['submitsearch'] = 'Pateikti paiešką';
@@ -174,5 +175,5 @@ $string['targetlabelstudentdropoutyes'] = 'Studentas, kuriam gresia išmetimas';
 $string['targetlabelstudentgradetopassno'] = 'Besimokantysis, kuris greičiausiai pasieks minimalų įvertinimą, kad išlaikytų kursą.';
 $string['targetlabelstudentgradetopassyes'] = 'Besimokantysis rizikuoja negauti minimalaus įvertinimo, kad išlaikytų kursą.';
 $string['targetlabelteachingno'] = 'Kursai rizikuoja neprasidėti';
-$string['targetlabelteachingyes'] = 'Naudotojai, turintys mokymo gebėjimų ir turintys prieigą prie kurso';
+$string['targetlabelteachingyes'] = 'Naudotojai, turintys dėstymo galimybių ir prieigą prie kurso';
 $string['totalactivities'] = 'Veiklos: {$a}';

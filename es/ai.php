@@ -108,11 +108,11 @@ $string['provideractionsettings'] = 'Acciones';
 $string['provideractionsettings_desc'] = 'Seleccione y configure las acciones que {$a} puede realizar en su sitio.';
 $string['providers'] = 'Proveedores';
 $string['providersettings'] = 'Ajustes';
-$string['userpolicy'] = '<h4><b>¡Bienvenido a la nueva función de IA!</h4>
-<p>Esta función de inteligencia artificial (IA) se basa únicamente en modelos de lenguaje extensos (LLM) externos para mejorar su experiencia de aprendizaje y enseñanza. Antes de comenzar a utilizar estos servicios de IA, lea esta política de uso.</p>
-<h4>Precisión del contenido generado por IA</h4>
-<p>La IA puede brindar sugerencias e información útiles, pero su precisión puede variar. Siempre debe verificar la información proporcionada para asegurarse de que sea precisa, completa y adecuada para su situación específica.</p>
-<h4>Cómo se procesan sus datos</h4>
-<p>Esta función de IA utiliza modelos de lenguaje extensos (LLM) externos. Si utiliza esta función, cualquier información o dato personal que comparta se manejará de acuerdo con la política de privacidad de esos LLM. Le recomendamos que lea su política de privacidad para comprender cómo manejarán sus datos. Además, es posible que se guarde un registro de sus interacciones con las funciones de IA en este sitio.</p>
-<p>Si tiene preguntas sobre cómo se procesan sus datos, consulte con sus profesores o con su organización educativa.</p>
+$string['userpolicy'] = '<h4><strong>¡Bienvenido a la nueva función de IA!</strong></h4>
+<p>Esta función de inteligencia artificial (IA) se basa únicamente en modelos extensos de lenguaje (LLM) externos para mejorar su experiencia de aprendizaje y enseñanza. Antes de empezar a utilizar estos servicios de IA, lea esta política de uso.</p>
+<h4><strong>Precisión del contenido generado por IA</strong></h4>
+<p>La IA puede ofrecer sugerencias e información útiles, pero su precisión puede variar. Siempre debe comprobar la información proporcionada para asegurarse de que sea precisa, completa y adecuada para su situación específica.</p>
+<h4><strong>Cómo se tratan sus datos</strong></h4>
+<p>Esta función de IA utiliza modelos extensos de lenguaje (LLM) externos. Si utiliza esta función, cualquier información o dato personal que comparta se tratará de acuerdo con la política de privacidad de dichos LLM. Le recomendamos que lea su política de privacidad para entender cómo tratarán sus datos. Además, es posible que se guarde un registro de sus interacciones con las funciones de IA en este sitio.</p>
+<p>Si tiene preguntas sobre cómo se tratan sus datos, consulte con sus profesores o con su organización educativa.</p>
 <p>Al continuar, reconoce que comprende y acepta esta política.</p>';

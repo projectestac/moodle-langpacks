@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['name'] = 'Gregoriano';
 $string['pluginname'] = 'Tipo de calendario gregoriano';
-$string['privacy:metadata'] = 'O engadido de calendario gregoriano non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de calendario gregoriano non almacena ningún dato persoal.';

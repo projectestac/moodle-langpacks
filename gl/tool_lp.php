@@ -119,7 +119,7 @@ $string['jumptocompetency'] = 'Ir á competencia';
 $string['jumptouser'] = 'Ir ao usuario';
 $string['learningplancompetencies'] = 'Competencias do plan de aprendizaxe';
 $string['learningplans'] = 'Plans de aprendizaxe';
-$string['levela'] = 'Nivel';
+$string['levela'] = 'Nivel {$a}';
 $string['linkcompetencies'] = 'Relacionar competencias';
 $string['linkcompetency'] = 'Relacionar competencia';
 $string['linkedcompetencies'] = 'Competencias relacionadas';
@@ -136,11 +136,11 @@ $string['modcompetencies'] = 'Competencias do curso';
 $string['modcompetencies_help'] = 'Competencias do curso relacionadas con esta actividade.';
 $string['move'] = 'Mover';
 $string['movecompetency'] = 'Mover a competencia';
-$string['movecompetencyafter'] = 'Mover a competencia após «{$a}»';
+$string['movecompetencyafter'] = 'Mover a competencia despois de «{$a}»';
 $string['movecompetencyframework'] = 'Mover o marco de competencias';
 $string['movecompetencytochildofselfwillresetrules'] = 'Mover a competencia eliminará a súa propia regra e as regras estabelecidas para o seu pai e destino. Quere continuar?';
 $string['movecompetencywillresetrules'] = 'Mover a competencia eliminará as regras estabelecidas para o seu pai e destino. Quere continuar?';
-$string['moveframeworkafter'] = 'Mover o marco de competencias após «{$a}»';
+$string['moveframeworkafter'] = 'Mover o marco de competencias despois de «{$a}»';
 $string['movetonewparent'] = 'Resituar';
 $string['myplans'] = 'Os meus plans de aprendizaxe';
 $string['nfiles'] = '{$a} ficheiro(s)';
@@ -198,7 +198,7 @@ $string['reviewer'] = 'Revisor';
 $string['reviewstatus'] = 'Estado da revisión';
 $string['savechanges'] = 'Gardar os cambios';
 $string['scale'] = 'Escala';
-$string['scale_help'] = 'Unha escala determina como se mide o pericia nunha competencia. Após seleccionar unha escala, cómpre configurala
+$string['scale_help'] = 'Unha escala determina como se mide o pericia nunha competencia. Despois de seleccionar unha escala, cómpre configurala
 
 * O elemento seleccionado como «Predeterminado» é a cualificación que se dá cando se completa unha competencia automaticamente.
 * O(s) elemento(s) seleccionado(s) como «Competente» indican que valor(es) marcarán as competencias como pericia cando se valoran.';

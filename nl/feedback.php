@@ -88,8 +88,8 @@ Kies in het formulier waarmee je de nieuwe vraag maakt de vraag in de lijst "Han
 <ol>
 <li>Vraag 1: Heb je een auto? Ja/Nee</li>
 <li>Paginascheiding</li>
-<li>Vraag 2: Welke kleur heeft jouw auto? (deze vraag hangt af van vraag 1 met antwoord=Ja)</li>
-<li>Vraag 3: Waarom heb je geen auto? (deze vraag hangt af van vraag 1 met antwoord=Nee)</li>
+<li>Vraag 2: Welke kleur heeft jouw auto? <br/>(deze vraag hangt af van vraag 1 met antwoord=Ja)</li>
+<li>Vraag 3: Waarom heb je geen auto? <br />(deze vraag hangt af van vraag 1 met antwoord=Nee)</li>
 <li>... andere vragen</li>
 </ol>';
 $string['dependitem'] = 'Hangt af van vraag';
@@ -111,8 +111,8 @@ $string['emailteachermail'] = '{$a->username} heeft het feedbackformulier \'{$a-
 Je kunt het hier bekijken:
 
 {$a->url}';
-$string['emailteachermailhtml'] = '<p>{$a->username} heeft het feedbackformulier <i>\'{$a->feedback}\'</i> ingevuld en opgestuurd.</p><p>
-Je kunt het <a href="{$a->url}">hier</a> bekijken.<p>';
+$string['emailteachermailhtml'] = '<p>{$a->username} heeft het feedbackformulier <i>\'{$a->feedback}\'</i> ingevuld en opgestuurd.</p>
+<p>Je kunt het <a href="{$a->url}">hier</a> bekijken.</p>';
 $string['entries_saved'] = 'Je antwoorden zijn bewaard.';
 $string['eventresponsedeleted'] = 'Antwoord verwijderd';
 $string['eventresponsesubmitted'] = 'Antwoord ingestuurd';
@@ -232,7 +232,7 @@ $string['pagebreak'] = 'Paginascheiding';
 $string['pluginadministration'] = 'Feedback beheer';
 $string['pluginname'] = 'Feedbackformulier';
 $string['position'] = 'Positie';
-$string['previewquestions'] = 'Vragen bekijken';
+$string['previewquestions'] = 'Voorbeeldweergave van vragen';
 $string['previous_page'] = 'Vorige pagina';
 $string['privacy:metadata:completed'] = 'Gegevens over de inzendingen voor de feedback';
 $string['privacy:metadata:completed:anonymousresponse'] = 'Of de inzending anoniem gebruikt moet worden.';
@@ -262,7 +262,7 @@ $string['save_as_new_item'] = 'Bewaar als nieuwe vraag';
 $string['save_as_new_template'] = 'Opslaan als nieuw sjabloon';
 $string['save_entries'] = 'Verzend je antwoorden';
 $string['save_item'] = 'Bewaar vraag';
-$string['saving_failed'] = 'Opslaan mislukt';
+$string['saving_failed'] = 'Bewaren mislukt';
 $string['search:activity'] = 'Feedback - activiteitsinformatie';
 $string['search_course'] = 'Zoek cursus';
 $string['searchcourses'] = 'Zoek cursussen';

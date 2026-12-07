@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['courseactivities'] = 'Categorías, cursos, e actividades de curso';
+$string['courseactivities'] = 'Categorías, cursos e actividades dos cursos';
 $string['courses'] = 'Categorías e cursos';
 $string['coursestructures'] = 'Categorías, cursos e estruturas de curso';
 $string['enabledockdesc'] = 'Permitirlle ao usuario ancorar este bloque';
@@ -36,8 +36,8 @@ $string['navigation:addinstance'] = 'Engadir un novo bloque de navegación';
 $string['navigation:myaddinstance'] = 'Engadir un novo bloque de navegación ao Taboleiro';
 $string['pluginname'] = 'Navegación';
 $string['privacy:metadata'] = 'O bloque de navegación só amosa datos almacenados noutros lugares.';
-$string['trimlength'] = 'Cantos caracteres recortar';
-$string['trimmode'] = 'Modo recorte';
+$string['trimlength'] = 'Número de caracteres aos que recortar';
+$string['trimmode'] = 'Modo de recorte';
 $string['trimmodecenter'] = 'Recortar caracteres dende o centro';
 $string['trimmodeleft'] = 'Recortar caracteres dende a esquerda';
 $string['trimmoderight'] = 'Recortar caracteres dende a dereita';

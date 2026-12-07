@@ -138,7 +138,7 @@ $string['synchronizeyesdisplay'] = 'Synchroniseer en toon de gedeelde datasetsna
 $string['tolerance'] = 'Tolerantie ±';
 $string['tolerancetype'] = 'Type';
 $string['trueanswerinsidelimits'] = 'Juist antwoord: {$a->correct} binnen de limieten van waar-waarde {$a->true}';
-$string['trueansweroutsidelimits'] = '<span class="error">FOUT - Juist antwoord:{$a->correct} buiten limieten van waar-waarde {$a->true}</span';
+$string['trueansweroutsidelimits'] = '<span class="error">FOUT - Juist antwoord: {$a->correct} buiten limieten van waar-waarde {$a->true}</span>';
 $string['uniform'] = 'Uniform';
 $string['uniformbit'] = 'decimalen, van een uniforme distributie';
 $string['unsupportedformulafunction'] = 'De functie {$a} wordt niet ondersteund';

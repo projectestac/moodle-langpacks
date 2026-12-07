@@ -25,7 +25,17 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['customfield'] = 'Campos personalizados en preguntas';
-$string['customfields:configurecustomfields'] = 'Configurar campos personalizados';
-$string['customfields:viewhiddencustomfields'] = 'Ver campos personalizados ocultos';
-$string['pluginname'] = 'Campos personalizados en preguntas';
+$string['customfield'] = 'Campos personalizados das preguntas';
+$string['customfield_islocked'] = 'Bloqueado';
+$string['customfield_islocked_help'] = 'Se o campo está bloqueado, só os usuarios coa capacidade de cambiar os campos personalizados bloqueados poderán cambialo nos axustes da pregunta.';
+$string['customfield_notvisible'] = 'Ninguén';
+$string['customfield_visibility'] = 'Visíbel para';
+$string['customfield_visibility_help'] = 'Este axuste determina quen pode ver o nome e o valor do campo personalizado.';
+$string['customfield_visibletoall'] = 'Todos';
+$string['customfield_visibletoteachers'] = 'Profesorado';
+$string['customfields:changelockedcustomfields'] = 'Cambiar os campos personalizados bloqueados';
+$string['customfields:configurecustomfields'] = 'Configurar os campos personalizados';
+$string['customfields:viewhiddencustomfields'] = 'Ver os campos personalizados agochados';
+$string['customfieldsettings'] = 'Axustes comúns dos campos personalizados das preguntas';
+$string['pluginname'] = 'Campos personalizados das preguntas';
+$string['privacy:metadata'] = 'O complemento do banco de preguntas Campos personalizados das preguntas non almacena ningún dato persoal.';

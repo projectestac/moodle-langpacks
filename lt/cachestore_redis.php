@@ -26,6 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['ca_file'] = 'CA failo kelias';
+$string['ca_file_help'] = 'Sertifikavimo institucijos failo vieta vietinėje failų sistemoje';
 $string['clustermode'] = 'Klasterio režimas';
 $string['clustermode_help'] = 'Įjungus klasterio režimą, bus naudojama Redis Cluster funkcija, leidžianti jūsų serveriui aptarnauti kelis serverius ir vienu metu apdoroti lygiagrečias užklausas.';
 $string['clustermodeunavailable'] = 'Redis Cluster šiuo metu nepasiekiamas. Įsitikinkite, kad PHP Redis plėtinys palaiko Redis Cluster funkcijas.';

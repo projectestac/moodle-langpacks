@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['news_items:addinstance'] = 'Engadir un novo bloque de últimas novas';
-$string['news_items:myaddinstance'] = 'Engadir un novo bloque de últimas novas ao Taboleiro';
-$string['pluginname'] = 'Últimas noticias';
-$string['privacy:metadata'] = 'O bloque de últimas novas amosa só os datos almacenados no foro e non almacena os datos por si mesmo.';
+$string['news_items:addinstance'] = 'Engadir un novo bloque de últimos anuncios';
+$string['news_items:myaddinstance'] = 'Engadir un novo bloque de últimos anuncios ao Taboleiro';
+$string['pluginname'] = 'Últimos anuncios';
+$string['privacy:metadata'] = 'O bloque Últimos anuncios só amosa datos almacenados no foro e non garda datos por si mesmo.';

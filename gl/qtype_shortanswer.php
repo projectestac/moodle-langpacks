@@ -25,25 +25,25 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['addmoreanswerblanks'] = 'En branco para {no} respostas máis';
+$string['addmoreanswerblanks'] = 'Espazos para {no} respostas máis';
 $string['answer'] = 'Resposta: {$a}';
-$string['answermustbegiven'] = 'Debe introducir unha resposta se hai unha cualificación ou comentario.';
+$string['answermustbegiven'] = 'Debe introducir unha resposta se hai unha cualificación ou comentarios.';
 $string['answerno'] = 'Resposta {$a}';
 $string['caseno'] = 'Non, distinguir as maiúsculas das minúsculas non é importante';
 $string['casesensitive'] = 'Distinguir maiúsculas de minúsculas';
-$string['caseyes'] = 'Si, o tipo de letra maiúsculas/minúsculas debe coincidir';
+$string['caseyes'] = 'Si, as maiúsculas e as minúsculas deben coincidir';
 $string['correctansweris'] = 'A resposta correcta é: {$a}';
-$string['correctanswers'] = 'Corrixir as respostas';
-$string['filloutoneanswer'] = 'Forneza polo menos unha resposta posíbel. As respostas deixadas en branco non se utilizan. O «*» pódese utilizar como comodín para substituír calquera carácter. A primeira resposta coincidente utilizarase para determinar a puntuación e o comentario.';
+$string['correctanswers'] = 'Respostas correctas';
+$string['filloutoneanswer'] = 'Debe fornecer polo menos unha resposta posíbel. As respostas que se deixen en branco non se usarán. Pódese usar «*» como comodín para coincidir con calquera carácter. A primeira resposta coincidente usarase para determinar a puntuación e os comentarios.';
 $string['notenoughanswers'] = 'Este tipo de pregunta require cando menos {$a} respostas';
 $string['pleaseenterananswer'] = 'Introduza unha resposta.';
 $string['pluginname'] = 'Resposta curta';
-$string['pluginname_help'] = 'En resposta á unha pregunta (que pode incluír unha imaxe) o que responde escribe unha palabra ou unha frase curta. Pode haber varias respostas posíbeis, cada unha cunha cualificación diferente. Se a «Distinción entre maiúsculas e minúsculas» está seleccionada, pode ter diferentes puntuacións para «Palabra» e «palabra».';
-$string['pluginname_link'] = 'pregunta/tipo/resposta_curta';
+$string['pluginname_help'] = 'En resposta a unha pregunta (que pode incluír unha imaxe), a persoa que responde escribe unha palabra ou unha frase curta. Pode haber varias respostas correctas posíbeis, cada unha cunha cualificación diferente. Se se selecciona a opción «Distinguir maiúsculas de minúsculas», pódense ter puntuacións diferentes para «Palabra» e «palabra».';
+$string['pluginname_link'] = 'question/type/shortanswer';
 $string['pluginnameadding'] = 'Engadindo unha pregunta de resposta curta';
 $string['pluginnameediting'] = 'Editando unha pregunta de resposta curta';
-$string['pluginnamesummary'] = 'Permitirlle unha resposta de unha ou unhas poucas palabras que se cualifican comparando contra varios modelos de resposta, que pode conter comodíns.';
+$string['pluginnamesummary'] = 'Permite unha resposta dunha ou varias palabras que se cualifica comparándoa con varios modelos de resposta, que poden conter comodíns.';
 $string['privacy:metadata'] = 'O complemento de tipo de pregunta de resposta curta permite aos autores de preguntas estabelecer opcións predeterminadas como preferencias do usuario.';
-$string['privacy:preference:defaultmark'] = 'A marca predeterminada estabelecida para unha determinada pregunta.';
+$string['privacy:preference:defaultmark'] = 'A puntuación predeterminada estabelecida para unha pregunta.';
 $string['privacy:preference:penalty'] = 'A penalización por cada intento incorrecto cando se executan preguntas mediante o comportamento «Interactivo con intentos múltiples» ou «Modo adaptativo».';
 $string['privacy:preference:usecase'] = 'Indica se as respostas deben distinguir entre maiúsculas e minúsculas.';

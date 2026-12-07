@@ -36,6 +36,6 @@ $string['customfield_visibletoteachers'] = 'Dėstytojai';
 $string['customfields:changelockedcustomfields'] = 'Pakeisti užrakintus pasirinktinius laukus';
 $string['customfields:configurecustomfields'] = 'Konfigūruoti pasirinktinius laukus';
 $string['customfields:viewhiddencustomfields'] = 'Peržiūrėti paslėptus pasirinktinius laukus';
-$string['customfieldsettings'] = 'Įprastų klausimų tinkintų laukų nustatymai';
+$string['customfieldsettings'] = 'Įprastų klausimų pasirinktinių laukų nustatymai';
 $string['pluginname'] = 'Klausimo pasirinktiniai laukai';
 $string['privacy:metadata'] = 'Klausimo pasirinktinių laukų klausimų banko papildinys nesaugo jokių asmeninių duomenų.';

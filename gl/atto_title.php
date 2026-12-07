@@ -31,5 +31,5 @@ $string['h5'] = 'Título (pequeno)';
 $string['p'] = 'Parágrafo';
 $string['pluginname'] = 'Estilos de parágrafo';
 $string['pre'] = 'Preformatado';
-$string['privacy:metadata'] = 'O engadido atto_title non almacena datos persoais.';
+$string['privacy:metadata'] = 'O complemento atto_title non almacena datos persoais.';
 $string['title'] = 'Estilos de parágrafo';

@@ -28,7 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['buffersize'] = 'Escribir tamaño de buffer';
 $string['jsonformat'] = 'Formato JSON';
 $string['jsonformat_desc'] = 'Utilizar el formato JSON estándar en lugar de los datos serializados de PHP en el campo \'otro\' de la base de datos.';
-$string['pluginname'] = 'Log estándar';
+$string['pluginname'] = 'Registro estándar';
 $string['pluginname_desc'] = 'Un complemento que registra las entradas en una tabla de base de datos de Moodle';
 $string['privacy:metadata:log'] = 'Una colección de eventos pasados';
 $string['privacy:metadata:log:anonymous'] = 'Si el evento se marcó como anónimo';

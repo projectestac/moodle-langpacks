@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['actlogshdr'] = 'Galimos žurnalų saugyklos';
-$string['configlogplugins'] = 'Įgalinkite visus reikalingus papildinius ir sutvarkykite juos atitinkama tvarka.';
+$string['configlogplugins'] = 'Įjunkite visus reikalingus papildinius ir sutvarkykite juos atitinkama tvarka.';
 $string['exportlog'] = 'Eksportuojant įtraukti žurnalus';
 $string['exportlogdetail'] = 'Eksportuojant įtraukti su naudotoju susijusius žurnalus.';
 $string['logging'] = 'Veiklos žurnalai';

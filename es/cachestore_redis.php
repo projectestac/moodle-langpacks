@@ -28,7 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['ca_file'] = 'Ruta de archivo CA (Autoridad de Certificación)';
 $string['ca_file_help'] = 'Localización de archivo Autoridad de Certificación en sistema de archivos local';
 $string['clustermode'] = 'Modo Cluster';
-$string['clustermode_help'] = 'Habilitar el modo cluster ejecutará la función de cluster Redis, permitiendo a su servidor multiplicar servidores para manejar solicitudes concurrentes simultáneamente.';
+$string['clustermode_help'] = 'Habilitar el modo clúster ejecutará la función de clúster de Redis, lo que permite que su servidor dé servicio a múltiples servidores para gestionar solicitudes concurrentes de forma simultánea.';
 $string['clustermodeunavailable'] = 'El cluster Redis ahora no está disponible. Por favor, asegúrese de que la extensión Redis PHP soporte la funcionalidad Redis Cluster.';
 $string['compressor_none'] = 'Sin compresión.';
 $string['compressor_php_gzip'] = 'Utilizar compresión gzip.';

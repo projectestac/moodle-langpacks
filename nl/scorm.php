@@ -64,11 +64,7 @@ $string['autocommit'] = 'Automatisch insturen';
 $string['autocommit_help'] = 'Indien ingeschakeld zullen SCORM-gegevens automatisch bewaard worden in de databank. Nuttig voor SCORM-objecten die hun data niet regelmatig bewaren.';
 $string['autocommitdesc'] = 'Automatisch SCORM-gegevens bewaren als het SCORM-pakket dat niet doet.';
 $string['autocontinue'] = 'Ga automatisch verder';
-$string['autocontinue_help'] = '<p><b>Automatisch verdergaan</b></p>
-
-<p>Als deze instelling op Ja staat, dan zal, wanneer een SCO en "close communication" methode aanroept, de volgende SCO automatisch starten.</p>
-
-<p>Als dit op Nee staat, moeten de gebruikers op de "Ga verder"-knop klikken om verder te gaan.</p>';
+$string['autocontinue_help'] = 'Indien deze optie is ingeschakeld, worden de volgende leerobjecten automatisch gestart; anders moet de knop ‘Doorgaan’ worden gebruikt.';
 $string['autocontinuedesc'] = 'Indien ingeschakeld worden opeenvolgende leerobjecten automatisch gestart. Anders moet de Ga verder-knop gebruikt worden.';
 $string['averageattempt'] = 'Gemiddelde van pogingen';
 $string['badarchive'] = 'Je moet een geldig zip-bestand geven';
@@ -199,11 +195,7 @@ $string['gradesum'] = 'Totaalcijfer';
 $string['height'] = 'Hoogte';
 $string['hidden'] = 'Verborgen';
 $string['hidebrowse'] = 'Verberg voorproeven';
-$string['hidebrowse_help'] = '<p>Als deze optie op ja wordt gezet, dan zal de leerling niet de mogelijkheid hebben een SCORM/AICC pakket in voorproefmodus te bekijken.</p>
-
-<p>Als deze optie op nee wordt gezet, zal de leerling er voor kunnen kiezen om in voorproefmodus de activiteit te bekijken zonder registratie van zijn resultaten of de activiteit te starten met registratie.</p>
-
-<p>Wanneer een leerobject volledig is bekeken in voorproefmodus, dan wordt het gemarkeerd met een <img src="<?php echo $CFG->wwwroot.\'/mod/scorm/pix/browsed.gif\' ?>" alt="<?php print_string(\'browsed\',\'scorm\') ?>" title="<?php print_string(\'browsed\',\'scorm\') ?>" /> Activiteit bekeken-icoon.</p>';
+$string['hidebrowse_help'] = 'Met de voorbeeldmodus kan een leerling door een activiteit bladeren alvorens een poging te ondernemen. Als de voorbeeldmodus is uitgeschakeld, dan is de voorbeeldknop verborgen.';
 $string['hidebrowsedesc'] = 'Met de voorbeeldmodus kan een leerling de activiteit bekijken voor hij die probeert.';
 $string['hideexit'] = 'Verberg de uitgang-link';
 $string['hidereview'] = 'Verberg de knop voor herzien';
@@ -405,19 +397,11 @@ $string['selectnone'] = 'Selecteer niets';
 $string['show'] = 'Toon';
 $string['sided'] = 'Aan de zijkant';
 $string['skipview'] = 'Leerlingen slaan inhoudspagina over';
-$string['skipview_help'] = '<p>Als je een pakketje toevoegd met maar één leerobject er in, dan kun je er voor kiezen om automatisch de inhoudsopgave niet te tonen..</p>
-
-<p>Je kunt kiezen uit:
-   <ul>
-       <li><strong>Nooit</strong> - de inhoudsopgave nooit overslaan</li>
-       <li><strong>Eerste toegang</strong> enkel de eerste keer de inhoudsopgave overslaan</li>
-       <li><strong>Always</strong> - de inhoudsopgave altijd overslaan</li>
-   </ul>
-</p>';
+$string['skipview_help'] = 'Met deze instelling wordt bepaald of de pagina met de inhoudsstructuur ooit mag worden overgeslagen (niet weergegeven). Als het pakket slechts één leerobject bevat, kan de pagina met de inhoudsstructuur altijd worden overgeslagen.';
 $string['skipviewdesc'] = 'Deze instelling bepaalt de standaard voor wanneer inhoudsstructuur van een pagina moet overgeslagen worden';
 $string['slashargs'] = 'WAARSCHUWING: slash arguments is uitgeschakeld op deze site. Daardoor kunnen sommige objecten niet werken zoals verwacht!';
 $string['stagesize'] = 'Frame- / venstergrootte';
-$string['stagesize_help'] = '<p>Deze twee instellingen bepalen hoe groot het venster zal zijn waarin het leerobject getoond wordt.</p>';
+$string['stagesize_help'] = 'Deze twee instellingen bepalen hoe groot het venster zal zijn waarin het leerobject getoond wordt.';
 $string['started'] = 'Gestart op';
 $string['status'] = 'Status';
 $string['statusbar'] = 'Toon statusbalk';
@@ -441,21 +425,21 @@ $string['trackid'] = 'ID';
 $string['trackid_help'] = 'Dit is de identificatie, ingesteld door je SCORM-pakket, voor deze vraag. De SCORM-specificatie staat niet toe om de volledige vraagtekst hier te gebruiken.';
 $string['trackingloose'] = 'WAARSCHUWING: de gegevens voor opvolging van dit SCORM/AICC-pakket zullen verloren gaan';
 $string['tracklatency'] = 'Vertraging';
-$string['tracklatency_help'] = 'De tijd die verlopen is tussen het beschikbaar maken <br />van de interactie voor de leerling en <br />het moment van het eerste antwoord.';
+$string['tracklatency_help'] = 'De tijd die verlopen is tussen het beschikbaar maken van de interactie voor de leerling en het moment van het eerste antwoord.';
 $string['trackpattern'] = 'Patroon';
 $string['trackpattern_help'] = 'Dit is wat een juist antwoord op deze vraag zou zijn. Dit toont het antwoord van de leerling niet.';
 $string['trackresponse'] = 'Antwoord';
 $string['trackresponse_help'] = 'Dit is het antwoord dat de leerling gaf op deze vraag';
 $string['trackresult'] = 'Resultaat';
-$string['trackresult_help'] = 'Resultaat gebaseerd op het antwoord van de leerling <br /> en het juiste resultaat';
+$string['trackresult_help'] = 'Toont of de leerling een juist antwoord gegeven heeft.';
 $string['trackscoremax'] = 'Maximale score';
 $string['trackscoremax_help'] = 'Maximale waarde in het bereik van de ruwe score';
 $string['trackscoremin'] = 'Minimale score';
 $string['trackscoremin_help'] = 'Minimumwaarde in het bereik van de ruwe score';
 $string['trackscoreraw'] = 'Ruwe score';
-$string['trackscoreraw_help'] = 'Getal dat de performantie van de leerling weergeeft<br />relatief tot het bereik aangegeven door de minimum- en maximumwaarde';
+$string['trackscoreraw_help'] = 'Getal dat de performantie van de leerling weergeeft relatief tot het bereik aangegeven door de minimum- en maximumwaarde';
 $string['tracksuspenddata'] = 'Pauzegegevens';
-$string['tracksuspenddata_help'] = 'Maakt plaats om gegevens te bewaren en op te vragen <br />tussen twee sessies.';
+$string['tracksuspenddata_help'] = 'Maakt plaats om gegevens te bewaren en op te vragen tussen twee sessies.';
 $string['tracktime'] = 'Tijd';
 $string['tracktime_help'] = 'Moment waarop de poging was gestart';
 $string['tracktype'] = 'Type';

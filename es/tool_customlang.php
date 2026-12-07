@@ -86,7 +86,7 @@ $string['placeholder'] = 'Marcadores de posición';
 $string['placeholder_help'] = 'Las variables son elementos especiales, como \'{$a}\' o \'{$a->algo_más}\' dentro de una cadena. Se reemplazan con un valor cuando se aplica la cadena .
 
 Es importante copiarlas exactamente igual a como están en la cadena original. No las traduzca ni cambie su estructura interna.';
-$string['placeholderwarning'] = 'Las cadenas contienen marcadores de posicion';
+$string['placeholderwarning'] = 'Las cadenas contienen marcadores de posición';
 $string['pluginname'] = 'Personalización del idioma';
 $string['privacy:metadata'] = 'El complemento de personalización de idioma no almacena ningún dato personal.';
 $string['savecheckin'] = 'Guardar los cambios del paquete de idioma';

@@ -76,8 +76,8 @@ $string['expirymessageenrollerbody'] = 'Savarankiška registracija į kursą "{$
 
 Norėdami pratęsti jų registraciją, eikite {$a->extendurl}';
 $string['expirymessageenrollersubject'] = 'Savarankiškos registracijos galiojimo pranešimas';
-$string['expirynotifyall'] = 'Registruojantis ir įregistruotas naudotojas';
-$string['expirynotifyenroller'] = 'Tiktai registruojantis';
+$string['expirynotifyall'] = 'Dėstytojas ir įregistruotas naudotojas';
+$string['expirynotifyenroller'] = 'Tik dėstytojas';
 $string['groupkey'] = 'Naudoti grupinės registracijos raktus';
 $string['groupkey_desc'] = 'Naudoti grupinės registracijos raktus pagal numatytuosius nustatymus.';
 $string['groupkey_help'] = 'Šalia prieigos prie kursų apribojimo tik tiems, kas žino raktą, papildomai naudojamas grupinės registracijos raktas reikš, kad naudotojai bus automatiškai įtraukiami į grupę, kai įsiregistruos į kursus. Norint naudoti grupinės registracijos raktą, registracijos raktas turi būti nurodytas ir kursų, ir grupės parametruose';

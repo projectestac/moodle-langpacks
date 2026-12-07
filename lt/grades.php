@@ -50,7 +50,7 @@ $string['aggregateonlygraded_help'] = 'Tuščias įvertinimas yra toks įvertini
 $string['aggregateoutcomes'] = 'Įtraukti rezultatus į agregavimą';
 $string['aggregateoutcomes_help'] = 'Jei įjungta, rezultatai įtraukiami į agregavimą. Dėl to gali gautis nenumatyta kategorijos bendroji suma.';
 $string['aggregatesonly'] = 'Rodyti tik sumas';
-$string['aggregatesubcatsupgradedgrades'] = 'Pastaba: agregavimo nustatymas „Agregavimas, įskaitant subkategorijas“ buvo pašalintas atnaujinant svetainę. Kadangi šiame kurse anksčiau buvo naudojamas „Agregavimo informacija, įskaitant subkategorijas“, rekomenduojama peržiūrėti šį pakeitimą įverčių knygelėje.';
+$string['aggregatesubcatsupgradedgrades'] = 'Pastaba: agregavimo nustatymas „Agregavimas, įskaitant subkategorijas“ buvo pašalintas atnaujinant svetainę. Kadangi šiame kurse anksčiau buvo naudojamas „Agregavimo informacija, įskaitant subkategorijas“, rekomenduojama peržiūrėti šį pakeitimą įvertinimų knygelėje.';
 $string['aggregatesum'] = 'Natūralus';
 $string['aggregateweightedmean'] = 'Svertinis įvertinimų vidurkis';
 $string['aggregateweightedmean2'] = 'Paprastasis svertinis įvertinimų vidurkis';
@@ -66,18 +66,18 @@ $string['aggregation_help'] = 'Agregavimas nustato, kaip jungiami kategorijos į
 $string['aggregation_link'] = 'grade/aggregation';
 $string['aggregationcoef'] = 'Agregavimo keoficientas';
 $string['aggregationcoefextra'] = 'Papildomas kreditas';
-$string['aggregationcoefextra_help'] = 'Jei agregavimas yra „Natūralus“ arba „Paprastas svertinis vidurkis“ ir pažymėtas papildomo kredito žymimasis laukelis, įvertinimo elemento maksimalus balas nepridedamas prie kategorijos maksimalaus įvertinimo. Taip atsiras galimybė gauti maksimalų įvertinimą kategorijoje, neturint maksimalaus įvertinimo visuose įverčių punktuose. Jei svetainės administratorius įgalino balus, viršijančius maksimalų leistiną, gali būti ir aukštesnių už maksimumą įvertinimų.
+$string['aggregationcoefextra_help'] = 'Jei agregavimas yra „Natūralus“ arba „Paprastas svertinis vidurkis“ ir pažymėtas papildomo kredito žymimasis laukelis, įvertinimo elemento maksimalus balas nepridedamas prie kategorijos maksimalaus įvertinimo. Taip atsiras galimybė gauti maksimalų įvertinimą kategorijoje, neturint maksimalaus įvertinimo visuose įvertinimų punktuose. Jei svetainės administratorius įjungė balus, viršijančius maksimalų leistiną, gali būti ir aukštesnių už maksimumą įvertinimų.
 
-Jei agregavimas yra „Įvertinimų vidurkis (su papildomais kreditais)“, o papildomas kreditas nustatytas didesnis nei nulis, papildomas kreditas yra koeficientas, iš kurio įvertis padauginamas prieš pridedant jį prie bendros sumos, apskaičiavus vidurkį.';
+Jei agregavimas yra „Įvertinimų vidurkis (su papildomais kreditais)“, o papildomas kreditas nustatytas didesnis nei nulis, papildomas kreditas yra koeficientas, iš kurio įvertinimas padauginamas prieš pridedant jį prie bendros sumos, apskaičiavus vidurkį.';
 $string['aggregationcoefextra_link'] = 'grade/aggregation';
 $string['aggregationcoefextrasum'] = 'Papildomas kreditas';
 $string['aggregationcoefextrasum_help'] = 'Jei pažymėtas žymimasis langelis „Papildomas kreditas“, maksimalus įvertinimo elemento įvertinimas nepridedamas prie maksimalaus kategorijos įvertinimo, todėl yra galimybė gauti maksimalų kategorijos įvertinimą (arba didesnį nei maksimalus įvertinimą, jei tai leidžia svetainės administratorius) neturint maksimalaus įvertinimo visuose įvertinimo elementuose.';
 $string['aggregationcoefextrasum_link'] = 'grade/aggregation';
 $string['aggregationcoefextrasumabbr'] = '+';
-$string['aggregationcoefextraweight'] = 'Papildomo kredito svarba';
+$string['aggregationcoefextraweight'] = 'Papildomo kredito svoris';
 $string['aggregationcoefextraweight_help'] = 'Jei papildomo kredito svoris nustatytas didesnis už nulį, sumuojant įvertinimas laikomas papildomu kreditu. Skaičius yra koeficientas, iš kurio dauginamas įvertinimas prieš pridedant jį prie bendros sumos, kad būtų apskaičiuotas vidurkis.';
 $string['aggregationcoefextraweight_link'] = 'grade/aggregation';
-$string['aggregationcoefweight'] = 'Elemento svarba';
+$string['aggregationcoefweight'] = 'Elemento svoris';
 $string['aggregationcoefweight_help'] = 'Elemento svarba naudojama agreguojant kategoriją, kad padarytų įtaką elemento svarbai palyginti su kitais tos pačios kategorijos įverčių elementais.';
 $string['aggregationcoefweight_link'] = 'grade/aggregation';
 $string['aggregationhintdropped'] = '( Praleistas )';
@@ -98,7 +98,7 @@ $string['autosort'] = 'Automatinis rikiavimas';
 $string['availableidnumbers'] = 'Galimi ID numeriai';
 $string['average'] = 'Vidurkis';
 $string['averagesdecimalpoints'] = 'Stulpelio vidurkių dešimtainės skiltys';
-$string['averagesdecimalpoints_help'] = 'Šis nustatymas apibrėžia, kiek skaitmenų po kablelio turi būti rodoma kiekvienam vidurkiui, arba ar naudojamas (paveldėtas) bendras kategorijos ar įverčio elemento dešimtainių ženklų nustatymas.';
+$string['averagesdecimalpoints_help'] = 'Šis nustatymas apibrėžia, kiek skaitmenų po kablelio turi būti rodoma kiekvienam vidurkiui, arba ar naudojamas (paveldėtas) bendras kategorijos ar įvertinimo elemento dešimtainių ženklų nustatymas.';
 $string['averagesdisplaytype'] = 'Stulpelio vidurkių rodymo tipas';
 $string['averagesdisplaytype_help'] = 'Šis parametras nustato, ar vidurkis bus rodomas kaip tikrieji įverčiai, procentai ar raidės arba ar bus naudojamas (paveldimas) kategorijos ar įverčio elemento rodymo tipas.';
 $string['backupwithoutgradebook'] = 'Atsarginėje kopijoje nėra įvertinimų knygelės konfigūracijos';
@@ -152,8 +152,8 @@ $string['creatinggradebooksettings'] = 'Įvertinimų knygelės parametrų kūrim
 $string['csv'] = 'CSV';
 $string['currentparentaggregation'] = 'Dabartinis pirminis agregavimas';
 $string['curveto'] = 'Kreivė';
-$string['decimalpoints'] = 'Bendras skaičius po kablelio';
-$string['decimalpoints_help'] = 'Šis nustatymas apibrėžia kiekvieno įverčio skaitmenų po kablelio skaičių. Tai neturi įtakos įverčių skaičiavimams, kurie atliekami 5 skaitmenų po kablelio tikslumu.';
+$string['decimalpoints'] = 'Bendras skaitmenų po kablelio skaičius';
+$string['decimalpoints_help'] = 'Šis nustatymas apibrėžia kiekvieno įvertinimo skaitmenų po kablelio skaičių. Tai neturi įtakos įvertinimų skaičiavimams, kurie atliekami 5 skaitmenų po kablelio tikslumu.';
 $string['default'] = 'Numatyta';
 $string['defaultprev'] = 'Numatyta ({$a})';
 $string['deletecategory'] = 'Naikinti kategoriją';
@@ -166,8 +166,8 @@ $string['displaypoints'] = 'Rodyti taškus';
 $string['displayweighted'] = 'Rodyti svertinius įvertinimus';
 $string['droplow'] = 'Praleisti žemiausią';
 $string['droplow_help'] = 'Šis parametras įjungia nurodytą žemiausių įverčių, kurie nebus įtraukiami į agregavimą, skaičių.';
-$string['droplowestvalue'] = 'Nustatyti žemiausią kritimo vertę';
-$string['droplowestvalues'] = 'Mesti {$a} mažiausias vertes';
+$string['droplowestvalue'] = 'Nustatyti „Atmesti žemiausius“ reikšmę';
+$string['droplowestvalues'] = 'Praleisti žemiausias reikšmes ({$a})';
 $string['dropped'] = 'Praleista';
 $string['dropxlowest'] = 'Praleisti X žemiausių';
 $string['dropxlowestwarning'] = 'Pastaba: jei naudojate Praleisti x žemiausių, įvertinant daroma prielaida, kad visi kategorijos elementai turi tą pačią taškinę reikšmę. Jei taškinės reikšmės skiriasi, rezultatai bus neprognozuojami';
@@ -227,7 +227,7 @@ $string['export'] = 'Eksportuoti';
 $string['exportalloutcomes'] = 'Eksportuoti visus rezultatus';
 $string['exportas'] = 'Eksportuoti kaip';
 $string['exportfeedback'] = 'Eksportuojant įtraukti atsiliepimą';
-$string['exportfeedback_desc'] = 'Tai gali būti nepaisoma eksportuojant.';
+$string['exportfeedback_desc'] = 'Eksportuojant tai galima pakeisti.';
 $string['exportformatoptions'] = 'Eksportavimo formato parametrai';
 $string['exportonlyactive'] = 'Neįtraukti sulaikytų paskyrų naudotojų';
 $string['exportonlyactive_help'] = 'Į eksportavimą įtraukti tik tuos besimokančiuosius, kurių registracija yra aktyvi ir nebuvo sustabdyta';
@@ -270,7 +270,7 @@ $string['generalsettings'] = 'Bendrieji nustatymai';
 $string['grade'] = 'Įvertinimas';
 $string['grade_help'] = 'Įvertinimas, skirtas apdovanoti besimokantįjį už jų darbą.';
 $string['gradeadministration'] = 'Rezultatai';
-$string['gradealreadyupdated'] = '{$a} įvertinimai nebuvo importuoti, nes importo failo įvertinimai yra senesni nei vertintojo ataskaitoje. Jei vis tiek norite tęsti įvertinimų importavimą, naudokite priverstinio importavimo parinktį.';
+$string['gradealreadyupdated'] = 'Dalis įvertinimų neimportuota, nes importo failo įvertinimai yra senesni nei vertintojo ataskaitoje. Neimportuotų įvertinimų skaičius yra {$a}. Jei vis tiek norite tęsti įvertinimų importavimą, naudokite priverstinio importavimo parinktį.';
 $string['gradeanalysis'] = 'Įvertinimo analizė';
 $string['gradebook'] = 'Įvertinimų knygelė';
 $string['gradebookcalculationsfixbutton'] = 'Priimti įvertinimų pakeitimus ir ištaisyti skaičiavimo klaidas';
@@ -291,18 +291,18 @@ $string['gradecategoryonmodform_help'] = 'Šis nustatymas valdo kategoriją, kur
 $string['gradecategorysettings'] = 'Įvertinimų kategorijų parametrai';
 $string['gradedisplay'] = 'Įvertinimo rodymas';
 $string['gradedisplaytype'] = 'Įvertinimo rodymo tipas';
-$string['gradedisplaytype_help'] = 'Šis parametras nustato, kaip rodomi įverčiai vertintojo ir naudotojo ataskaitose.
+$string['gradedisplaytype_help'] = 'Šis parametras nustato, kaip rodomi įvertinimai vertintojo ir naudotojo ataskaitose.
 
-* Raidė – raidės arba žodžiai naudojami įverčių intervalui nurodyti
-* Procentai - santykinai su maksimaliais ir mažiausiais įverčiais
-* Tikrasis – faktiniai įverčiai arba skalės reikšmės';
+* Raidė – raidės arba žodžiai naudojami įvertinimų intervalui nurodyti
+* Procentai - santykinai su maksimaliais ir mažiausiais įvertinimais
+* Tikrasis – faktiniai įvertinimai arba skalės reikšmės';
 $string['gradedon'] = 'Įvertinta: {$a}';
 $string['gradeexport'] = 'Įvertinimo eksportavimas';
 $string['gradeexportcolumntype'] = '{$a->name} ({$a->extra})';
 $string['gradeexportcustomprofilefields'] = 'Įvertinimų eksportavimo papildomi profilio laukai';
 $string['gradeexportcustomprofilefields_desc'] = 'Įtraukti šiuos papildomus naudotojų profilių laukus į įvertinimų eksportavimą. Išskirti kableliu.';
-$string['gradeexportdecimalpoints'] = 'Eksportuojamų įvertinimų dešimtainės dalys';
-$string['gradeexportdecimalpoints_desc'] = 'Eksportuojant rodomų skaitmenų po kablelio skaičius. Tai gali būti nepaisoma eksportuojant.';
+$string['gradeexportdecimalpoints'] = 'Eksportuojamų įvertinimų skaitmenys po kablelio';
+$string['gradeexportdecimalpoints_desc'] = 'Eksportuojant rodomų skaitmenų po kablelio skaičius. Eksportuojant tai galima pakeisti.';
 $string['gradeexportdisplaytype'] = 'Įvertinimo eksportavimo rodymo tipas';
 $string['gradeexportdisplaytype_desc'] = 'Eksportuojant įverčiai gali būti rodomi kaip tikrieji įverčiai, kaip procentai (nurodant mažiausius ir didžiausius įverčius) arba kaip raidės (A, B, C ir t. t.). Eksportuojant tai galima pakeisti.';
 $string['gradeexportdisplaytypes'] = 'Įvertinimų eksporto rodymo tipai';
@@ -340,7 +340,7 @@ $string['grademax_help'] = 'Šis parametras nustato didžiausią įvertį, kai n
 $string['grademin'] = 'Mažiausias įvertinimas';
 $string['grademin_help'] = 'Šis parametras nustato mažiausią įvertinimą, kai naudojamas reikšmės įvertinimo tipas.';
 $string['gradenotificationmessage'] = 'Turite naujų atsiliepimų apie savo darbą „{$a}“';
-$string['gradenotificationsubject'] = 'Jūs buvote įvertintas';
+$string['gradenotificationsubject'] = 'Gavote įvertinimą';
 $string['gradeoutcomeitem'] = 'Įvertinimo rezultato elementas';
 $string['gradeoutcomes'] = 'Rezultatai';
 $string['gradeoutcomescourses'] = 'Kursų rezultatai';
@@ -419,18 +419,18 @@ $string['importcsv_help'] = 'Įvertinimus galima importuoti naudojant CSV failą
 * Kiekvienoje failo eilutėje vienas įrašas
 * Kiekvienas įrašas yra duomenų serija, atskirta pasirinktu skyrikliu
 * Pirmajame įraše yra laukų pavadinimų sąrašas, apibrėžiantis likusio failo formatą
-* Reikalingas lauko pavadinimas su naudotojo tapatybės duomenimis – vartotojo vardas (username) arba ID numeris (ID number) arba el. pašto adresas (email address)
+* Reikalingas lauko pavadinimas su naudotojo tapatybės duomenimis – naudotojo vardas (username) arba ID numeris (ID number) arba el. pašto adresas (email address)
 
-Tinkamo formato failą galima gauti pirmiausia eksportavus keletą įverčių. Tada failą galima redaguoti ir išsaugoti kaip CSV failą.';
+Tinkamo formato failą galima gauti pirmiausia eksportavus keletą įvertinimų. Tada failą galima redaguoti ir išsaugoti kaip CSV failą.';
 $string['importcsv_link'] = 'grade/import/csv/index';
 $string['importcustom'] = 'Importuoti kaip pasirinktinius rezultatus (tik šių kursų)';
 $string['importdata'] = 'Duomenys';
 $string['importdata_help'] = 'Įvertinimus galima įklijuoti tiesiai iš „OpenDocument“ arba „Excel“ skaičiuoklės tokiu formatu:
 
 * Bent viename stulpelyje turi būti naudotojo tapatybės duomenys – naudotojo vardas, el. pašto adresas arba ID numeris.
-* Kituose stulpeliuose turi būti esamų veiklų ar įverčių elementų antraštės.
+* Kituose stulpeliuose turi būti esamų veiklų ar įvertinimų elementų antraštės.
 
-Teisingai suformatuotą skaičiuoklę galima gauti pirmiausia eksportavus keletą įverčių. Tada skaičiuoklę galima redaguoti, pridėti daugiau įverčių, ir išsaugoti.
+Teisingai suformatuotą skaičiuoklę galima gauti pirmiausia eksportavus keletą įvertinimų. Tada skaičiuoklę galima redaguoti, pridėti daugiau įvertinimų, ir išsaugoti.
 
 Pasirinkite ir nukopijuokite stulpelius, kuriuos norite importuoti iš skaičiuoklės, tada įklijuokite juos į šį lauką.';
 $string['importerror'] = 'Įvyko klaida, šis scenarijus iškviestas naudojant netinkamus parametrus';
@@ -469,7 +469,7 @@ $string['items'] = 'Elementai';
 $string['itemsedit'] = 'Redaguoti įvertinimo elementą';
 $string['keephigh'] = 'Išlaikyti aukščiausią';
 $string['keephigh_help'] = 'Jei nustatyta ši parinktis, bus išlaikoma tik X aukščiausių įvertinimų (X – pasirinkta šios parinkties vertė).';
-$string['keephighestvalues'] = 'Palikti {$a} aukščiausias reikšmes';
+$string['keephighestvalues'] = 'Palikti aukščiausias reikšmes ({$a})';
 $string['keymanager'] = 'Raktų tvarkytuvas';
 $string['lessthanmin'] = '{$a->username} {$a->itemname} įvestas įvertinimas yra mažesnis nei leidžiamas mažiausias';
 $string['letter'] = 'Raidė';
@@ -480,7 +480,7 @@ $string['letterreal'] = 'Raidė (tikrasis)';
 $string['letters'] = 'Raidės';
 $string['linkedactivity'] = 'Susieta veikla';
 $string['linkedactivity_help'] = 'Šis parametras nurodo veiklą, su kuria susietas šis rezultato elementas. Tai gali būti naudojamas vertinant besimokančiųjų efektyvumą pagal kriterijus, nevertinamus veiklos įverčiu.';
-$string['linktoactivity'] = '{$a->name} veikla {$a->title}';
+$string['linktoactivity'] = 'Veikla „{$a->title}“ ({$a->name})';
 $string['lock'] = 'Užrakinti';
 $string['locked'] = 'Užrakinta';
 $string['locked_help'] = 'Jei pažymėta, susijusi veikla nebegali automatiškai atnaujinti įvertinimų.';
@@ -496,7 +496,7 @@ $string['mapfrom_help'] = 'Skaičiuoklėje pasirinkite stulpelį, kuriame yra na
 $string['mappings'] = 'Įvertinimų elementų sususiejimai';
 $string['mappings_help'] = 'Kiekviename skaičiuoklės įvertinimų stulpelyje pasirinkite atitinkamą įvertinimo elementą, į kurį norite importuoti įvertinimus.';
 $string['mapto'] = 'Susieti su';
-$string['mapto_help'] = 'Pasirinkti tuos pačius identifikavimo duomenis, kaip ir „Žemėlapis iš“.';
+$string['mapto_help'] = 'Pasirinkti tuos pačius identifikavimo duomenis, kaip ir „Susieti iš“.';
 $string['max'] = 'Aukščiausias';
 $string['maxgrade'] = 'Didžiausias įvertinimas';
 $string['meanall'] = 'Visi įvertinimai';
@@ -508,42 +508,42 @@ $string['min'] = 'Žemiausias';
 $string['minimum_show'] = 'Rodyti mažiausią įvertinimą';
 $string['minimum_show_help'] = 'Apskaičiuojant įvertinimus ir svorius naudojamas minimalus įvertinimas. Jei nerodomas, minimalus įvertinimas bus nulis ir jis negalės būti redaguojamas.';
 $string['minmaxtouse'] = 'Skaičiuojant naudojami minimalūs ir maksimalūs įvertinimai';
-$string['minmaxtouse_desc'] = 'Šis parametras nustato, ar skaičiuojant įverčių knygelėje rodomą įvertį naudoti pradinius minimalius ir maksimalius įverčius nuo tada, kai buvo suteiktas įvertis, ar minimalius ir maksimalius įverčius, nurodytus įverčio elemento nustatymuose. Šį nustatymą rekomenduojama keisti ne piko metu, nes visi įverčiai bus perskaičiuoti, o tai gali sukelti didelę serverio apkrovą.';
-$string['minmaxtouse_help'] = 'Šis parametras nustato, ar skaičiuojant įverčių knygelėje rodomą įvertį naudoti pradinius minimalius ir maksimalius įverčius nuo tada, kai buvo suteiktas įvertis, ar minimalius ir maksimalius įverčius, nurodytus įverčio elemento nustatymuose.';
+$string['minmaxtouse_desc'] = 'Šis parametras nustato, ar skaičiuojant įvertinimų knygelėje rodomą įvertinimą naudoti pradinius minimalius ir maksimalius įvertinimus nuo tada, kai buvo suteiktas įvertinimas, ar minimalius ir maksimalius įvertinimus, nurodytus įvertinimo elemento nustatymuose. Šį nustatymą rekomenduojama keisti ne piko metu, nes visi įvertinimai bus perskaičiuoti, o tai gali sukelti didelę serverio apkrovą.';
+$string['minmaxtouse_help'] = 'Šis parametras nustato, ar skaičiuojant įvertinimų knygelėje rodomą įvertinimą naudoti pradinius minimalius ir maksimalius įvertinimus nuo tada, kai buvo suteiktas įvertinimas, ar minimalius ir maksimalius įvertinimus, nurodytus įvertinimo elemento nustatymuose.';
 $string['minmaxtouse_link'] = 'Grades_min_max';
-$string['minmaxupgradedgrades'] = 'Pastaba: Kai kurie įverčiai buvo pakeisti, siekiant pašalinti įverčių knygelės nenuoseklumą, atsiradusį dėl minimalaus ir maksimalaus įvertinimo, naudojamo apskaičiuojant rodomą įvertį, pasikeitimo. Pakeitimus rekomenduojama peržiūrėti ir priimti.';
+$string['minmaxupgradedgrades'] = 'Pastaba: Kai kurie įvertinimai buvo pakeisti, siekiant pašalinti įvertinimų knygelės nenuoseklumą, atsiradusį dėl minimalaus ir maksimalaus įvertinimo, naudojamo apskaičiuojant rodomą įvertinimą, pasikeitimo. Pakeitimus rekomenduojama peržiūrėti ir priimti.';
 $string['minmaxupgradefixbutton'] = 'Išspręsti nesuderinamumus';
-$string['minmaxupgradewarning'] = 'Pastaba: Kai kurių įverčių neatitikimas buvo aptiktas dėl minimalaus ir maksimalaus įvertinimo, naudojamo skaičiuojant įverčių knygelėje rodomą įvertį, pasikeitimo. Rekomenduojama, kad neatitikimas būtų pašalintas spustelėjus toliau esantį mygtuką, nors dėl to kai kurie įverčiai bus pakeisti.';
+$string['minmaxupgradewarning'] = 'Pastaba: Kai kurių įvertinimų neatitikimas buvo aptiktas dėl minimalaus ir maksimalaus įvertinimo, naudojamo skaičiuojant įvertinimų knygelėje rodomą įvertinimą, pasikeitimo. Rekomenduojama, kad neatitikimas būtų pašalintas spustelėjus toliau esantį mygtuką, nors dėl to kai kurie įvertinimai bus pakeisti.';
 $string['missingitemtypeoreid'] = 'Trūksta masyvo rakto (itemtype arba eid).';
 $string['missingscale'] = 'Reikia pasirinkti skalę';
 $string['mode'] = 'Moda';
 $string['modgrade'] = 'Įvertinimas';
 $string['modgrade_help'] = '* Taškas - skaitinė vertė
 * Nėra - tik grįžtamasis ryšys
-* Skalė - elementas iš iškrentančio meniu';
+* Skalė - elementas iš išskleidžiamojo meniu';
 $string['modgradecantchangegradetype'] = 'Jūs negalite pakeisti tipo, nes šis elementas jau turi įvertinimus.';
-$string['modgradecantchangegradetypemsg'] = 'Kai kurie įverčiai jau suteikti, todėl įverčio tipo keisti negalima. Jei norite pakeisti maksimalų įvertinimą, pirmiausia turite pasirinkti, ar pakeisti esamų įverčių skalę, ar ne.';
+$string['modgradecantchangegradetypemsg'] = 'Kai kurie įvertinimai jau suteikti, todėl įvertinimo tipo keisti negalima. Jei norite pakeisti maksimalų įvertinimą, pirmiausia turite pasirinkti, ar pakeisti esamų įvertinimų skalę, ar ne.';
 $string['modgradecantchangegradetyporscalemsg'] = 'Kai kurie įvertinimai jau suteikti, todėl įvertinimo tipo ir skalės keisti negalima.';
 $string['modgradecantchangeratingmaxgrade'] = 'Negalite keisti maksimalaus įvertinimo, kai jau yra veikla su įvertinimais.';
 $string['modgradecantchangescale'] = 'Jūs negalite pakeisti skalės, nes šis elementas jau turi įvertinimus.';
-$string['modgradecategorycantchangegradetypemsg'] = 'Šioje kategorijoje yra susiję įverčių elementai, kurie buvo pakeisti. Todėl kai kurie įverčiai jau suteikti, taigi įverčio tipo keisti negalima. Jei norite pakeisti maksimalų įvertinimą, pirmiausia turite pasirinkti, ar pakeisti esamų įverčių skalę.';
-$string['modgradecategorycantchangegradetyporscalemsg'] = 'Šioje kategorijoje yra susiję įverčių elementai, kurie buvo perrašyti. Todėl kai kurie balai jau suteikti, taigi įverčių tipo ir skalės keisti negalima.';
+$string['modgradecategorycantchangegradetypemsg'] = 'Šioje kategorijoje yra susiję įvertinimų elementai, kurie buvo pakeisti. Todėl kai kurie įvertinimai jau suteikti, taigi įvertinimo tipo keisti negalima. Jei norite pakeisti maksimalų įvertinimą, pirmiausia turite pasirinkti, ar pakeisti esamų įvertinimų skalę.';
+$string['modgradecategorycantchangegradetyporscalemsg'] = 'Šioje kategorijoje yra susiję įvertinimų elementai, kurie buvo perrašyti. Todėl kai kurie balai jau suteikti, taigi įvertinimų tipo ir skalės keisti negalima.';
 $string['modgradecategoryrescalegrades'] = 'Pakeisti perrašytų įvertinimų skalę';
-$string['modgradecategoryrescalegrades_help'] = 'Keisdami maksimalius įverčius įverčių knygelės elemente, turite nurodyti, ar dėl to pasikeis ir esami procentiniai įverčiai.
+$string['modgradecategoryrescalegrades_help'] = 'Keisdami maksimalius įvertinimus įvertinimų knygelės elemente, turite nurodyti, ar dėl to pasikeis ir esami procentiniai įvertinimai.
 
-Jei tai nustatyta į „Taip“, visi esami keistini įverčiai bus pakeisti taip, kad procentinis įvertinimas išliktų toks pat.
+Jei tai nustatyta į „Taip“, visi esami keistini įvertinimai bus pakeisti taip, kad procentinis įvertinimas išliktų toks pat.
 
-Pavyzdžiui, jei ši parinktis nustatyta į „Taip“, pakeitus maksimalų elemento įvertinimą nuo 10 iki 20, įvertinimas 6/10 (60 %) būtų pakeistas į 12/20 (60 %). Nustačius šią parinktį į „Ne“, įvertis išliks nepakitęs, todėl norint užtikrinti teisingus balus, įverčių elementus reikės koreguoti rankiniu būdu.';
+Pavyzdžiui, jei ši parinktis nustatyta į „Taip“, pakeitus maksimalų elemento įvertinimą nuo 10 iki 20, įvertinimas 6/10 (60 %) būtų pakeistas į 12/20 (60 %). Nustačius šią parinktį į „Ne“, įvertinimas išliks nepakitęs, todėl norint užtikrinti teisingus balus, įvertinimų elementus reikės koreguoti rankiniu būdu.';
 $string['modgradedonotmodify'] = 'Nekeisti esamų įvertinimų';
 $string['modgradeerrorbadpoint'] = 'Neteisinga įvertinimo vertė. Turi būti sveikas skaičius nuo 1 iki {$a}';
 $string['modgradeerrorbadscale'] = 'Pasirinkta netinkama skalė. Įsitikinkite, kad pasirinkote skalę iš toliau pateiktų pasirinkimų.';
 $string['modgrademaxgrade'] = 'Didžiausias įvertinimas';
 $string['modgraderescalegrades'] = 'Pakeisti esamų įvertinimų skalę';
-$string['modgraderescalegrades_help'] = 'Keisdami maksimalius įverčius įverčių knygelės elemente, turite nurodyti, ar dėl to pasikeis ir esami procentiniai įverčiai.
+$string['modgraderescalegrades_help'] = 'Keisdami maksimalius įvertinimus įvertinimų knygelės elemente, turite nurodyti, ar dėl to pasikeis ir esami procentiniai įvertinimai.
 
-Jei tai nustatyta į „Taip“, visi esami keistini įverčiai bus pakeisti taip, kad procentinis įvertinimas išliktų toks pat.
+Jei tai nustatyta į „Taip“, visi esami keistini įvertinimai bus pakeisti taip, kad procentinis įvertinimas išliktų toks pat.
 
-Pavyzdžiui, jei ši parinktis nustatyta į „Taip“, pakeitus maksimalų elemento įvertinimą nuo 10 iki 20, įvertinimas 6/10 (60 %) būtų pakeistas į 12/20 (60 %). Nustačius šią parinktį į „Ne“, įvertis pasikeistų iš 6/10 (60 %) į 6/20 (30 %), todėl norint užtikrinti teisingus balus, reikia rankiniu būdu koreguoti įverčių elementus.';
+Pavyzdžiui, jei ši parinktis nustatyta į „Taip“, pakeitus maksimalų elemento įvertinimą nuo 10 iki 20, įvertinimas 6/10 (60 %) būtų pakeistas į 12/20 (60 %). Nustačius šią parinktį į „Ne“, įvertinimas pasikeistų iš 6/10 (60 %) į 6/20 (30 %), todėl norint užtikrinti teisingus balus, reikia rankiniu būdu koreguoti įvertinimų elementus.';
 $string['modgradetype'] = 'Tipas';
 $string['modgradetypenone'] = 'Nėra';
 $string['modgradetypepoint'] = 'Balas';
@@ -632,7 +632,7 @@ $string['overridden_help'] = 'Jei pažymėta, šioje veikloje įvertinimo keisti
 Jei įvertis redaguojamas vertintojo ataskaitoje, automatiškai pažymimas keitimo žymės langelis. Bet jo žymėjimą galima panaikinti, kad įvertinimą būtų galima keisti naudojant susijusią veiklą.';
 $string['overriddennotice'] = 'Šios veiklos galutinis įvertinimas buvo koreguotas rankiniu būdu.';
 $string['overridecat'] = 'Leisti kategorijos įvertinimus keisti rankiniu būdu';
-$string['overridecat_help'] = 'Išjungus šį nustatymą, naudotojai negali nepaisyti kategorijų įvertinimų.';
+$string['overridecat_help'] = 'Išjungus šį nustatymą, naudotojai negalės rankiniu būdu keisti kategorijų įvertinimų.';
 $string['overridesitedefaultgradedisplaytype'] = 'Keisti svetainės numatytąsias reikšmes';
 $string['overridesitedefaultgradedisplaytype_help'] = 'Jei pažymėta, užuot naudojus svetainės numatytąsias reikšmes, galima nustatyti kursų įverčių raides ir ribas.';
 $string['overrideweightofa'] = 'Keisti {$a} svertus';
@@ -671,10 +671,10 @@ $string['privacy:metadata:grade_import_values:feedback'] = 'Įvertinimo atsiliep
 $string['privacy:metadata:grade_import_values:finalgrade'] = 'Neapdoroto įvertinimo vertė';
 $string['privacy:metadata:grade_import_values:importcode'] = 'Unikalus partijos kodas, skirtas identifikuoti vieną importuojamą partiją';
 $string['privacy:metadata:grade_import_values:importer'] = 'Naudotojas, importuojantis duomenis';
-$string['privacy:metadata:grade_import_values:importonlyfeedback'] = 'Pažymėti, jei buvo importuotas tik atsiliepimas';
+$string['privacy:metadata:grade_import_values:importonlyfeedback'] = 'Žymė, ar buvo importuotas tik atsiliepimas';
 $string['privacy:metadata:grade_import_values:userid'] = 'Naudotojas, kurio įvertinimas buvo importuotas';
 $string['privacy:metadata:grades'] = 'Įvertinimo įrašas';
-$string['privacy:metadata:grades:aggregationstatus'] = 'The aggregation status';
+$string['privacy:metadata:grades:aggregationstatus'] = 'Agregavimo būsena';
 $string['privacy:metadata:grades:aggregationweight'] = 'Svoris agreguojant';
 $string['privacy:metadata:grades:feedback'] = 'Atsiliepimas';
 $string['privacy:metadata:grades:finalgrade'] = 'Įvertinimas';
@@ -724,9 +724,9 @@ $string['recovergradesdefault_help'] = 'Pagal numatytuosius nustatymus, atstatyt
 $string['refreshpreview'] = 'Atnaujinti peržiūrą';
 $string['regradeanyway'] = 'Vis tiek vertinti iš naujo';
 $string['removeallcoursegrades'] = 'Visi įvertinimai';
-$string['removeallcoursegrades_help'] = 'Jei pažymėsite, visi įverčių elementai ir įverčiai, kurie buvo rankiniu būdu įtraukti į įverčių knygelę, bus ištrinti, taip pat duomenys apie nepaisytus, neįtrauktus, paslėptus ir užrakintus įverčius. Liks tik įverčių elementai ir su veikla susiję įverčiai.';
+$string['removeallcoursegrades_help'] = 'Jei pažymėsite, visi įvertinimų elementai ir įvertinimai, kurie buvo rankiniu būdu įtraukti į įvertinimų knygelę, bus ištrinti, taip pat duomenys apie nepaisytus, neįtrauktus, paslėptus ir užrakintus įvertinimus. Liks tik įvertinimų elementai ir su veikla susiję įvertinimai.';
 $string['removeallcourseitems'] = 'Visi elementai ir kategorijos';
-$string['removeallcourseitems_help'] = 'Jei pažymėta, visos kategorijos ir įverčių elementai, kurie buvo rankiniu būdu įtraukti į įverčių knygelę, bus ištrinti kartu su įverčiais ir duomenimis apie pakeistus, neįtrauktus, paslėptus ir užrakintus įverčius. Liks tik su veikla susiję įverčių elementai.';
+$string['removeallcourseitems_help'] = 'Jei pažymėta, visos kategorijos ir įvertinimų elementai, kurie buvo rankiniu būdu įtraukti į įvertinimų knygelę, bus ištrinti kartu su įvertinimais ir duomenimis apie pakeistus, neįtrauktus, paslėptus ir užrakintus įvertinimus. Liks tik su veikla susiję įvertinimų elementai.';
 $string['report'] = 'Ataskaita';
 $string['reportdefault'] = 'Numatytoji ataskaita ({$a})';
 $string['reportplugins'] = 'Ataskaitos papildiniai';
@@ -772,7 +772,7 @@ $string['showanalysisicon'] = 'Rodyti įvertinimų analizės piktogramą.';
 $string['showanalysisicon_desc'] = 'Ar rodyti įverčio analizės piktogramą pagal numatyta. Jei veiklos modulis tai palaiko, įverčio analizės piktograma veda į puslapį su detalesniu įverčio paaiškinimu ir kaip jis buvo gautas.';
 $string['showanalysisicon_help'] = 'Jei veiklos modulis palaiko tai, vertinimo analizės piktograma veda į puslapį su detalesniu pažymio paaiškinimu ir kaip jis buvo gautas.';
 $string['showaverage'] = 'Rodyti vidurkį';
-$string['showaverage_help'] = 'Ar rodyti stulpelio vidurkį. Jei vidurkis bus apskaičiuotas naudojant mažą įverčių skaičių, besimokantieji galės apytikriai apskaičiuoti kitų besimokančiųjų įverčius. Našumo tikslais vidurkis yra apytikslis, jei jis priklauso nuo paslėptų elementų.';
+$string['showaverage_help'] = 'Ar rodyti stulpelio vidurkį. Jei vidurkis bus apskaičiuotas naudojant mažą įvertinimų skaičių, besimokantieji galės apytikriai apskaičiuoti kitų besimokančiųjų įvertinimus. Našumo tikslais vidurkis yra apytikslis, jei jis priklauso nuo paslėptų elementų.';
 $string['showaverages'] = 'Rodyti stulpelių vidurkius';
 $string['showaverages_help'] = 'Jei įjungta, vertintojo ataskaitoje bus papildoma eilutė, kurioje bus rodomas kiekvienos kategorijos ir įvertinimo elemento vidurkis.';
 $string['showcalculations'] = 'Rodyti skaičiavimus';
@@ -807,7 +807,7 @@ $string['showpercentage_help'] = 'Ar rodyti kiekvieno įvertinimo elemento proce
 $string['showquickfeedback'] = 'Rodyti spartųjį atsiliepimą';
 $string['showquickfeedback_help'] = 'Jei įjungta, kai įjungtas redagavimas, rodomas kiekvieno įverčio atsiliepimo teksto įvesties laukas su taškinėmis kraštinėmis, leidžiantis vienu metu redaguoti kelių įverčių atsiliepimus. Spustelėjus naujinimo mygtuką, keitimai įrašomi ir paryškinami. Atkreipkite dėmesį, kad atsiliepimą redaguojant vertinimo ataskaitoje nustatoma pakeitimo žymė, o tai reiškia, kad atsiliepimo nebus galima redaguoti susijusioje veikloje.';
 $string['showrange'] = 'Rodyti intervalus';
-$string['showrange_help'] = 'Ar rodyti diapazono stulpelį.';
+$string['showrange_help'] = 'Ar rodyti intervalo stulpelį.';
 $string['showranges'] = 'Rodyti intervalus';
 $string['showranges_help'] = 'Jei įjungta, vertintojo ataskaitoje bus papildoma eilutė, kurioje bus rodomas kiekvienos kategorijos ir įvertinimo elemento intervalas.';
 $string['showrank'] = 'Rodyti rangą';
@@ -839,8 +839,8 @@ $string['switchtofullview'] = 'Perjungti į visą rodinį';
 $string['switchtosimpleview'] = 'Perjungti į paprastą rodinį';
 $string['topcategory'] = 'Superkategorija';
 $string['total'] = 'Bendroji suma';
-$string['totalweight100'] = 'Bendra svarba yra lygi 100';
-$string['totalweightnot100'] = 'Bendra svarba nelygi 100';
+$string['totalweight100'] = 'Bendra svoris yra lygus 100';
+$string['totalweightnot100'] = 'Bendra svoris nelygus 100';
 $string['turnfeedbackoff'] = 'Išjungti atsiliepimą';
 $string['turnfeedbackon'] = 'Įjungti atsiliepimą';
 $string['typenone'] = 'Nėra';
@@ -852,7 +852,7 @@ $string['uncategorised'] = 'Neklasifikuota';
 $string['unchangedgrade'] = 'Įvertinimas nepakeistas';
 $string['unenrolledusersinimport'] = 'Į eksportavimą įtraukti šie naudotojų, kurie dabar neįregistruoti šiame kurse, įvertinimai: {$a}';
 $string['unlimitedgrades'] = 'Neriboti įvertinimai';
-$string['unlimitedgrades_help'] = 'Pagal numatytuosius nustatymus įverčiai yra apriboti didžiausia ir mažiausia įverčio elemento reikšmėmis. Įjungus šį parametrą, limitas pašalinamas ir tiesiogiai į įverčių knygelę galima įvesti didesnius nei 100 % įverčius.';
+$string['unlimitedgrades_help'] = 'Pagal numatytuosius nustatymus įvertinimai yra apriboti didžiausia ir mažiausia įvertinimo elemento reikšmėmis. Įjungus šį parametrą, limitas pašalinamas ir tiesiogiai į įvertinimų knygelę galima įvesti didesnius nei 100 % įvertinimus.';
 $string['unlock'] = 'Atrakinti';
 $string['unlockverbose'] = 'Atrakinti {$a->category} {$a->itemmodule} {$a->itemname}';
 $string['unused'] = 'Nenaudojama';
@@ -885,18 +885,18 @@ $string['viewas'] = 'Peržiūrėti ataskaitą kaip';
 $string['viewbygroup'] = 'Grupė';
 $string['viewfeedback'] = 'Žiūrėti atsiliepimus';
 $string['viewgrades'] = 'Žiūrėti įvertinimus';
-$string['weight'] = 'Svarba';
-$string['weight_help'] = 'Reikšmė, naudojama norint nustatyti santykinę kelių kategorijos ar kurso įverčių vertę.';
+$string['weight'] = 'Svoris';
+$string['weight_help'] = 'Reikšmė, naudojama norint nustatyti santykinę kelių kategorijos ar kurso įvertinimų vertę.';
 $string['weightcourse'] = 'Naudoti svertinius kursų įvertinimus';
 $string['weightedascending'] = 'Rikiuoti pagal svertinius procentus didėjimo tvarka';
 $string['weighteddescending'] = 'Rikiuoti pagal svertinius procentus mažėjimo tvarka';
 $string['weightedpct'] = 'svertiniai %';
 $string['weightedpctcontribution'] = 'Svertinis % indėlis';
 $string['weightofa'] = '{$a} svertas';
-$string['weightorextracredit'] = 'Svarba arba papildomas kreditas';
+$string['weightorextracredit'] = 'Svoris arba papildomas kreditas';
 $string['weightoverride'] = 'sverto reguliavimas';
-$string['weightoverride_help'] = 'Panaikinkite šios nuostatos žymėjimą, jei norite iš naujo nustatyti įverčio elemento svorį ir automatiškai apskaičiuoti vertę. Tai pažymėjus, svoris nebus automatiškai reguliuojamas.';
-$string['weights'] = 'Svarba';
+$string['weightoverride_help'] = 'Panaikinkite šios nuostatos žymėjimą, jei norite iš naujo nustatyti įvertinimo elemento svorį ir automatiškai apskaičiuoti vertę. Tai pažymėjus, svoris nebus automatiškai reguliuojamas.';
+$string['weights'] = 'Svoris';
 $string['weightsadjusted'] = 'Įvertinimų svoriai buvo pakoreguoti iki 100.';
 $string['weightsedit'] = 'Redaguoti svarbą ir papildomus kreditus';
 $string['weightuc'] = 'Apskaičiuotas svoris';

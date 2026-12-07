@@ -51,7 +51,9 @@ $string['errgradesetanswerblank'] = 'Cijfer ingesteld, maar het antwoord is leeg
 $string['feedback'] = 'Feedback';
 $string['fillouttwochoices'] = 'Je moet minstens twee keuzes opgeven. Niet ingevulde keuzes zullen niet gebruikt worden.';
 $string['fractionsaddwrong'] = 'Het totaal van de positieve cijfers is geen 100%,<br />maar {$a}%<br />. Wil je terug gaan om deze vraag aan te passen?';
-$string['fractionsnomax'] = 'Een van de antwoorden moet 100% zijn, zodat het mogelijk alle punten op deze vraag te scoren. <br /> Wil je terug gaan om dit te herstellen?';
+$string['fractionsnomax'] = 'Eén van de antwoorden moet 100% zijn, zodat het mogelijk is
+<br />om allel punten voor deze vraag te krijgen.
+<br />Wil je terug gaan en deze vraag verbeteren?';
 $string['incorrectfeedback'] = 'Voor elk fout antwoord';
 $string['notenoughanswers'] = 'Dit vraagtype vereist minstens {$a} antwoorden';
 $string['overallcorrectfeedback'] = 'Feedback voor elk juist antwoord';

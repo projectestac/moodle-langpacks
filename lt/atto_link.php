@@ -30,6 +30,6 @@ $string['createlink'] = 'Sukurti nuorodą';
 $string['enterurl'] = 'Įveskite URL adresą';
 $string['openinnewwindow'] = 'Atidaryti naujame lange';
 $string['pluginname'] = 'Nuoroda';
-$string['privacy:metadata'] = 'Atto_link papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys atto_link nesaugo jokių asmeninių duomenų.';
 $string['texttodisplay'] = 'Rodomas tekstas';
 $string['unlink'] = 'Naikinti nuorodą';

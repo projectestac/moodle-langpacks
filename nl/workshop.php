@@ -66,9 +66,9 @@ $string['assessmentby'] = 'door <a href="{$a->url}">{$a->name}</a>';
 $string['assessmentbyfullname'] = 'Beoordeling door {$a}';
 $string['assessmentbyyourself'] = 'Jouw beoordeling';
 $string['assessmentdeleted'] = 'Beoordeling niet meer toegewezen';
-$string['assessmentend'] = 'Deadline voor beoordeling';
-$string['assessmentendbeforestart'] = 'De deadline voor beoordeling kan niet voor de openingsdatum van de evaluatie vallen';
-$string['assessmentenddatetime'] = 'Deadline voor beoordeling: {$a->daydatetime} ({$a->distanceday})';
+$string['assessmentend'] = 'Inleverdatum voor beoordeling';
+$string['assessmentendbeforestart'] = 'De inleverdatum voor de beoordeling kan niet voor de openingsdatum van de evaluatie vallen';
+$string['assessmentenddatetime'] = 'Inleverdatum voor beoordeling: {$a->daydatetime} ({$a->distanceday})';
 $string['assessmentendevent'] = '{$a} deadline voor beoordeling';
 $string['assessmentform'] = 'Beoordelingsformulier';
 $string['assessmentofsubmission'] = '<a href="{$a->assessmenturl}">Evaluatie</a> van <a href="{$a->submissionurl}">{$a->submissiontitle}</a>';
@@ -206,8 +206,8 @@ $string['instructauthors'] = 'Instructies voor taak';
 $string['instructreviewers'] = 'Instructies voor beoordeling';
 $string['introduction'] = 'Beschrijving';
 $string['latesubmissions'] = 'Te laat afgegeven';
-$string['latesubmissions_desc'] = 'Taken aanvaarden na de deadline';
-$string['latesubmissions_help'] = 'Indien ingeschakeld kunnen taken ingestuurd worden na de deadline of tijdens de beoordelingsfase. Te laat ingestuurde taken kunnen niet meer bewerkt worden.';
+$string['latesubmissions_desc'] = 'Taken aanvaarden na de inleverdatum';
+$string['latesubmissions_help'] = 'Indien ingeschakeld kunnen taken ingestuurd worden na de inleverdatum of tijdens de beoordelingsfase. Te laat ingestuurde taken kunnen niet meer bewerkt worden.';
 $string['latesubmissionsallowed'] = 'Te laat afgeven toegestaan';
 $string['maxbytes'] = 'Maximale grootte van de inzending';
 $string['modulename'] = 'Workshop';
@@ -257,7 +257,7 @@ $string['phasesubmission'] = 'Inzendingsfase';
 $string['pluginadministration'] = 'Beheer workshop';
 $string['pluginname'] = 'Workshop';
 $string['prepareexamples'] = 'Voorbeeldinzending voorbereiden';
-$string['previewassessmentform'] = 'Voorbeeld';
+$string['previewassessmentform'] = 'Voorbeeldweergave';
 $string['privacy:metadata:aggregatedgradinggrade'] = 'Geaggregeerd cijfer voor alle beoordelingen die door de gebruiker gemaakt zijn in de gegeven workshop-activiteit';
 $string['privacy:metadata:assessmentgrade'] = 'Geaggregeerd cijfer, gesuggereerd door deze beoordeling, voor deze inzendening';
 $string['privacy:metadata:assessmentgradinggrade'] = 'Cijfer voor het geven van deze beoordeling';
@@ -271,7 +271,7 @@ $string['privacy:metadata:feedbackauthor'] = 'Feedback voor de auteur';
 $string['privacy:metadata:feedbackauthorformat'] = 'Tekst format van de feedback voor de auteur';
 $string['privacy:metadata:feedbackreviewer'] = 'Feedback voor de gebruiker die de beoordeling gegeven heeft';
 $string['privacy:metadata:feedbackreviewerformat'] = 'Tekstopmaak van de feedback voor de gebruiker die deze beoordeling gegeven heeft';
-$string['privacy:metadata:late'] = 'Of de inzending na de deadline is ingestuurd';
+$string['privacy:metadata:late'] = 'Of de inzending na de inleverdatum is ingestuurd';
 $string['privacy:metadata:peercomment'] = 'Opmerking bij het gegeven cijfer van de gebruiker die de beoordeling gegeven heeft';
 $string['privacy:metadata:peercommentformat'] = 'Tekst format voor de opmerking bij het gegeven cijfer';
 $string['privacy:metadata:preference:perpage'] = 'Aantal inzendingen dat de gebruiker wil zien op één pagina';
@@ -329,7 +329,7 @@ $string['resetsubmissions'] = 'Alle inzendingen';
 $string['resetsubmissions_help'] = 'Alle inzendingen en hun beoordelingen zulle verwijderd worden. Dit geldt niet voor voorbeeldinzendingen';
 $string['saveandclose'] = 'Bewaar en sluit';
 $string['saveandcontinue'] = 'Bewaar en ga verder met beoordelen';
-$string['saveandpreview'] = 'Bewaar en bekijk voorbeeld';
+$string['saveandpreview'] = 'Bewaar en bekijk voorbeeldweergave';
 $string['saveandshownext'] = 'Bewaar en toon volgende';
 $string['search:activity'] = 'Workshop - activiteitsinformatie';
 $string['selfassessmentdisabled'] = 'Zelfevaluatie uitgeschakeld';
@@ -344,7 +344,7 @@ Er zijn 4 opties:
 
 * Cumulatief beoordelen - er worden commentaren en een cijfer gegeven volgens gespecificeerde aspecten van de taak
 * Commentaren - er worden commentaren gegeven volgens bepaalde aspecten van de taak, maar er wordt geen cijfer gegeven.
-* Aantal fouten - er wordt commentaar en een ja/nee beoordeling gegeven over een reeks statements
+* Aantal fouten - er worden opmerkingen en een ja/nee beoordeling gegeven over een reeks statements
 * Rubric - er wordt een beoordeling op een schaal gegeven volgens opgegeven criteria';
 $string['strategyhaschanged'] = 'De beoordelingsstrategie van de workshop is gewijzigd nadat het formulier geopend was om te bewerken;';
 $string['submission'] = 'Inzending';
@@ -353,12 +353,12 @@ $string['submissionby'] = 'Taak van {$a}';
 $string['submissioncontent'] = 'Taakinhoud';
 $string['submissiondeleteconfirm'] = 'Weet je zeker dat je volgende inzending wil verwijderen?';
 $string['submissiondeleteconfirmassess'] = 'Weet je zeker dat je volgende inzending wil verwijderen? Merk op dat dit ook de {$a->count} beoordelingen die aan deze inzending verbonden zijn zal verwijderen, wat de cijfers kan beïnvloeden.';
-$string['submissionend'] = 'Deadline voor het insturen';
-$string['submissionendbeforestart'] = 'De deadline van insturen kan niet voor het openen van insturen vallen.';
-$string['submissionenddatetime'] = 'Deadline voor taak: {$a->daydatetime} ({$a->distanceday})';
-$string['submissionendevent'] = '{$a} deadline voor insturen';
-$string['submissionendswitch'] = 'Schakel na de deadline voor insturen over naar de volgende fase';
-$string['submissionendswitch_help'] = 'Als er een deadline voor insturen is opgegeven en deze box is geselecteerd, dan zal de workshop automatisch naar de evaluatiefase schakelen na de deadline.
+$string['submissionend'] = 'Inleverdatum';
+$string['submissionendbeforestart'] = 'De inleverdatum kan niet voor het openen van insturen vallen.';
+$string['submissionenddatetime'] = 'Inleverdatum voor taak: {$a->daydatetime} ({$a->distanceday})';
+$string['submissionendevent'] = '{$a} inleverdatum';
+$string['submissionendswitch'] = 'Schakel na de inleverdatum over naar de volgende fase';
+$string['submissionendswitch_help'] = 'Als er een inleverdatum is opgegeven en deze box is geselecteerd, dan zal de workshop automatisch naar de evaluatiefase schakelen na de inleverdatum.
 
 Als je dit inschakelt, dan kun je best ook automatisch toewijzen inschakelen. Als de inzendingen niet toegewezen worden, dan kan er geen evaluatie gebeuren, zelfs al is de workshop in evaluatiefase.';
 $string['submissiongrade'] = 'Cijfer voor taak';

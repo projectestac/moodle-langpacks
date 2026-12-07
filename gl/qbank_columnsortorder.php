@@ -25,5 +25,25 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['pluginname'] = 'Orde de clasificación das columnas';
-$string['qbankcolumnsortorder'] = 'Orde de clasificación das columnas';
+$string['addcolumn'] = 'Engadir a columna «{$a}»';
+$string['addcolumns'] = 'Engadir columnas';
+$string['auto'] = 'Automático';
+$string['columnwidth'] = 'Largura da columna (píxeles)';
+$string['invalidwidth'] = 'A largura ten que ser polo menos de {$a}.';
+$string['movecolumn'] = 'Mover a columna «{$a}»';
+$string['pluginname'] = 'Orde das columnas';
+$string['privacy:metadata:preference:colsize'] = 'O complemento do banco de preguntas Orde das columnas garda as preferencias do usuario sobre o tamaño das columnas.';
+$string['privacy:metadata:preference:enabledcol'] = 'O complemento do banco de preguntas Orde das columnas garda as preferencias do usuario sobre a orde das columnas.';
+$string['privacy:metadata:preference:hiddencols'] = 'O complemento do banco de preguntas Orde das columnas garda as preferencias do usuario sobre as columnas agochadas.';
+$string['qbankcolumnname'] = '{$a}';
+$string['qbankcolumnsdisabled'] = 'Complementos do banco de preguntas desactivados actualmente:';
+$string['qbankcolumnsortorder'] = 'Orde das columnas';
+$string['qbankgotocolumnsort'] = 'Pode cambiar a orde das columnas do banco de preguntas na páxina {$a}.';
+$string['qbankgotomanageqbanks'] = 'Pode quitar unha columna desactivando o complemento en <a href="{$a}">Xestionar os complementos do banco de preguntas</a>.';
+$string['qbanksortdescription'] = 'A orde na que aparecen os complementos aquí abaixo determina a orde das columnas no banco de preguntas.';
+$string['removecolumn'] = 'Quitar a columna «{$a}»';
+$string['resetcolumns'] = 'Restabelecer as columnas';
+$string['resize'] = 'Cambiar o tamaño';
+$string['resizecolumn'] = 'Cambiar o tamaño da columna {$a}';
+$string['showhidecolumn'] = 'Amosar/agochar a columna';
+$string['width'] = 'Largura de «{$a}» en píxeles';

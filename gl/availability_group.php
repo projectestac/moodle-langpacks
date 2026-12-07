@@ -26,11 +26,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['anygroup'] = '(Calquera grupo)';
-$string['description'] = 'Permitir só estudantes que pertenzan a un grupo específico, ou a todos os grupos.';
+$string['description'] = 'Permitir só o alumnado que pertenza a un grupo específico ou a todos os grupos.';
 $string['error_selectgroup'] = 'Debe seleccionar un grupo.';
-$string['missing'] = '(Sen grupo)';
+$string['missing'] = '(Falta o grupo)';
 $string['pluginname'] = 'Restrición por grupo';
-$string['privacy:metadata'] = 'O engadido de restrición por grupo non garda ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de restrición por grupo non garda ningún dato persoal.';
 $string['requires_anygroup'] = 'Pertences a calquera grupo';
 $string['requires_group'] = 'Pertences a <strong>{$a}</strong>';
 $string['requires_notanygroup'] = 'Non pertences a ningún grupo';

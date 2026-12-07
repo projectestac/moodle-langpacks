@@ -25,11 +25,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['actantivirushdr'] = 'Plugins de antivirus disponibles';
+$string['actantivirushdr'] = 'Extensiones antivirus disponibles';
 $string['antiviruscommonsettings'] = 'Configuraciones de antivirus comunes';
-$string['antiviruses'] = 'Plugins de antivirus';
-$string['antivirussettings'] = 'Administrar plugins de antivirus';
-$string['configantivirusplugins'] = 'Por favor, elige los plugins de antivirus que deseas utilizar y organízalos en el orden en que serán aplicados.';
+$string['antiviruses'] = 'Extensiones antivirus';
+$string['antivirussettings'] = 'Gestionar extensiones antivirus';
+$string['configantivirusplugins'] = 'Por favor, elija las extensiones antivirus que desea utilizar y ordénelas según el orden en que se aplicarán.';
 $string['dataerrordesc'] = 'Ocurrió un error en el escáner de datos.';
 $string['dataerrorname'] = 'Error en el escáner de datos';
 $string['datainfecteddesc'] = 'Se detectaron datos infectados.';

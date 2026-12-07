@@ -25,5 +25,10 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['nocookie'] = 'Usar o dominio sen cookies';
+$string['nocookie_desc'] = 'Usar o dominio youtube-nocookie.com para incrustar os vídeos. Isto reduce o número de cookies de terceiros que se usan ao incrustar. Ademais, algúns bloqueadores de anuncios non bloquean este dominio.';
 $string['pluginname'] = 'YouTube';
 $string['pluginname_help'] = 'YouTube, sitio para compartir vídeos, admite ligazóns a vídeos e a listas de reprodución.';
+$string['privacy:metadata'] = 'O complemento multimedia YouTube non almacena ningún dato persoal.';
+$string['supportsplaylist'] = 'Listas de reprodución de YouTube';
+$string['supportsvideo'] = 'Vídeos de YouTube';

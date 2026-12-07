@@ -69,7 +69,7 @@ $string['pluginnamesummary'] = 'Las imágenes o etiquetas de texto son arrastrad
 Nota: Este tipo de pregunta no es accesible para usuarios con problemas visuales.';
 $string['previewareaheader'] = 'Vista Previa';
 $string['previewareamessage'] = 'Seleccione una imagen de fondo, especifique elementos que puedan ser arrastrados y defina las zonas para soltar sobre de la imagen de fondo adonde deben ser arrastrados.';
-$string['privacy:metadata'] = 'El plugin del tipo de pregunta arrastrar y soltar sobre una imagen permite a los autores de preguntas definir opciones por defecto como preferencias de usuario.';
+$string['privacy:metadata'] = 'La extensión de tipo de pregunta Arrastrar y soltar sobre una imagen permite a los autores de preguntas establecer opciones por defecto como preferencias de usuario.';
 $string['privacy:preference:defaultmark'] = 'La puntuación por defecto para una pregunta dada.';
 $string['privacy:preference:penalty'] = 'La penalización para cada intento incorrecto cuando la pregunta se usa con los comportamientos \'Interactivo con varios intentos\' o \'Modo adaptativo\'.';
 $string['privacy:preference:shuffleanswers'] = 'Si las respuestas deben ser barajadas automáticamente.';

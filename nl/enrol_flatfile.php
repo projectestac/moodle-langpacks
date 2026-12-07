@@ -44,16 +44,18 @@ $string['notifyenroller'] = 'Stuur melding naar de verantwoordelijke voor aanmel
 $string['pluginname'] = 'Tekstbestand (CSV)';
 $string['pluginname_desc'] = 'Deze methode zal regelmatig een tekstbestand controleren en verwerken dat op de plaats staat die je opgeeft.
 Het bestand is een kommagescheiden bestand dat vier tot zes velden per lijn heeft:
-<pre class="informationbox">
-*  operation, role, idnumber(user), idnumber(course) [, starttime, endtime]
-where:
+
+  operation, role, idnumber(user), idnumber(course) [, starttime, endtime]
+
+waar:
+
 *  operation        = add | del
 *  role             = student | teacher | teacheredit
 *  idnumber(user)   = idnumber in the user table NB not id
 *  idnumber(course) = idnumber in the course table NB not id
 *  starttime        = start time (in seconds since epoch) - optional
 *  endtime          = end time (in seconds since epoch) - optional
-</pre>
+
 Het zou er kunnen uitzien zoals dit:
 <pre class="informationbox">
    add, student, 5, CF101

@@ -29,4 +29,4 @@ $string['areafiles:view'] = 'Ver o repositorio de ficheiros incrustados';
 $string['configplugin'] = 'Configuración para o repositorio de ficheiros incrustados';
 $string['pluginname'] = 'Ficheiros incrustados';
 $string['pluginname_help'] = 'Ficheiros incrustados no editor de texto actual';
-$string['privacy:metadata'] = 'O engadido de repositorio de ficheiros incrustados non almacena ou transmite datos persoais.';
+$string['privacy:metadata'] = 'O complemento de repositorio de ficheiros incrustados non almacena ou transmite datos persoais.';

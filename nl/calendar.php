@@ -117,7 +117,7 @@ $string['eventduration'] = 'Tijdsduur';
 $string['eventendtime'] = 'Eindigt';
 $string['eventendtimewrapped'] = '{$a} (Eindtijd)';
 $string['eventinstanttime'] = 'Uur';
-$string['eventkind'] = 'Soort activiteit';
+$string['eventkind'] = 'Type activiteit';
 $string['eventname'] = 'Gebeurtenis titel';
 $string['eventnameandcategory'] = '{$a->category}: {$a->name}';
 $string['eventnameandcourse'] = '{$a->course}: {$a->name}';
@@ -158,9 +158,9 @@ $string['explain_site_timeformat'] = 'Om de tijd af te lezen, kun je kiezen tuss
 $string['export'] = 'Exporteer';
 $string['exportbutton'] = 'Exporteer';
 $string['exportcalendar'] = 'Exporteer kalender';
-$string['exporthelp'] = '<p>De kalender-URL geeft een dynamische link voor het importeren van gebeurtenissen in andere kalenders. Alle nieuwe, gewijzigde of verwijderde gebeurtenissen in de bronkalender zullen weergegeven worden in de andere kalenders.
+$string['exporthelp'] = '<p>De kalender-URL geeft een dynamische link voor het importeren van gebeurtenissen in andere kalenders. Alle nieuwe, gewijzigde of verwijderde gebeurtenissen in de bronkalender <strong>zullen weergegeven worden</strong> in de andere kalenders.
 </p>
-<p>De kalenderexport geeft je de mogelijkheid om een reservekopie te maken van gebeurtenissen die geïmporteerd kunnen worden in andere kalenders. Aanpassingen in de bronkalender zullen niet weergegeven worden in de andere kalenders.</p>';
+<p>De kalenderexport geeft je de mogelijkheid om een reservekopie te maken van gebeurtenissen die geïmporteerd kunnen worden in andere kalenders. Aanpassingen in de bronkalender <strong>zullen niet weergegeven worden</strong> in de andere kalenders.</p>';
 $string['forcecalendartype'] = 'Verplicht kalender';
 $string['fri'] = 'Vr';
 $string['friday'] = 'Vrijdag';
@@ -201,7 +201,7 @@ $string['never'] = 'Nooit';
 $string['newevent'] = 'Nieuwe activiteit';
 $string['newmonthannouncement'] = 'Agenda is nu ingesteld op {$a}.';
 $string['nocalendarsubscriptions'] = 'Je hebt nog geen kalenderinschrijvingen. Wil je {$a}';
-$string['nocalendarsubscriptionsimportexternal'] = 'Nog geen kalenderinschrijvingen. a href="{$a}">Importeer een externe kalender</a>';
+$string['nocalendarsubscriptionsimportexternal'] = 'Nog geen kalenderinschrijvingen. <a href="{$a}">Importeer een externe kalender</a>';
 $string['notitle'] = 'geen titel';
 $string['noupcomingevents'] = 'Er zijn geen activiteiten op komst';
 $string['oneevent'] = '1 activiteit';
@@ -211,7 +211,7 @@ $string['pref_lookahead'] = 'Aantal dagen vooruit kijken naar komende activiteit
 $string['pref_lookahead_help'] = 'Dit stelt het (maximale) aantal dagen in de toekomst in dat een gebeurtenis moet beginnen om opgenomen te worden als een aankomende gebeurtenis. Gebeurtenissen die na deze tijdsspanne starten zullen niet als aankomende gebeurtenis getoond worden. Merk op dat <strong>er geen garantie is</strong> dat alle gebeurtenissen die in dit tijdsframe starten getoond worden: als er teveel zijn (meer dan de instelling Maximale aantal aankomende gebeurtenissen) dan zullen de gebeurtenissen het verst in de toekomst niet getoond worden.';
 $string['pref_maxevents'] = 'Maximale aantal getoonde activiteiten';
 $string['pref_maxevents_help'] = 'Dit stelt het maximale aantal aankomende gebeurtenissen in die getoond kunnen worden. Als je een groot aantal hier kiest, dan is het mogelijk dat de aankomende gebeurtenissen een grote plaats innemen op je scherm.';
-$string['pref_persistflt'] = 'Filterinstellingen opslaan';
+$string['pref_persistflt'] = 'Filterinstellingen bewaren';
 $string['pref_persistflt_help'] = 'Als dit ingeschakeld is, dan zal Moodle je laatste gebeurtenissenfilter onthouden en die automatisch hergebruiken telkens je inlogt.';
 $string['pref_startwday'] = 'Eerste dag van de week';
 $string['pref_startwday_help'] = 'De kalenderweken zullen beginnen met de dag die je hier selecteert.';

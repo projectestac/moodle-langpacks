@@ -37,17 +37,20 @@ $string['bulkuseroperation'] = 'Operación masiva de usuario';
 $string['configenrolplugins'] = 'Seleccione todos os complementos requiridos e arránxeos na orde apropiada.';
 $string['custominstancename'] = 'Nome personalizado da instancia';
 $string['customwelcomemessage'] = 'Mensaxe de benvida personalizada';
-$string['customwelcomemessage_help'] = 'Pode engadirse unha mensaxe personalizada de benvida, en formato simple ou en formato automático do Moodle, incluídas as etiquetas HTML e as etiquetas multi-idioma.
-
-Pódense incluír na mensaxe os seguintes marcadores de posición:
-
-* Nome do curso {$a->coursename}
-* Ligazón á páxina de perfil do usuario {$a->profileurl}
-* Correo do usuario {$a->email}
-* Nome completo do usuario {$a->fullname}';
+$string['customwelcomemessage_help'] = 'Formatos aceptados: texto simple ou formato automático de Moodle. Tamén se aceptan etiquetas HTML e etiquetas multiidioma, así como os seguintes marcadores de posición:
+<ul>
+<li>Nome do curso {$a->coursename}</li>
+<li>Ligazón á páxina do perfil do usuario {$a->profileurl}</li>
+<li>Correo do usuario {$a->email}</li>
+<li>Nome completo do usuario {$a->fullname}</li>
+<li>Nome do usuario {$a->firstname}</li>
+<li>Apelidos do usuario {$a->lastname}</li>
+<li>Rol do usuario no curso {$a->courserole}</li>
+</ul>';
+$string['customwelcomemessageplaceholder'] = 'Ola, {$a->firstname}: está matriculado no curso {$a->coursename}.';
 $string['defaultenrol'] = 'Engadir instancia aos novos cursos';
 $string['defaultenrol_desc'] = 'É posíbel engadir este complemento a todos os novos cursos de modo predeterminado.';
-$string['deleteinstanceconfirm'] = 'Está a piques de eliminar o método de matriculación «{$a->name}». Todos os {$a->users} usuarios matriculados actualmente usando este método serán desmatriculados (dados de baixa) e eliminaranse todos os datos relacionados co curso, como as cualificacións, pertenza de grupos ou subscricións ao foro dos usuarios.
+$string['deleteinstanceconfirm'] = 'Está a piques de eliminar o método de matriculación «{$a->name}». Os {$a->users} usuarios matriculados actualmente con este método daranse de baixa e eliminaranse todos os seus datos relacionados co curso, como as cualificacións, a pertenza a grupos ou as subscricións aos foros.
 
 Confirma que quere continuar?';
 $string['deleteinstanceconfirmself'] = 'Confirma definitivamente que quere eliminar a instancia «{$a->name}» que lle da acceso a este curso? É probábel que xa non poida acceder a este curso se continúa.';
@@ -94,7 +97,7 @@ $string['eventenrolinstancecreated'] = 'Creada a instancia de matriculación';
 $string['eventenrolinstancedeleted'] = 'Eliminada a instancia de matriculación';
 $string['eventenrolinstanceupdated'] = 'Actualizouse a instancia de matriculación';
 $string['eventuserenrolmentcreated'] = 'Usuario matriculado no curso';
-$string['eventuserenrolmentdeleted'] = 'Usuario desmatriculado do curso';
+$string['eventuserenrolmentdeleted'] = 'Usuario dado de baixa do curso';
 $string['eventuserenrolmentupdated'] = 'Matriculación de usuarios actualizada';
 $string['expirynotify'] = 'Notificar antes de que expire a matriculación';
 $string['expirynotify_help'] = 'Este axuste determina se enviar ou non mensaxes de notificación respecto a expiración da matriculación.';
@@ -103,12 +106,12 @@ $string['expirynotifyenroller'] = 'Só o matriculador';
 $string['expirynotifyhour'] = 'Hora na que se envían as notificacións de expiración da matriculación';
 $string['expirythreshold'] = 'Limiar de notificación';
 $string['expirythreshold_help'] = 'Canto tempo antes de que expire a matriculación habería que notificárllelo aos usuarios?';
-$string['extremovedaction'] = 'Acción de desmatriculación externa';
-$string['extremovedaction_help'] = 'Seleccionar unha acción para realizar cando a matriculación dun usuario desaparece da orixe de matriculación. Algúns datos de usuario e axustes púrganse do curso durante a desmatriculación.';
+$string['extremovedaction'] = 'Acción ao darse de baixa na orixe externa';
+$string['extremovedaction_help'] = 'Seleccione a acción que se realizará cando a matrícula dun usuario desapareza da orixe externa de matriculación. Teña en conta que ao dar de baixa un usuario dun curso elimínanse do curso algúns datos e axustes do usuario.';
 $string['extremovedkeep'] = 'Manter o usuario matriculado';
 $string['extremovedsuspend'] = 'Desactivar a matriculación do curso';
 $string['extremovedsuspendnoroles'] = 'Desactivar a matriculación do curso e retirar roles';
-$string['extremovedunenrol'] = 'Desmatricular un usuario do curso';
+$string['extremovedunenrol'] = 'Dar de baixa o usuario do curso';
 $string['finishenrollingusers'] = 'Rematar a matriculación de usuarios';
 $string['foundxcohorts'] = 'Atopáronse {$a} grupos';
 $string['instanceadded'] = 'O método foi engadido';
@@ -138,8 +141,9 @@ $string['periodend'] = 'ata {$a}';
 $string['periodnone'] = 'matriculado {$a}';
 $string['periodstart'] = 'dende {$a}';
 $string['periodstartend'] = 'dende {$a->start} ata {$a->end}';
+$string['plugindisabled'] = 'O complemento de matrícula {$a} está desactivado';
 $string['privacy:metadata:user_enrolments'] = 'Matriculacións';
-$string['privacy:metadata:user_enrolments:enrolid'] = 'A instancia do engadido de matriculación.';
+$string['privacy:metadata:user_enrolments:enrolid'] = 'A instancia do complemento de matriculación.';
 $string['privacy:metadata:user_enrolments:modifierid'] = 'O ID do usuario que modificou a matriculación do usuario por última vez.';
 $string['privacy:metadata:user_enrolments:status'] = 'O estado da matriculación do usuario nun curso.';
 $string['privacy:metadata:user_enrolments:tableexplanation'] = 'Aquí é onde a xestión de Matriculación almacena os usuarios matriculados.';
@@ -153,6 +157,8 @@ $string['rolefromcategory'] = '{$a->role} (Herdado da categoría do curso)';
 $string['rolefrommetacourse'] = '{$a->role} (Herdado do curso pai)';
 $string['rolefromsystem'] = '{$a->role} (Asignado a nivel do sitio)';
 $string['rolefromthiscourse'] = '{$a->role} (Asignado neste curso)';
+$string['sendcoursewelcomemessage'] = 'Enviar a mensaxe de benvida ao curso';
+$string['sendcoursewelcomemessage_help'] = 'Ao matricular un usuario ou unha cohorte no curso, pódeselles enviar unha mensaxe de benvida por correo. Se se envía dende o contacto do curso (de forma predeterminada, o profesor) e hai máis dun usuario con ese rol, o correo envíase dende o primeiro usuario ao que se lle asignou o rol.';
 $string['sendfromcoursecontact'] = 'Do contacto do curso';
 $string['sendfromkeyholder'] = 'Do chaveiro';
 $string['sendfromnoreply'] = 'Do enderezo sen resposta';
@@ -166,14 +172,14 @@ $string['timereaggregated'] = 'Tempo reagrupado';
 $string['timestarted'] = 'Tempo iniciado';
 $string['totalenrolledusers'] = '{$a} usuarios matriculados';
 $string['totalotherusers'] = '{$a} outros usuarios';
-$string['totalunenrolledusers'] = '{$a} usuarios desmatriculados';
+$string['totalunenrolledusers'] = '{$a} usuarios dados de baixa';
 $string['unassignnotpermitted'] = 'Non ten permiso para desasignar roles neste curso';
-$string['unenrol'] = 'Desmatricular';
-$string['unenrolconfirm'] = 'Confirma que quere desmatricular o usuario "{$a->user}" do curso "{$a->course}"?';
-$string['unenrolleduser'] = 'O usuario «$a->fullname» desmatriculouse do curso';
-$string['unenrolme'] = 'Desmatricularme deste curso';
-$string['unenrolnotpermitted'] = 'Non ten permiso para dar desmatricular a este usuario do curso.';
-$string['unenrolroleusers'] = 'Desmatricular usuarios';
+$string['unenrol'] = 'Dar de baixa';
+$string['unenrolconfirm'] = 'Confirma que quere dar de baixa a «{$a->user}» (matriculado mediante «{$a->enrolinstancename}») do curso «{$a->course}»?';
+$string['unenrolleduser'] = 'O usuario «{$a->fullname}» foi dado de baixa do curso';
+$string['unenrolme'] = 'Darme de baixa deste curso';
+$string['unenrolnotpermitted'] = 'Non ten permiso para dar de baixa este usuario do curso.';
+$string['unenrolroleusers'] = 'Dar de baixa usuarios';
 $string['uninstallmigrating'] = 'Migrando «{$a}» matriculacións';
 $string['unknowajaxaction'] = 'A acción solicitada é descoñecida';
 $string['unlimitedduration'] = 'Sen límite';
@@ -181,4 +187,4 @@ $string['userremovedfromselectiona'] = 'O usuario «{$a}» foi retirado da selec
 $string['usersearch'] = 'Buscar';
 $string['withselectedusers'] = 'Con usuarios seleccionados';
 $string['youenrolledincourse'] = 'Vostede está matriculado no curso';
-$string['youunenrolledfromcourse'] = 'Vostede foi desmatriculado do curso «{$a}».';
+$string['youunenrolledfromcourse'] = 'Deuse de baixa do curso «{$a}».';

@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Nerūšiuotas sąrašas';
-$string['privacy:metadata'] = 'Atto_unorderedlist papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys atto_unorderedlist nesaugo jokių asmeninių duomenų.';

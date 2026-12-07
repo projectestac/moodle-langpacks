@@ -25,9 +25,13 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['logoutothersessions'] = 'Pechar todas as demais sesións do navegador';
+$string['logoutothersessions_help'] = 'Pecha todas as sesións do navegador agás esta. Non afecta ás aplicacións web.';
+$string['logoutothersessionssuccess'] = 'Pechouse a sesión en todas as súas outras sesións.';
+$string['logoutsinglesessionsuccess'] = 'Pechouse a sesión en {$a}.';
 $string['mysessions'] = 'As miñas sesións activas';
 $string['navigationlink'] = 'Sesións do navegador';
 $string['pluginname'] = 'Informe de sesións do usuario';
-$string['privacy:metadata'] = 'O engadido de informe de sesións do usuario non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de informe de sesións do usuario non almacena ningún dato persoal.';
 $string['thissession'] = 'Sesión actual';
 $string['usersessions:manageownsessions'] = 'Administrar as miñas sesións do navegador';

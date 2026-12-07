@@ -25,4 +25,4 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['privacy:metadata:plugintypefileconverter'] = 'El subsistema fileconverter (convertidor de archivo) actúa como un canal, pasando solicitudes de plugins a los diferentes plugins que actúan como convertidores de archivos.';
+$string['privacy:metadata:plugintypefileconverter'] = 'El subsistema de conversión de archivos actúa como un canal que transmite solicitudes de las extensiones a las distintas extensiones de conversión de archivos.';

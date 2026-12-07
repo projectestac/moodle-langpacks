@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Formato claro';
-$string['privacy:metadata'] = 'O engadido atto_clear non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento atto_clear non almacena ningún dato persoal.';

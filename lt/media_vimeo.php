@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['donottrack'] = 'Įjungti nesekti "Vimeo" nuorodų';
+$string['donottrack'] = 'Įjungti nesekti „Vimeo“ nuorodų';
 $string['donottrack_desc'] = 'Jei ši funkcija įjungta, grotuvas neseks jokių sesijos duomenų, įskaitant visus slapukus ir analitiką.';
 $string['pluginname'] = 'Vimeo';
 $string['pluginname_help'] = 'Vaizdo įrašų bendrinimo svetainė vimeo.com.';

@@ -27,4 +27,4 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['helplinktext'] = 'Asistente de formato HTML';
 $string['pluginname'] = 'HTML';
-$string['privacy:metadata'] = 'El plugin de asistente de formato para TinyMCE no almacena datos personales.';
+$string['privacy:metadata'] = 'La extensión de formateador HTML para TinyMCE no almacena ningún dato personal.';

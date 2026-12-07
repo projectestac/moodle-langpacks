@@ -32,4 +32,4 @@ $string['infoaddsuccess'] = 'Pridėta automatinių nuorodų prevencija.';
 $string['infoemptyselection'] = 'Pasirinkite tekstą ir bandykite dar kartą.';
 $string['inforemovesuccess'] = 'Pašalinta automatinių nuorodų prevencija.';
 $string['pluginname'] = 'Nėra automatinės nuorodos';
-$string['privacy:metadata'] = '"tiny_noautolink" papildinys nesaugo jokių asmens duomenų.';
+$string['privacy:metadata'] = '„tiny_noautolink“ papildinys nesaugo jokių asmens duomenų.';

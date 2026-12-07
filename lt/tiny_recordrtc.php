@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['allowedpausing'] = 'Leisti daryti pauzes';
 $string['allowedtypes'] = 'Įrašo tipas';
-$string['allowedtypes_desc'] = 'Kokių tipų įrašus galima daryti „TinyMCE“ redaktoriuje? Be šio nustatymo, yra galimybių, kuriomis valdoma prieiga prie įrašymo parinkčių.';
+$string['allowedtypes_desc'] = 'Kokių tipų įrašus galima daryti „TinyMCE“ rengyklėje? Be šio nustatymo, yra galimybių, kuriomis valdoma prieiga prie įrašymo parinkčių.';
 $string['attachrecording'] = 'Pridėti įrašą';
 $string['audioandvideo'] = 'Garso ir vaizdo';
 $string['audiobitrate'] = 'Garso pralaidumas';
@@ -77,7 +77,7 @@ $string['recordagain_title'] = 'Įrašymo dar kartą patvirtinimas';
 $string['recordingfailed'] = 'Įrašymas nepavyko. Bandykite dar kartą';
 $string['recordinguploaded'] = 'Įrašas įkeltas';
 $string['recordrtc:recordaudio'] = 'Įrašyti garsą teksto rengyklėje';
-$string['recordrtc:recordscreen'] = 'Įrašyti ekraną teksto redaktoriuje';
+$string['recordrtc:recordscreen'] = 'Įrašyti ekraną teksto rengyklėje';
 $string['recordrtc:recordvideo'] = 'Įrašyti vaizdo įrašą teksto rengyklėje';
 $string['resume'] = 'Santrauka';
 $string['screenbitrate'] = 'Ekrano duomenų srautas';

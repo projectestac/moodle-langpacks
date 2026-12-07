@@ -27,6 +27,6 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['eventgradereportviewed'] = 'Įvertinimo apžvalgos ataskaita peržiūrėta';
 $string['gradesoverview'] = 'Įvertinimų peržiūra';
-$string['overview:view'] = 'peržiūrėti apžvalgos ataskaitą';
+$string['overview:view'] = 'Peržiūrėti apžvalgos ataskaitą';
 $string['pluginname'] = 'Apžvalgos ataskaita';
 $string['privacy:metadata'] = 'Įvertinimų apžvalgos ataskaitoje rodomi tik kitose vietose saugomi duomenys.';

@@ -26,6 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Limpador de correo lixo';
+$string['privacy:metadata'] = 'O complemento Limpador de correo lixo non almacena ningún dato persoal.';
 $string['spamauto'] = 'Detectar automaticamente os patróns comúns de correo lixo';
 $string['spamcannotdelete'] = 'Non foi posíbel eliminar este usuario';
 $string['spamcannotfinduser'] = 'Non hai usuarios que coincidan coa súa busca';

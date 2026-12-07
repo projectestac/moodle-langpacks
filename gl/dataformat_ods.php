@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['dataformat'] = 'OpenDocument (.ods)';
-$string['privacy:metadata'] = 'O engadido de formato de datos OpenDocument non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato de datos OpenDocument non almacena ningún dato persoal.';
 $string['shortname'] = 'OpenDocument';

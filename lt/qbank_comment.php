@@ -29,7 +29,7 @@ $string['addcomment'] = 'Pridėti komentarą';
 $string['close'] = 'Uždaryti';
 $string['comment'] = 'Komentuoti';
 $string['comment_added'] = 'Naudotojas, kurio ID \'{$a->userid}\', pridėjo komentarą, kurio ID \'{$a->objectid}\'.
- prie klausimo, kurio ID "{$a->itemid}", "{$a->component}".';
+ prie klausimo, kurio ID „{$a->itemid}“, „{$a->component}“.';
 $string['comment_removed'] = 'The user with ID \'{$a->userid}\' deleted the comment with ID \'{$a->objectid}\'
  from the \'{$a->component}\' for the question with ID \'{$a->itemid}\'.';
 $string['commentdisabled'] = 'Šiuo metu komentarai šioje svetainėje išjungti. Susisiekite su svetainės administratoriumi.';

@@ -35,11 +35,11 @@ $string['alreadyexporting'] = 'Ya tiene una exportación de portafolio activa en
 $string['availableformats'] = 'Formatos de exportación disponibles';
 $string['callbackclassinvalid'] = 'La clase callback especificada era inválida o no era parte de la jerarquía portfolio_caller';
 $string['callercouldnotpackage'] = 'Error en el empaquetado de los datos para exportar: el error original fue {$a}';
-$string['cannotsetvisible'] = 'No se puede establecer este a visible - el plugin ha sido completamente deshabilitado debido a una mala configuración.';
+$string['cannotsetvisible'] = 'No se puede establecer esto como visible - la extensión se ha deshabilitado por completo debido a una configuración incorrecta';
 $string['commonportfoliosettings'] = 'Configuración común del portafolios';
-$string['commonsettingsdesc'] = '<p>El que se considere que una transferencia emplee una cantidad de tiempo  \'Moderada\' o \'Alta\' determina si el usuario podrá esperar o no para que se complete la transferencia .</p><p>Los tamaños hasta el umbral  \'Moderado\' se procesan inmediatamente sin preguntarle al usuario, y las transferencias de  \'Moderado\' y \'Alto\' determinan que se ofrezca la opción pero se advierta que tomarán un tiempo.</p><p>Adicionalmente, algunos plugins de portafolios pueden ignorar esta opción por completo y forzar a que todas las transferencias se pongan en lista de espera.</p>';
+$string['commonsettingsdesc'] = '<p>Que se considere que una transferencia requiere una cantidad de tiempo \'Moderada\' o \'Alta\' determina si el usuario puede esperar a que se complete la transferencia o no.</p><p>Los tamaños hasta el umbral \'Moderado\' se transfieren de inmediato sin preguntar al usuario, mientras que las transferencias \'Moderadas\' y \'Altas\' ofrecen la opción al usuario, pero advierten de que pueden tardar algún tiempo.</p><p>Además, algunas extensiones de portafolio pueden ignorar esta opción por completo y forzar que todas las transferencias se pongan en cola.</p>';
 $string['configexport'] = 'Configurar datos exportados';
-$string['configplugin'] = 'Configurar plugin de portafolios';
+$string['configplugin'] = 'Configurar extensión de portafolio';
 $string['configure'] = 'Configurar';
 $string['confirmcancel'] = '¿Está seguro de que desea cancelar esta exportación?';
 $string['confirmexport'] = 'Por favor, confirme esta exportación';
@@ -55,7 +55,7 @@ $string['displayinfo'] = 'Información sobre la exportación';
 $string['dontwait'] = 'No esperar';
 $string['enabled'] = 'Habilitar portafolios';
 $string['enableddesc'] = 'Al activarse los usuarios pueden exportar contenido, como entradas en foros y entrega de tareas, a portafolios externos o páginas HTML.';
-$string['err_uniquename'] = 'El nombre del portafolios debe ser único (por plugin)';
+$string['err_uniquename'] = 'El nombre del portafolio debe ser único (por extensión)';
 $string['exportalreadyfinished'] = 'Se ha completado la exportación del portafolios';
 $string['exportalreadyfinisheddesc'] = 'Se ha completado la exportación del portafolios';
 $string['exportcomplete'] = 'Se ha completado la exportación del portafolios';
@@ -89,24 +89,21 @@ $string['highdbsizethreshold'] = 'Dbsize de transferencia alta';
 $string['highdbsizethresholddesc'] = 'Número de registros en la base de datos por encima del cual se consiederará que la transferencia ocupa demasiado tiempo';
 $string['highfilesizethreshold'] = 'Tamaño de archivo de transferencia alto';
 $string['highfilesizethresholddesc'] = 'Archivos de tamaño mayor al de este umbral se consideran que toman mucho tiempo para transferirse';
-$string['insanebody'] = '¡Hola! Estás recibiendo este mensaje como administrador de  {$a->sitename}.
+$string['insanebody'] = '¡Hola! Está recibiendo este mensaje como administrador de {$a->sitename}.
 
-Algunas instancias del plugin de portafolios han sido deshabilitadas automáticamente por estar mal configuradas. Esto significa que los usuarios actualmente no pueden exportar contenidos a estos portafolios.
+Algunas instancias de extensiones de portafolio se han deshabilitado automáticamente debido a errores de configuración. Esto significa que los usuarios no pueden exportar contenido a estos portafolios en este momento.
 
-La lista de portafolios que han sido deshabilitados es:
+La lista de instancias de extensiones de portafolio que se han deshabilitado es:
 
 {$a->textlist}
 
-Esto debe corregirse lo antes posible, visitando {$a->fixurl}.';
-$string['insanebodyhtml'] = '<p>¡Hola! Estás recibiendo este mensaje como administrador de {$a->sitename}.</p>
-
-<p>Algunas instancias del plugin de portafolios han sido deshabilitadas automáticamente por estar mal configuradas. Esto significa que los usuarios actualmente no pueden exportar contenidos a estos portafolios.
-</p>
-<p>La lista de portafolios que han sido deshabilitados es:</p>
+Esto debe corregirse lo antes posible visitando {$a->fixurl}.';
+$string['insanebodyhtml'] = '<p>¡Hola! Está recibiendo este mensaje como administrador de {$a->sitename}.</p>
+<p>Algunas instancias de extensiones de portafolio se han deshabilitado automáticamente debido a errores de configuración. Esto significa que los usuarios no pueden exportar contenido a estos portafolios en este momento.</p>
+<p>La lista de instancias de extensiones de portafolio que se han deshabilitado es:</p>
 {$a->htmllist}
-<p>Esto debe corregirse lo antes posible, visitando <a href="{$a->fixurl}">las páginas de configuración del portafolio</a></p>';
-$string['insanebodysmall'] = '¡Hola! Estás recibiendo este mensaje como administrador de {$a->sitename}.
-Algunas instancias del plugin de portafolios han sido deshabilitadas automáticamente por estar mal configuradas. Esto significa que los usuarios actualmente no pueden exportar contenidos a estos portafolios. Esto debe corregirse lo antes posible visitando {$a->fixurl}.';
+<p>Esto debe corregirse lo antes posible visitando <a href="{$a->fixurl}">las páginas de configuración del portafolio</a></p>';
+$string['insanebodysmall'] = '¡Hola! Está recibiendo este mensaje como administrador de {$a->sitename}. Algunas instancias de extensiones de portafolio se han deshabilitado automáticamente debido a errores de configuración. Esto significa que los usuarios no pueden exportar contenido a estos portafolios en este momento. Esto debe corregirse lo antes posible visitando {$a->fixurl}.';
 $string['insanesubject'] = 'Algunos ejemplos de portafolios deshabilitados automáticamente';
 $string['instancedeleted'] = 'Portafolios eliminado con éxito';
 $string['instanceismisconfigured'] = 'La instancia de portafolios está mal configurada y se ha pasado por alto. El error fue: {$a}';
@@ -142,23 +139,23 @@ $string['logs'] = 'Transferir registros';
 $string['logsummary'] = 'Transferencias anteriores exitosas';
 $string['manageportfolios'] = 'Gestionar portafolios';
 $string['manageyourportfolios'] = 'Gestionar sus portafolios';
-$string['mimecheckfail'] = 'El plugin de portafolio {$a->plugin} no soporta ese mimetype {$a->mimetype}';
+$string['mimecheckfail'] = 'La extensión de portafolio {$a->plugin} no admite ese tipo MIME {$a->mimetype}';
 $string['missingcallbackarg'] = 'Falta el argumento callback {$a->arg} para la clase {$a->class}';
 $string['moderatedbsizethreshold'] = 'Dbsize transferencia moderada';
 $string['moderatedbsizethresholddesc'] = 'Número de registros db sobre los que se considerarán que toman un tiempo moderado para transferirse';
 $string['moderatefilesizethreshold'] = 'Moderar transferencia de tamaño de archivo';
 $string['moderatefilesizethresholddesc'] = 'Los tamaños de archivo mayores a este umbral se considerarán que toman un tiempo moderado para transferirse';
-$string['multipleinstancesdisallowed'] = 'Tratando de crear otra instancia de un plugin que ha sido deshabilitado en múltiples ocasiones ({$a})';
+$string['multipleinstancesdisallowed'] = 'Intentando crear otra instancia de una extensión que no permite múltiples instancias ({$a})';
 $string['mustsetcallbackoptions'] = 'Debe configurar las opciones de callback en el constructor portfolio_add_button o emplear el método de set_callback_options';
 $string['noavailableplugins'] = 'Disculpe, pero no hay portafolios disponibles para ser exportados';
 $string['nocallbackclass'] = 'No se pudo encontrar la clase callback para usar ({$a})';
 $string['nocallbackcomponent'] = 'No se pudo encontrar el componente especificado {$a}.';
 $string['nocallbackfile'] = 'Algo está roto dentro del módulo que está tratando de exportar - no pudo encontrarse el archivo de portafolio necesario';
 $string['noclassbeforeformats'] = 'Debe configurar la clase callback antes de llamar a  set_formats en portfolio_button';
-$string['nocommonformats'] = 'No existen formatos comunes entre los plugins disponibles y el sitio que llama {$a->location} (formatos soportados  {$a->formats})';
+$string['nocommonformats'] = 'No existen formatos comunes entre ninguna extensión de portafolio disponible y la ubicación que realiza la llamada {$a->location} (formatos admitidos por quien llama: {$a->formats})';
 $string['noinstanceyet'] = 'No se ha seleccionado';
 $string['nologs'] = 'No hay registros para mostrar!';
-$string['nomultipleexports'] = 'Lo siento, pero el destino del portafolio ({$a->plugin}) no soporta exportaciones múltiples al mismo tiempo. Por favor <a href="{$a->link}">termine primero el actual</a> e inténtelo de nuevo';
+$string['nomultipleexports'] = 'Lo sentimos, pero el destino del portafolio ({$a->plugin}) no admite múltiples exportaciones al mismo tiempo. Por favor, <a href="{$a->link}">termine primero la actual</a> e inténtelo de nuevo';
 $string['nonprimative'] = 'Se pasó un valor no primitivo como argumento callback a portfolio_add_button. No se puede continuar. La clave era {$a->key} y el valor era {$a->value}';
 $string['nopermissions'] = 'Lo sentimos, pero no tiene los permisos necesarios para exportar archivos de esta zona';
 $string['notexportable'] = 'Lo sentimos, pero el tipo de contenido que está tratando de exportar no es exportable';
@@ -168,12 +165,12 @@ $string['notyours'] = 'Usted está tratando de reanudar una exportación de un p
 $string['nouploaddirectory'] = 'No pudo crearse un directorio temporal para empaquetar sus datos allí';
 $string['off'] = 'Habilitado, pero oculto';
 $string['on'] = 'Activado y visible';
-$string['plugin'] = 'Plugin Portafolio';
+$string['plugin'] = 'Extensión de portafolio';
 $string['plugincouldnotpackage'] = 'Error en el empaquetado de los datos para exportar: el error original fue {$a}';
-$string['pluginismisconfigured'] = 'El plugin de portafolio está mal configurado , omitiendo. El error fue: {$a}';
+$string['pluginismisconfigured'] = 'La extensión de portafolio está mal configurada, omitiendo. El error fue: {$a}';
 $string['portfolio'] = 'Portafolio';
 $string['portfolios'] = 'Portafolios';
-$string['privacy:metadata'] = 'El subsistema de portafolio actúa como un canal, pasando solicitudes de plugins a los diferentes plugins de portafolio.';
+$string['privacy:metadata'] = 'El subsistema de portafolio actúa como un canal que transmite solicitudes de las extensiones a las distintas extensiones de portafolio.';
 $string['privacy:metadata:instance'] = 'Identificador del portafolios';
 $string['privacy:metadata:instancesummary'] = 'Almacena datos acerca de instancias y preferencias del portafolio.';
 $string['privacy:metadata:name'] = 'Nombre de preferencia';
@@ -185,7 +182,7 @@ $string['privacy:metadata:portfolio_log:userid'] = 'ID del usuario que exportó 
 $string['privacy:metadata:portfolio_tempdata'] = 'Almacena datos temporales para exportaciones de portafolios.';
 $string['privacy:metadata:portfolio_tempdata:data'] = 'Exportar datos';
 $string['privacy:metadata:portfolio_tempdata:expirytime'] = 'Hora a la que expirará este registro';
-$string['privacy:metadata:portfolio_tempdata:instance'] = 'Instancia de plugin de Portafolios siendo utilizada';
+$string['privacy:metadata:portfolio_tempdata:instance'] = 'Instancia de extensión de portafolio que se está utilizando';
 $string['privacy:metadata:portfolio_tempdata:userid'] = 'Usuario efectuando la exportación';
 $string['privacy:metadata:userid'] = 'ID del usuario';
 $string['privacy:metadata:value'] = 'Valor para la preferencia';
@@ -197,8 +194,8 @@ $string['selectedformat'] = 'Elegir el formato de exportación';
 $string['selectedwait'] = '¿Elegir esperar?';
 $string['selectplugin'] = 'Seleccione el destino';
 $string['showhide'] = 'Mostrar / ocultar';
-$string['singleinstancenomultiallowed'] = 'Solo está disponible una instancia del plugin de portafolio, no está soportado realizar múltiples exportaciones por sesión, y ahora mismo hay una exportación activa en la sesión usando este plugin';
-$string['somepluginsdisabled'] = 'Algunos plugins de portafolio han sido deshabilitados porque están mal configurados o tienen la siguientes dependencias mal configuradas:';
+$string['singleinstancenomultiallowed'] = '¡Solo hay una instancia de extensión de portafolio disponible, no admite múltiples exportaciones por sesión y ya hay una exportación activa en la sesión usando esta extensión!';
+$string['somepluginsdisabled'] = 'Algunas extensiones completas de portafolio se han deshabilitado porque están mal configuradas o dependen de otro elemento que lo está:';
 $string['sure'] = '¿Confirma que desea eliminar "{$a} \'? Esta acción no se podrá deshacer.';
 $string['thirdpartyexception'] = 'Una excepción de un tercero se produjo durante la exportación del portafolio ({$a}). Se detectó y se volvió a realizar pero realmente debería de arreglarse';
 $string['transfertime'] = 'Tiempo de transferencia';

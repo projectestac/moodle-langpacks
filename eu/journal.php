@@ -184,7 +184,7 @@ $string['rate'] = 'Kalifikazioa';
 $string['remindbefore'] = 'Jakinarazi ikasleei itxiera-data baino lehen';
 $string['remindbefore_help'] = 'Sarrerarik idatzi ez duten ikasleei mezu bat bidaltzen zaie egunkaria itxi baino askoz lehenago. Itxiera-data aldatzen bada, berriro gogorarazten zaie.';
 $string['reminderbody'] = '{$a->course} ikastaroko "{$a->journal}" egunkaria {$a->timeclose} ixten da, eta oraindik ez duzu sarrerarik idatzi. Hemen idatzi dezakezu: {$a->url}';
-$string['reminderbodyhtml'] = '<p>{$a->course} ikastaroko <a href="{$a->url}">{$a->journal} egunkaria</a> {$a->timecloseixten da, eta oraindik ez duzu sarrerarik idatzi.</p>';
+$string['reminderbodyhtml'] = '<p>{$a->course} ikastaroko <a href="{$a->url}">{$a->journal} egunkaria</a> {$a->timeclose} ixten da, eta oraindik ez duzu sarrerarik idatzi.</p>';
 $string['remindersubject'] = 'Egunkaria laster itxiko da: {$a}';
 $string['remindertask'] = 'Jakinarazi ikasleei egunkarien itxiera-data baino lehen';
 $string['removeentries'] = 'Ezabatu sarrera guztiak';

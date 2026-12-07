@@ -32,4 +32,4 @@ $string['nologsfound'] = 'Šios atsarginės kopijos žurnalų nerasta.';
 $string['pluginname'] = 'Atsarginės kopijos statistika';
 $string['privacy:metadata'] = 'Atsarginių kopijų ataskaitų papildinys nesaugo jokių asmeninių duomenų.';
 $string['strftimetime'] = '%I:%M:%S %p';
-$string['viewlogs'] = 'Žiūrėti logus';
+$string['viewlogs'] = 'Peržiūrėti žurnalus';

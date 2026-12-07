@@ -83,5 +83,5 @@ $string['unenrolselfconfirm'] = '¿Desea realmente darse de baja del curso "{$a}
 $string['unenroluser'] = '¿Desea realmente dar de baja la matrícula del usuario "{$a->user}" del curso "{$a->course}"';
 $string['unenrolusers'] = 'Dar de baja usuarios';
 $string['wscannotenrol'] = 'Con esta extensión no se puede matricular manualmente un usuario en el curso id = {$a->courseid}';
-$string['wsnoinstance'] = 'La extensión (plugin) para la matriculación manual no existe o está deshabilitada para el curso (id = {$a->courseid})';
+$string['wsnoinstance'] = 'La extensión de matriculación manual no existe o está deshabilitada para el curso (id = {$a->courseid})';
 $string['wsusercannotassign'] = 'No tiene permisos para asignar el rol ({$a->roleid}) a este usuario ({$a->userid}) en este curso ({$a->courseid}).';

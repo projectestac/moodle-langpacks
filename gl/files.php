@@ -43,3 +43,26 @@ $string['privacy:metadata:files:source'] = 'A orixe do ficheiro';
 $string['privacy:metadata:files:timecreated'] = 'A hora na que foi creado o ficheiro';
 $string['privacy:metadata:files:timemodified'] = 'A hora na que foi modificado o ficheiro';
 $string['privacy:metadata:files:userid'] = 'O usuario que creou o ficheiro';
+$string['redactor'] = 'Anonimización de ficheiros';
+$string['redactor:exifremover'] = 'Eliminador de EXIF';
+$string['redactor:exifremover:emptyremovetags'] = 'As etiquetas que se eliminan non poden estar baleiras!';
+$string['redactor:exifremover:enabled'] = 'Activar o eliminador de EXIF';
+$string['redactor:exifremover:enabled_desc'] = 'De forma predeterminada, o eliminador de EXIF só admite ficheiros JPG, con PHP GD ou con ExifTool se está configurado.
+Usar PHP GD con este fin pode reducir a calidade da imaxe.
+
+Para mellorar o rendemento do eliminador de EXIF, configure os axustes de ExifTool que hai a continuación.
+
+Pode atopar máis información sobre como instalar ExifTool en {$a->link}';
+$string['redactor:exifremover:failedprocessexiftool'] = 'Fallou a anonimización: non se puido procesar o ficheiro con ExifTool!';
+$string['redactor:exifremover:failedprocessgd'] = 'Fallou a anonimización: non se puido procesar o ficheiro con PHP GD!';
+$string['redactor:exifremover:heading'] = 'ExifTool';
+$string['redactor:exifremover:mimetype'] = 'Tipos MIME admitidos';
+$string['redactor:exifremover:mimetype_desc'] = 'Para engadir tipos MIME novos, asegúrese de que están incluídos en <a href="./tool/filetypes/index.php">Tipos de ficheiro</a>.';
+$string['redactor:exifremover:removetags'] = 'Etiquetas EXIF que se eliminarán';
+$string['redactor:exifremover:removetags_desc'] = 'As etiquetas EXIF que hai que eliminar.';
+$string['redactor:exifremover:tag:all'] = 'Todas';
+$string['redactor:exifremover:tag:gps'] = 'Só GPS';
+$string['redactor:exifremover:tooldoesnotexist'] = 'Fallou a anonimización: ExifTool non existe!';
+$string['redactor:exifremover:toolpath'] = 'Ruta a ExifTool';
+$string['redactor:exifremover:toolpath_desc'] = 'Para usar ExifTool, indique a ruta ao executábel de ExifTool.
+Nos sistemas Unix/Linux, a ruta adoita ser /usr/bin/exiftool.';

@@ -25,6 +25,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['additionalskiptables'] = 'Táboas adicionais que se omiten';
+$string['additionalskiptables_desc'] = 'Unha lista de táboas (separadas por comas) que se deben omitir ao executar a busca e substitución na base de datos.';
 $string['cannotfit'] = 'A substitución é máis longa que o orixinal e non se permite o acurtamento; non pode continuar.';
 $string['disclaimer'] = 'Entendo os riscos desta operación';
 $string['doit'] = 'Si, facelo!';
@@ -33,10 +35,10 @@ $string['invalidcharacter'] = 'Atopáronse caracteres non admitidos no texto par
 $string['notifyfinished'] = '...rematada';
 $string['notifyrebuilding'] = 'Reconstruíndo a caché do curso...';
 $string['notimplemented'] = 'Vaites, esta característica non está incorporada no seu controlador de bases de datos.';
-$string['notsupported'] = 'Este script debería de ser considerado como experimental. Os cambios que faga non poden ser revertidos, polo que debería de facerse unha copia de seguridade completa antes de executar o script!';
+$string['notsupported'] = 'Este script débese considerar experimental. Os cambios que faga non se poden desfacer, así que hai que facer unha copia de seguranza completa antes de executalo!';
 $string['pageheader'] = 'Buscar e substituír texto dentro de toda a base de datos';
 $string['pluginname'] = 'Buscar e substituír en bases de datos';
-$string['privacy:metadata'] = 'O engadido de Buscar e substituír en bases de datos non almacena ningunha información persoal.';
+$string['privacy:metadata'] = 'O complemento de Buscar e substituír en bases de datos non almacena ningunha información persoal.';
 $string['replacewith'] = 'Substituír con esta cadea';
 $string['replacewithhelp'] = 'usualmente o URL do novo servidor';
 $string['searchwholedb'] = 'Buscar en toda a base de datos para';

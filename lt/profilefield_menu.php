@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Iškrentantis meniu';
-$string['privacy:metadata:profilefield_menu:data'] = 'Iškrentančio meniu naudotojo profilio lauko naudotojo duomenys';
+$string['privacy:metadata:profilefield_menu:data'] = 'Išskleidžiamojo meniu naudotojo profilio lauko naudotojo duomenys';
 $string['privacy:metadata:profilefield_menu:dataformat'] = 'Išskleidžiamojo meniu naudotojo profilio lauko naudotojo duomenų formatas';
 $string['privacy:metadata:profilefield_menu:fieldid'] = 'Profilio lauko ID';
 $string['privacy:metadata:profilefield_menu:tableexplanation'] = 'Papildomi profilio duomenys';

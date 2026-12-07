@@ -32,10 +32,13 @@ $string['adddeployment:invaliddeploymentiderror'] = 'Neteisingas dislokacijos ID
 $string['adddeployment:name'] = 'Diegimo pavadinimas';
 $string['addtocourse'] = 'Pridėti į kursą';
 $string['addtogradebook'] = 'Pridėti į įvertinimų knygelę';
-$string['allowframeembedding'] = 'Pastaba: rekomenduojama įjungti svetainės administravimo nustatymą „Leisti rėmelių įterpimą“, kad įrankiai būtų rodomi rėmelyje, o ne naujame lange.';
+$string['allowframeembedding'] = 'Pastaba: rekomenduojama įjungti svetainės administravimo nustatymą „Leisti įterpti rėmelius“, kad įrankiai būtų rodomi rėmelyje, o ne naujame lange.';
 $string['authltimustbeenabled'] = 'Pastaba: Šiam papildiniui taip pat reikia įjungti LTI autentifikavimo papildinį.';
 $string['cartridgeurl'] = 'Cartridge URL';
 $string['cookiesarerequired'] = 'Jūsų naršyklė blokuoja slapukus';
+$string['cookiesarerequiredinfo'] = 'Šio įrankio negalima paleisti, nes atrodo, kad jūsų naršyklė blokuoja trečiųjų šalių slapukus.
+<br><br>
+Norėdami naudoti šį įrankį, pabandykite pakeisti naršyklės slapukų nustatymus arba naudoti kitą naršyklę.';
 $string['copiedtoclipboard'] = '{$a} nukopijuotas į iškarpinę';
 $string['copytoclipboard'] = 'Nukopijuoti į iškarpinę';
 $string['couldnotestablishproxy'] = 'Nepavyko sukurti įgaliotojo serverio su vartotoju.';
@@ -47,7 +50,7 @@ $string['deletedactivitydescription'] = 'Šio egzemplioriaus bendrinama veikla b
 $string['deploymentadd'] = 'Pridėti dislokavimą';
 $string['deploymentaddnotice'] = 'Dislokavimas pridėtas';
 $string['deploymentdelete'] = 'Ištrinti dislokavimą';
-$string['deploymentdeleteconfirm'] = 'Įspėjimas: ištrynus diegimą, visi naudotojai, neteks prieigos prie išteklių nuorodų, susietų su šio įrankio diegimu platformoje. Šių išteklių narių ir įverčių sinchronizavimo paslaugos taip pat bus pašalintos. Ar tikrai norite ištrinti diegimo ID „{$a}“?';
+$string['deploymentdeleteconfirm'] = 'Įspėjimas: ištrynus diegimą, visi naudotojai, neteks prieigos prie išteklių nuorodų, susietų su šio įrankio diegimu platformoje. Šių išteklių narių ir įvertinimų sinchronizavimo paslaugos taip pat bus pašalintos. Ar tikrai norite ištrinti diegimo ID „{$a}“?';
 $string['deploymentdeletenotice'] = 'Diegimas ištrintas';
 $string['deploymentid'] = 'Diegimo ID';
 $string['deployments'] = 'Diegimai';
@@ -82,22 +85,22 @@ $string['launchurl'] = 'Paleidimo URL';
 $string['loginurl'] = 'Inicijuoti prisijungimo URL';
 $string['lti13'] = 'LTI Advantage';
 $string['lti13launchdetails'] = 'Išsami paleidimo informacija';
-$string['lti13launchdetails_help'] = 'Paleidimo URL ir tinkintų ypatybių reikia tik rankiniu būdu konfigūruojant šaltinio nuorodą platformoje. Kur įmanoma, dėstytojai turėtų teikti pirmenybę turinio atrankos (giliųjų nuorodų) procesui, kad būtų sukurtos išteklių nuorodos.';
+$string['lti13launchdetails_help'] = 'Paleidimo URL ir pasirinktinių ypatybių reikia tik rankiniu būdu konfigūruojant ištekliaus nuorodą platformoje. Kur įmanoma, dėstytojai turėtų teikti pirmenybę turinio atrankos (giliųjų nuorodų) procesui, kad būtų sukurtos išteklių nuorodos.';
 $string['lti:config'] = 'Konfigūruoti „Paskelbti kaip LTI įrankį“ egzempliorius';
 $string['lti:unenrol'] = 'Išregistruoti naudotojus iš kurso';
 $string['ltiadvdynregerror:invalidopenidconfigjson'] = 'Gaunant OpenID konfigūraciją iš platformos kilo problema. Rezultatas negalioja JSON. Tai taip pat gali sukelti užblokuotų prieglobų konfigūracija. Įsitikinkite, kad svetainė sukonfigūruota prisijungti prie platformos domeno, ir bandykite dar kartą naudodami naują registracijos URL.';
 $string['ltiadvlauncherror:invaliddeployment'] = 'Netinkami paleidimo duomenys arba įrankio konfigūracija. Diegimo nepavyko rasti (diegimo ID: {$a}).';
 $string['ltiadvlauncherror:invalidid'] = 'Netinkami paleidimo duomenys. Išteklius „{$a}“ nepasiekiamas arba jo nėra.';
 $string['ltiadvlauncherror:invalidregistration'] = 'Netinkami paleidimo duomenys arba įrankio konfigūracija. Nepavyko rasti platformos registracijos (išdavėjas: {$a->platform}, kliento ID: {$a->clientid}).';
-$string['ltiadvlauncherror:missingid'] = 'Netinkami paleidimo duomenys. Priskirtas paraiškos laukas „id“ reikalingas norint pradėti veiklą arba išteklių per „LTI Advantage“.';
+$string['ltiadvlauncherror:missingid'] = 'Netinkami paleidimo duomenys. Pasirinktinis teiginio laukas „id“ reikalingas norint pradėti veiklą arba išteklių per „LTI Advantage“.';
 $string['ltilegacy'] = 'Legacy LTI (1.1/2.0)';
 $string['ltilegacydeprecatednotice'] = 'Seni LTI (1.1/2.0) įrankiai nebenaudojami. Dabar turinys turėtų būti bendrinamas naudojant LTI Advantage.';
 $string['ltiversion'] = 'LTI versija';
 $string['ltiversion_help'] = 'LTI versija, kuri bus naudojama norint pasiekti paskelbtą turinį.
 
-„LTI Advantage“ leidžia skelbti turinį iš anksto užsiregistravusiose platformose, nereikalaujant platformos pakeitimų, kai tik skelbiamas naujas turinys. Saugos sutartis sudaroma tarp platformos ir įrankio.
+„LTI Advantage“ leidžia skelbti turinį iš anksto užsiregistravusiose platformose, nereikalaujant platformos pakeitimų, kai tik skelbiamas naujas turinys. Saugumo sutartis sudaroma tarp platformos ir įrankio.
 
-Pasenusiose versijose (1.1 ir 2.0) reikalaujama, kad naudotojui būtų sukurta nauja įrankio registracija kiekvienai naujai paskelbto turinio daliai, nes kiekviena paskelbto turinio dalis turi savo saugos sutartį su naudotojo svetaine ir turi būti nustatyta pagal atvejį atvejo pagrindu.';
+Pasenusiose versijose (1.1 ir 2.0) reikalaujama, kad naudotojui būtų sukurta nauja įrankio registracija kiekvienai naujai paskelbto turinio daliai, nes kiekviena paskelbto turinio dalis turi savo saugumo sutartį su naudotojo svetaine ir turi būti nustatyta pagal atvejį atvejo pagrindu.';
 $string['managedeployments'] = 'Tvarkyti dislokavimus';
 $string['maxenrolled'] = 'Maksimalus užsiregistravusių naudotojų skaičius';
 $string['maxenrolled_help'] = 'Didžiausias nuotolinių naudotojų, galinčių pasiekti įrankį, skaičius. Jei nustatyta į nulį, užsiregistravusių naudotojų skaičius neribojamas.';
@@ -125,7 +128,7 @@ $string['platformdetailsinfo'] = 'Kai įrankis bus nustatytas platformoje, norin
 <li>Jei registruojama rankiniu būdu, ši informacija turi būti rankiniu būdu nukopijuota iš platformos.</li>
 </ul>';
 $string['pluginname'] = 'Paskelbti kaip LTI įrankį';
-$string['pluginname_desc'] = 'Papildinys „Paskelbti kaip LTI įrankį“ kartu su LTI autentifikavimo įskiepiu leidžia nuotoliniams naudotojams pasiekti pasirinktus kursus ir veiklą. Kitaip tariant, Moodle veikia kaip LTI įrankių tiekėjas.';
+$string['pluginname_desc'] = 'Papildinys „Paskelbti kaip LTI įrankį“ kartu su LTI autentifikavimo papildiniu leidžia nuotoliniams naudotojams pasiekti pasirinktus kursus ir veiklą. Kitaip tariant, Moodle veikia kaip LTI įrankių tiekėjas.';
 $string['privacy:metadata:enrol_lti_users'] = 'Naudotojų, užsiregistravusių per LTI teikėją, sąrašas';
 $string['privacy:metadata:enrol_lti_users:lastaccess'] = 'Laikas, kai naudotojas paskutinį kartą lankėsi kurse';
 $string['privacy:metadata:enrol_lti_users:lastgrade'] = 'Paskutinis naudotojo įvertinimas, kuris buvo įrašytas';
@@ -188,7 +191,7 @@ $string['secret_help'] = 'Simbolių eilutė, kuri bendrinama su nuotoline sistem
 $string['sharedexternaltools'] = 'Paskelbta kaip LTI įrankiai';
 $string['successfulregistration'] = 'Sėkminga registracija';
 $string['tasksyncgrades'] = 'Paskelbti kaip LTI įrankio įvertinimo sinchronizavimą';
-$string['tasksyncmembers'] = '"Paskelbti kaip LTI įrankį" naudotojų sinchronizacija';
+$string['tasksyncmembers'] = '„Paskelbti kaip LTI įrankį“ naudotojų sinchronizacija';
 $string['tooldetails'] = 'Įrankio detalės';
 $string['toolsprovided'] = 'Paskelbtos priemonės';
 $string['toolsprovided_help'] = 'Įrankis gali būti bendrinamas su kita svetaine, pateikiant išsamią paleidimo informaciją arba registracijos URL.';

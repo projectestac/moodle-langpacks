@@ -60,7 +60,7 @@ $string['certaintyshort1'] = 'C=1';
 $string['certaintyshort2'] = 'C=2';
 $string['certaintyshort3'] = 'C=3';
 $string['dontknow'] = 'Nėra idėjos';
-$string['foransweredquestions'] = 'Rezultatai tik {$a} klausimų, į kuriuos buvo atsakyta';
+$string['foransweredquestions'] = 'Rezultatai tik atsakytų klausimų ({$a})';
 $string['forentirequiz'] = 'Rezultatai visam testui ({$a} klausimų (-ai))';
 $string['howcertainareyou'] = 'Ar jūs tuo tikras? {$a->help}: {$a->choices}';
 $string['judgementok'] = 'Gerai';

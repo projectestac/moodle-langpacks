@@ -25,4 +25,4 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['privacy:metadata:plugintypefileconverter'] = 'O subsistema de convertedor de ficheiros actúa como unha canle, pasando solicitudes de engadidos a varios engadidos convertedores de ficheiros.';
+$string['privacy:metadata:plugintypefileconverter'] = 'O subsistema de convertedor de ficheiros actúa como unha canle, pasando solicitudes de complementos a varios complementos convertedores de ficheiros.';

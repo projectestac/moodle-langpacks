@@ -25,11 +25,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['description'] = 'Permitir só estudantes que pertenzan a un grupo dentro dun agrupamento específico.';
+$string['description'] = 'Permitir só o alumnado que pertenza a un grupo dentro dun agrupamento específico.';
 $string['error_selectgrouping'] = 'Debe seleccionar un agrupammento.';
-$string['missing'] = '(Falta agrupamento)';
+$string['missing'] = '(Falta o agrupamento)';
 $string['pluginname'] = 'Restrición por agrupamento';
-$string['privacy:metadata'] = 'O engadido de restrición por agrupamento non garda ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de restrición por agrupamento non garda ningún dato persoal.';
 $string['requires_grouping'] = 'Pertences a un grupo en <strong>{$a}</strong>';
 $string['requires_notgrouping'] = 'Non pertences a un grupo en <strong>{$a}</strong>';
 $string['title'] = 'Agrupamento';

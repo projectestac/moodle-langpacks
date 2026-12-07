@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Importuoti klausimus';
-$string['privacy:metadata'] = 'Įskiepis "Importuoti klausimų banką" importuoja klausimus iš failo pagal pasirinktą failo formatą.';
+$string['privacy:metadata'] = 'Papildinys „Importuoti klausimų banką“ importuoja klausimus iš failo pagal pasirinktą failo formatą.';

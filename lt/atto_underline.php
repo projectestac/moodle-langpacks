@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Pabraukti';
-$string['privacy:metadata'] = 'Atto_underline papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys atto_underline nesaugo jokių asmeninių duomenų.';

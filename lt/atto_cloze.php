@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Cloze rengyklė';
-$string['privacy:metadata'] = 'Atto Cloze rengyklės įskiepis nesaugo jokių asmens duomenų.';
+$string['privacy:metadata'] = 'Atto Cloze rengyklės papildinys nesaugo jokių asmens duomenų.';

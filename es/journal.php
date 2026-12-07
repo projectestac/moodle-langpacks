@@ -52,7 +52,6 @@ $string['pluginname'] = 'Diario';
 $string['rate'] = 'Calificar';
 $string['removeentries'] = 'Borrar todas las entradas';
 $string['saveallfeedback'] = 'Grabar todas mis retroalimentaciones';
-$string['showoverview'] = 'Mostrar un resumen de los Diarios en mi Moodle';
 $string['showrecentactivity'] = 'Mostrar la actividad reciente';
 $string['startoredit'] = 'Iniciar o editar mi entrada en el Diario';
 $string['viewentries'] = 'Ver las entradas';

@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['dataformat'] = 'Javascript Object Notation (.json)';
-$string['privacy:metadata'] = 'O engadido de formato de datos JavaScript Object Notation (JSON) non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato de datos JavaScript Object Notation (JSON) non almacena ningún dato persoal.';
 $string['shortname'] = 'JavaScript Object Notation (JSON)';

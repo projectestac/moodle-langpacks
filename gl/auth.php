@@ -27,14 +27,14 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['actauthhdr'] = 'Hai complementos de autenticación dispoñíbeis';
 $string['allowaccountssameemail'] = 'Permitir contas co mesmo correo-e';
-$string['allowaccountssameemail_desc'] = 'Se o activa, máis dunha conta de usuario pode compartir o mesmo enderezo de correo-e. Isto pode implicar riscos de seguridade ou privacidade; por exemplo, co correo-e para confirmación de cambio de contrasinal.';
+$string['allowaccountssameemail_desc'] = 'Se se activa, varias contas de usuario poden compartir o mesmo enderezo de correo. Isto pode causar problemas de seguranza ou de privacidade, por exemplo co correo de confirmación do cambio de contrasinal.';
 $string['alternatelogin'] = 'Se introduce aquí un URL, empregarase como páxina de acceso ao sitio. A páxina debería conter un formulario cuxa propiedad de acción estea estabelecida a <strong>«{$a}»</strong> e devolva os campos <strong>nome de usuario</strong> e <strong>contrasinal</strong>.<br />Teña tino e non introduza un URL incorrecto xa pode bloquear o sitio.<br />Deixe este axuste en branco para empregar a páxina de acceso predeterminada.';
 $string['alternateloginurl'] = 'URL de acceso alternativo';
 $string['auth_changepasswordhelp'] = 'Axuda para cambiar o contrasinal';
 $string['auth_changepasswordhelp_expl'] = 'Presenta axuda aos usuarios que perderon o seu contrasinal {$a}. Esta opción pode presentarse ademais de ou no canto do <strong>URL para cambiar o contrasinal</strong> ou como un cambio de contrasinal interno de Moodle.';
 $string['auth_changepasswordurl'] = 'URL para cambiar o contrasinal';
 $string['auth_changepasswordurl_expl'] = 'Especifique o URL ao que remitir aos usuarios que perderon o seu contrasinal {$a}. Seleccione <strong>Non</strong> na páxina <strong>Empregar a páxina estándar de cambio de contrasinal</strong>.';
-$string['auth_changingemailaddress'] = 'Vostede solicitou un cambio de enderezo de correo dende {$a->oldemail} cara a {$a->newemail}. Por razóns de seguridade, témoslle enviada unha mensaxe por correo ao novo enderezo para confirmar que é vostede o titular. O seu novo enderezo será actualizado unha vez que abra a ligazón que lle enviamos nesa mensaxe.';
+$string['auth_changingemailaddress'] = 'Solicitou un cambio de enderezo de correo, de {$a->oldemail} a {$a->newemail}. Por razóns de seguranza, enviámoslle unha mensaxe ao enderezo novo para confirmar que é seu. O seu enderezo de correo actualizarase en canto abra o URL que lle enviamos na mensaxe. A ligazón de confirmación caducará en 10 minutos.';
 $string['auth_common_settings'] = 'Axustes comúns';
 $string['auth_data_mapping'] = 'Asignación de datos';
 $string['auth_fieldlock'] = 'Bloquear o valor';
@@ -44,6 +44,8 @@ $string['auth_fieldlocks'] = 'Bloquear os campos de usuario';
 $string['auth_fieldlocks_help'] = '<p>Vostede pode bloquear os campos de datos dos usuarios, isto é útil en sitios onde eses datos son mantidos por administradores de forma manual, editando os rexistros dos usuarios ou enviándoos mediante a utilidade «Enviar usuarios». Se vostede bloquea campos requiridos por Moodle, asegúrese de que fornece eses datos ao crear as contas dos usuarios; doutro modo as contas non serán utilizábeis.</p><p>Considere fixar este axuste de bloqueo en «Desbloqueado se está baleiro», para evitar este problema.</p>';
 $string['auth_fieldmapping'] = 'Asignación de datos ({$a})';
 $string['auth_invalidnewemailkey'] = 'Erro: Si está tentando confirmar un cambio de enderezo de correo. debe ter cometido un error ao copiar o URL que lle enviamos por correo. Copie a ligazón e tenteo de novo.';
+$string['auth_loginpasswordtoggle'] = 'Botón para amosar o contrasinal';
+$string['auth_loginpasswordtoggle_desc'] = 'Engade unha icona no campo do contrasinal da pantalla de acceso que permite aos usuarios amosar ou agochar o contrasinal que escribiron.';
 $string['auth_loginrecaptcha'] = 'Activar reCAPTCHA para o acceso';
 $string['auth_loginrecaptcha_desc'] = 'Engade un elemento de formulario de confirmación visual/sonoro á páxina de acceso. Isto reduce o risco de intentos de acceso non xustificados. Consulte <a target="_blank" href="https://www.google.com/recaptcha">Google reCAPTCHA</a> para obter máis detalles.';
 $string['auth_multiplehosts'] = 'Pode especificar varios servidores (p.ex. servidor1.com;servidor2.com;servidor3.com) ou (p.ex. xxx.xxx.xxx.xxx;xxx.xxx.xxx.xxx)';
@@ -79,18 +81,23 @@ $string['cannotmapfield'] = 'O campo «{$a->fieldname}» non pode ser asignado p
 $string['changepassword'] = 'URL para cambiar o contrasinal';
 $string['changepasswordhelp'] = 'Aquí pode especificar onde poden os seus usuarios recuperar ou cambiar o seu nome de usuario/contrasinal se o esqueceron. Para elo, aparecerá un botón na páxina de acceso. Se deixa isto en branco, non se amosará este botón.';
 $string['chooseauthmethod'] = 'Escolla un método de autenticación';
-$string['chooseauthmethod_help'] = 'Este axuste determina o método de autenticación empregado cando o usuario accede. Só debe escoller a activación do engadido de autenticación, senón o usuario xa non poderá acceder. Para bloquear o acceso de usuarios seleccione «Sen acceso»';
+$string['chooseauthmethod_help'] = 'Este axuste determina o método de autenticación empregado cando o usuario accede. Só debe escoller a activación do complemento de autenticación, senón o usuario xa non poderá acceder. Para bloquear o acceso de usuarios seleccione «Sen acceso»';
 $string['createpassword'] = 'Xerar o contrasinal e notificar ao usuario';
 $string['createpasswordifneeded'] = 'Crear un contrasinal se for preciso';
 $string['emailchangecancel'] = 'Cancelar o cambio de correo';
 $string['emailchangepending'] = 'Cambio pendente. Abra a ligazón enviada a {$a->preference_newemail}.';
 $string['emailnowexists'] = 'O enderezo de correo que tentou asignar ao seu perfil foi asignado a outra persoa. A súa solicitude de cambio queda cancelada, mais pode tentalo con outro enderezo.';
 $string['emailupdate'] = 'Actualización do enderezo de correo';
-$string['emailupdatemessage'] = 'Estimado {$a->fullname},
+$string['emailupdatemessage'] = 'Ola, {$a->firstname}:
 
-Solicitou un cambio do seu enderezo de correo para a súa conta en {$a->site}. Para confirmar este cambio, vaia ao seguinte enderezo web:
+Solicitou un cambio do enderezo de correo da súa conta en {$a->site}.
 
-{$a->url}
+Para confirmar este cambio, prema na seguinte ligazón:
+
+<a href="{$a->url}">Confirmar o cambio de correo</a>
+
+
+A ligazón de confirmación caducará en <strong>10 minutos</strong>.
 
 {$a->supportemail}';
 $string['emailupdatesuccess'] = 'O enderezo de correo do usuario <em>{$a->fullname}</em> foi actualizado correctamente a <em>{$a->email}</em>.';
@@ -125,7 +132,7 @@ $string['informpasswordpolicy'] = 'O contrasinal debería ter {$a}';
 $string['instructions'] = 'Instrucións';
 $string['internal'] = 'Interno';
 $string['limitconcurrentlogins'] = 'Limitar os accesos simultáneos';
-$string['limitconcurrentlogins_desc'] = 'Se se activa, limitarase o número de accesos simultáneos dende o navegador de cada usuario. A sesión máis vella elimínase ao chegar ao límite, así que teña en conta que os usuarios poden perder traballo que non teñan gardado. Esta opción non é compatíbel cos engadidos de acceso único (SSO).';
+$string['limitconcurrentlogins_desc'] = 'Se se activa, limitarase o número de accesos simultáneos dende o navegador de cada usuario. A sesión máis vella elimínase ao chegar ao límite, así que teña en conta que os usuarios poden perder traballo que non teñan gardado. Esta opción non é compatíbel cos complementos de acceso único (SSO).';
 $string['locked'] = 'Bloqueado';
 $string['md5'] = 'Resumo criptográfico MD5';
 $string['nopasswordchange'] = 'Non é posíbel cambiar o contrasinal';
@@ -133,11 +140,11 @@ $string['nopasswordchangeforced'] = 'Vostede non pode continuar sen cambiar o se
 $string['noprofileedit'] = 'Non é posíbel editar o perfil';
 $string['ntlmsso_attempting'] = 'Tentando Single Sign On mediante NTLM...';
 $string['ntlmsso_failed'] = 'Non foi posíbel acceder automaticamente, tenteo na páxina de acceso normal...';
-$string['ntlmsso_isdisabled'] = 'NTLM SSO está desactivado';
+$string['ntlmsso_isdisabled'] = 'O SSO de NTLM está desactivado.';
 $string['passwordhandling'] = 'Xestión do campo do contrasinal';
 $string['plaintext'] = 'Texto simple';
-$string['pluginnotenabled'] = 'O engadido de autenticación «{$a}» non está activado.';
-$string['pluginnotinstalled'] = 'O engadido de autenticación «{$a}» non está instalado.';
+$string['pluginnotenabled'] = 'O complemento de autenticación «{$a}» non está activado.';
+$string['pluginnotinstalled'] = 'O complemento de autenticación «{$a}» non está instalado.';
 $string['potentialidps'] = 'Acceda empregando a súa conte en:';
 $string['privacy:metadata:userpref:createpassword'] = 'Indica que debería de xerarse un contrasinal para o usuario';
 $string['privacy:metadata:userpref:forcepasswordchange'] = 'Indica se o usuario debería ou non cambiar o seu contrasinal ao acceder ao sitio';
@@ -152,12 +159,16 @@ $string['recaptcha_help'] = 'O CAPTCHA empregase para impedir abusos de programa
 
 Se non está seguro de que palabras son, pode conseguir outro CAPTCHA, ou un CAPTCHA de son.';
 $string['recaptcha_link'] = 'auth/email';
-$string['security_question'] = 'Pregunta de seguridade';
+$string['security_question'] = 'Pregunta de seguranza';
 $string['selfregistration'] = 'Autorexistro';
-$string['selfregistration_help'] = 'Se se selecciona un engadido de autenticación como o autorexistro baseado en correo, entón permíteselles aos potenciais usuarios rexistrarse e crear contas. Isto resulta na posibilidade de que os «spammers» creen contas para poder empregar as mensaxes no foro, artigos de blog, etc como lixo. Para evitar este risco, o autorexistro debe ser desactivado ou limitado axustándoo engadido para autenticación <em>Dominios de correo permitidos</em>';
-$string['settingmigrationmismatch'] = 'Detectouse unha discrepancia de valores ao corrixir os nomes de axuste do engadido! O engadido de autenticación «{$a->plugin}» tiña o axuste «{$a->setting}» configurado a «{$a->legacy}» baixo o nome antigo (legacy) e tiña «{$a->current}» baixo o nome actual. Este último valor foi axustado como o valor correcto, pero debería revisar e confirmar que iso é o agardado.';
+$string['selfregistration_help'] = 'Se se selecciona un complemento de autenticación como o autorexistro baseado en correo, entón permíteselles aos potenciais usuarios rexistrarse e crear contas. Isto resulta na posibilidade de que os «spammers» creen contas para poder empregar as mensaxes no foro, artigos de blog, etc como lixo. Para evitar este risco, o autorexistro debe ser desactivado ou limitado co axuste <em>Dominios de correo permitidos</em>';
+$string['settingmigrationmismatch'] = 'Detectouse unha discrepancia de valores ao corrixir os nomes de axuste do complemento! O complemento de autenticación «{$a->plugin}» tiña o axuste «{$a->setting}» configurado a «{$a->legacy}» baixo o nome antigo (legacy) e tiña «{$a->current}» baixo o nome actual. Este último valor foi axustado como o valor correcto, pero debería revisar e confirmar que iso é o agardado.';
 $string['sha1'] = 'Resumo criptográfico SHA-1';
 $string['showguestlogin'] = 'Pode agochar ou amosar o botón de acceso para convidados na páxina de acceso.';
+$string['showloginform'] = 'Amosar o formulario de acceso manual';
+$string['showloginform_desc'] = 'Se todos os usuarios do sitio usan un método de autenticación, como OAuth 2, que non require introducir un nome de usuario e un contrasinal, pode agochar o formulario de acceso manual. Teña en conta que os usuarios con contas manuais non poderán acceder.
+
+Se agocha o formulario de acceso manual e despois non pode acceder, pode volver amosalo dende a liña de ordes con php admin/cli/cfg.php --name=showloginform --set=1';
 $string['stdchangepassword'] = 'Empregar a páxina estándar para o cambio de contrasinal';
 $string['stdchangepassword_expl'] = 'Se o sistema externo de autenticación permite cambios de contrasinal en Moodle, cambie isto a «Si». Este axuste substitúe o «URL para cambiar o contrasinal».';
 $string['stdchangepassword_explldap'] = 'NOTA: recomendase que empregue LDAP sobre un túnel cifrado SSL (ldaps://) se o servidor LDAP é remoto.';

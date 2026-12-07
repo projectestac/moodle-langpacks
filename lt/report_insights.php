@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['actionsaved'] = 'Jūsų atsiliepimas \'{$a}\' buvo išsaugotas.';
-$string['confirmbulkaction'] = 'Ar tikrai norite pažymėti {$a->nitems} pasirinktą (-as) prognozę (-es) kaip "{$a->action}"?';
+$string['confirmbulkaction'] = 'Ar tikrai norite pažymėti {$a->nitems} pasirinktą (-as) prognozę (-es) kaip „{$a->action}“?';
 $string['disabledmodel'] = 'Šį modelį išjungė administratorius.';
 $string['indicators'] = 'Rodikliai';
 $string['insight'] = 'Įžvalga';

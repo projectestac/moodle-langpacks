@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Lista ordenada';
-$string['privacy:metadata'] = 'O engadido atto_orderedlist non almacena datos persoais.';
+$string['privacy:metadata'] = 'O complemento atto_orderedlist non almacena datos persoais.';

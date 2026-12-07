@@ -26,4 +26,4 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Subliñado';
-$string['privacy:metadata'] = 'O engadido atto_underline non almacena datos persoais.';
+$string['privacy:metadata'] = 'O complemento atto_underline non almacena datos persoais.';

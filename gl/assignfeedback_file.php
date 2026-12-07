@@ -26,6 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['batchoperationconfirmuploadfiles'] = 'Enviar un ou máis ficheiros de comentarios para todos os usuarios seleccionados?';
+$string['batchoperationuploadfiles'] = 'Cargar os comentarios';
 $string['batchuploadfiles'] = 'Enviar os ficheiros de comentarios para varios usuarios';
 $string['batchuploadfilesforusers'] = 'Enviar os ficheiros de comentarios a {$a} usuario(s) seleccionado(s).';
 $string['configmaxbytes'] = 'Tamaño máximo do ficheiro';
@@ -38,7 +39,7 @@ $string['enabled_help'] = 'Se está activado, o profesor será quen de enviar fi
 $string['feedbackfileadded'] = 'Novo ficheiro de comentarios «{$a->filename}» para o alumno «{$a->student}»';
 $string['feedbackfileupdated'] = 'Modificouse o ficheiro de comentarios «{$a->filename}» para o alumno «{$a->student}»';
 $string['feedbackzip'] = 'Ficheiro zip cos ficheiros de comentarios';
-$string['feedbackzip_help'] = 'Un arquivo zip que contén unha lista de ficheiros de comentarios para un ou máis alumnos. Os ficheiros de comentarios serán asignados aos alumnos baseándose no ID do usuario que debería ser a segunda parte de cada nome de ficheiro inmediatamente após o nome completo do usuario. Esta convención para os nomes empregase ao descargar as entregas, de forma que vostede poida descargar todas as entregas, engadirlles comentarios a algúns ficheiros e após volver comprimilos e enviar todos os ficheiros. Os ficheiros que non teñan cambios van ser ignorados.';
+$string['feedbackzip_help'] = 'Un arquivo zip que contén unha lista de ficheiros de comentarios para un ou máis alumnos. Os ficheiros de comentarios serán asignados aos alumnos baseándose no ID do usuario que debería ser a segunda parte de cada nome de ficheiro inmediatamente despois do nome completo do usuario. Esta convención para os nomes empregase ao descargar as entregas, de forma que vostede poida descargar todas as entregas, engadirlles comentarios a algúns ficheiros e despois de volver comprimilos e enviar todos os ficheiros. Os ficheiros que non teñan cambios van ser ignorados.';
 $string['file'] = 'Ficheiros de comentarios';
 $string['filesadded'] = 'Ficheiros de comentarios engadidos: {$a}';
 $string['filesupdated'] = 'Ficheiros de comentarios actualizados: {$a}';

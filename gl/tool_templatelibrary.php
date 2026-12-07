@@ -25,4 +25,18 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['all'] = 'Todos os compoñentes';
+$string['component'] = 'Compoñente';
+$string['core'] = 'Núcleo';
+$string['coresubsystem'] = 'Subsistema ({$a})';
+$string['documentation'] = 'Documentación';
+$string['example'] = 'Exemplo';
+$string['noresults'] = 'Non hai resultados';
+$string['notemplateselected'] = 'Non se seleccionou ningún modelo';
 $string['pluginname'] = 'Biblioteca de modelos';
+$string['privacy:metadata'] = 'O complemento Biblioteca de modelos non almacena ningún dato persoal.';
+$string['search'] = 'Buscar';
+$string['searchtemplates'] = 'Buscar modelos';
+$string['templatehasnoexample'] = 'Este modelo non ten un contexto de exemplo, así que non se pode representar aquí. Para engadirlle un contexto de exemplo, insira nun comentario de Mustache «Example context (json):» seguido do contexto de exemplo do modelo codificado en JSON.';
+$string['templates'] = 'Modelos';
+$string['templateselected'] = 'Modelo: {$a}';

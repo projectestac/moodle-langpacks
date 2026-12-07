@@ -50,7 +50,7 @@ $string['err_novariations'] = 'Kriterijaus lygiai negali būti vertinami tuo pa�
 $string['err_scoreformat'] = 'Taškų skaičius kiekvienam lygiui turi būti sveikasis skaičius';
 $string['err_totalscore'] = 'Didžiausias galimas balų skaičius, kai vertinama pagal rubriką, turi būti didesnis už 0';
 $string['gradingof'] = '{$a} vertinimas';
-$string['level'] = 'Lygio {$a->definition}, {$a->score} taškai.';
+$string['level'] = 'Lygis „{$a->definition}“, balų: {$a->score}.';
 $string['leveldefinition'] = 'Lygio {$a} apibrėžimas';
 $string['leveldelete'] = 'Pašalinti lygį {$a}';
 $string['levelempty'] = 'Spustelėkite lygio redagavimui';
@@ -75,11 +75,11 @@ $string['regradeoption1'] = 'Žymėti vertinimui iš naujo';
 $string['restoredfromdraft'] = 'Pastaba: Paskutinis bandymas įvertinti šį asmenį nebuvo tinkamai išsaugotas, todėl vertinimo juodraštis buvo atkurtas. Jei jūs norite atšaukti šios pakeitimus spauskite „Atšaukti“ mygtuką žemiau.';
 $string['rubric'] = 'Rubrika';
 $string['rubricmapping'] = 'Balas į įvertinimų atvaizdavimo taisykles';
-$string['rubricmappingexplained'] = 'Mažiausias galimas šios rubrikos balas yra <b>{$a->minscore} balai (-ų)</b>. Jis bus konvertuojamas į minimalų veiklos įvertinimą (kuris yra 0, nebent naudojama skalė). Didžiausias <b>{$a->maxscore} balų</b> rezultatas bus konvertuotas į maksimalų įvertinimą. Tarpiniai balai bus atitinkamai konvertuojami.
+$string['rubricmappingexplained'] = 'Mažiausias galimas šios rubrikos balų skaičius yra <b>{$a->minscore}</b>. Jis bus konvertuojamas į minimalų veiklos įvertinimą (kuris yra 0, nebent naudojama skalė). Didžiausias balų skaičius (<b>{$a->maxscore}</b>) bus konvertuotas į maksimalų įvertinimą. Tarpiniai balai bus atitinkamai konvertuojami.
 
 Jei vertinimui naudojama skalė, rezultatas bus suapvalintas ir konvertuojamas į skalės elementus, tarsi jie būtų sveikieji nuoseklūs skaičiai.
 
-Šis įvertinimo skaičiavimas gali būti pakeistas redaguojant formą ir pažymint langelį „Apskaičiuoti įvertį turint mažiausią minimalų įmanomą rubrikos balą“.';
+Šis įvertinimo skaičiavimas gali būti pakeistas redaguojant formą ir pažymint langelį „Apskaičiuoti įvertinimą turint mažiausią minimalų įmanomą rubrikos balą“.';
 $string['rubricnotcompleted'] = 'Prašau pasirinkti ką nors kiekvienam kriterijui';
 $string['rubricoptions'] = 'Rubrikos nustatymai';
 $string['rubricstatus'] = 'Dabartinės rubrikos statusas';

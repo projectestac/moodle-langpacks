@@ -36,7 +36,7 @@ $string['installfromrepo_help'] = 'Será redirecionado para a diretoria de módu
 $string['installfromzip'] = 'Instalar módulo a partir de ficheiro Zip';
 $string['installfromzip_help'] = 'Carregue um pacote ZIP do módulo para o instalar no seu site. O pacote ZIP deve ter a mesma estrutura de um pacote de módulo descarregado a partir do Moodle Marketplace.';
 $string['installfromzipfile'] = 'Pacote ZIP';
-$string['installfromzipfile_help'] = 'O pacote ZIP do módulo deve conter apenas uma diretoria e ter um nome correspondente ao do módulo. O conteúdo do ficheiro ZIP será extraído numa localização apropriada para o tipo de módulo. Se descarregou o pacote a partir  do Moodle Marketplace, ele já terá esta estrutura.';
+$string['installfromzipfile_help'] = 'O pacote ZIP do módulo deve conter apenas uma diretoria e ter um nome correspondente ao do módulo. O conteúdo do ficheiro Zip será extraído numa localização apropriada para o tipo de módulo. Se descarregou o pacote a partir  do Moodle Marketplace, ele já terá esta estrutura.';
 $string['installfromzipinvalid'] = 'O pacote ZIP do módulo deve conter apenas uma diretoria e ter um nome correspondente ao do módulo. O ficheiro apresentado é um pacote ZIP do módulo inválido .';
 $string['installfromziprootdir'] = 'Alterar o nome da diretoria raiz';
 $string['installfromziprootdir_help'] = 'Alguns pacotes ZIP, tais como os gerados pelo Github, podem conter um nome de diretoria raiz incorreto. Se assim for, pode inserir aqui o nome correto.';
@@ -46,7 +46,7 @@ $string['installfromziptype_help'] = 'No caso de módulos que declaram corretame
 Aviso: O procedimento de instalação pode falhar se for especificado um tipo de módulo incorreto.';
 $string['installfromziptype_link'] = 'Development:Plugins';
 $string['marketplaceadminlinktext'] = 'Pesquisar novos módulos';
-$string['marketplacefindplugins'] = 'Encontrar módulos no Moodle Marketplace';
+$string['marketplacefindplugins'] = 'Procurar módulos no Moodle Marketplace';
 $string['marketplacelink'] = 'Moodle Marketplace';
 $string['permcheck'] = 'Certifique-se que a pasta onde se encontram os módulos do tipo que pretende instalar permite a escrita pelo processo do servidor web.';
 $string['permcheckerror'] = 'Erro durante a verificação de permissão de escrita';

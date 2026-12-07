@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Resumen de calificaciones';
-$string['privacy:metadata'] = 'El informe del resumen de calificaciones sólo muestra datos guardados en otras localizaciones.';
-$string['summary:view'] = 'Ver informe resumen de calificaciones';
+$string['privacy:metadata'] = 'El informe del resumen de calificaciones solo muestra datos almacenados en otras ubicaciones.';
+$string['summary:view'] = 'Ver el informe de resumen de calificaciones';

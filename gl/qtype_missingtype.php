@@ -26,13 +26,13 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['answerno'] = 'Resposta {$a}';
-$string['cannotchangeamissingqtype'] = 'Non pode facer ningún cambio a unha pregunta dun tipo desaparecido.';
+$string['cannotchangeamissingqtype'] = 'Non pode facer ningún cambio nunha pregunta dun tipo que falta.';
 $string['deletedquestion'] = 'Falta a pregunta';
 $string['deletedquestiontext'] = 'Falta esta pregunta. Non se pode presentar nada.';
 $string['missing'] = 'Unha pregunta dun tipo que non está instalado no sistema';
 $string['missingqtypewarning'] = 'Esta pregunta é dun tipo que non está actualmente instalado no sistema. Non poderá facer nada con esta pregunta.';
-$string['pluginname'] = 'Falta o marcador do tipo de pregunta';
+$string['pluginname'] = 'Marcador de tipo de pregunta que falta';
 $string['pluginnameadding'] = 'Engadindo unha pregunta dun tipo que non está instalado neste sistema';
 $string['pluginnameediting'] = 'Editando unha pregunta dun tipo que non está instalado neste sistema';
-$string['privacy:metadata'] = 'O engadido de escolla do tipo de pregunta das palabras que faltan non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de tipo de pregunta Seleccionar as palabras que faltan non garda ningún dato persoal.';
 $string['warningmissingtype'] = '<b>Esta pregunta é dun tipo que aínda non se instalou no seu Moodle.<br />Advírtallo ao seu administrador de Moodle.</b>';

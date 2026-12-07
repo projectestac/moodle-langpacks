@@ -40,11 +40,11 @@ $string['additionallicenseinfo'] = 'Bet kokia papildoma informacija apie licenci
 $string['addlibraries'] = 'Pridėti bibliotekų';
 $string['address'] = 'Adresas';
 $string['age'] = 'Tipiškas amžius';
-$string['agedescription'] = 'Šio turinio tikslinė auditorija. Galimi įvesties formatai, atskirti kableliais: "1,34-45,-50,59-".';
+$string['agedescription'] = 'Šio turinio tikslinė auditorija. Galimi įvesties formatai, atskirti kableliais: „1,34-45,-50,59-“.';
 $string['ajaxfailed'] = 'Nepavyko įkelti duomenų.';
 $string['alttext'] = 'Alternatyvus tekstas';
 $string['anunexpectedsave'] = 'Kažkas nutiko. Turinys neišsaugotas.';
-$string['assistivetechnologieslabel'] = 'Pagalbinių technologijų etiketė';
+$string['assistivetechnologieslabel'] = 'Pagalbinių technologijų žyma';
 $string['attribution'] = 'Priskyrimas 4.0';
 $string['attributionnc'] = 'Priskyrimas - Nekomercinis naudojimas 4.0';
 $string['attributionncnd'] = 'Priskyrimas - Nekomercinis naudojimas - Jokių išvestinių kūrinių 4.0';
@@ -78,9 +78,9 @@ $string['changelog'] = 'Keitimo žurnalas';
 $string['changeplaceholder'] = 'Apkarpyta nuotrauka, pakeistas tekstas ir pan.';
 $string['city'] = 'Miestas';
 $string['close'] = 'Uždaryti';
-$string['completionpass'] = 'Reikalauti išlaikymo įverčio';
+$string['completionpass'] = 'Reikalauti išlaikymo įvertinimo';
 $string['completionpass_help'] = 'Jei įjungta, ši veikla laikoma baigta, kai besimokantysis gauna išlaikymo įvertinimą (kaip nurodyta H5P veiklos nustatymų skiltyje Įvertinimas) arba aukštesnį įvertinimą.';
-$string['completionpassdesc'] = 'Norėdami užbaigti šią veiklą, besimokantieji turi gauti išlaikymo įvertį';
+$string['completionpassdesc'] = 'Norėdami užbaigti šią veiklą, besimokantieji turi gauti išlaikymo įvertinimą';
 $string['confirmdialogbody'] = 'Patvirtinkite, kad norite tęsti. Šis veiksmas nėra gražinamas.';
 $string['confirmdialogheader'] = 'Patvirtinti veiksmą';
 $string['confirmlabel'] = 'Patvirtinti';
@@ -93,7 +93,7 @@ $string['contentchanged'] = 'Šis turinys pasikeitė nuo paskutinio naudojimo.';
 $string['contentcopied'] = 'Turinys nukopijuotas į iškarpinę';
 $string['contenthub:changesettings'] = 'Pakeisti paskyros nustatymus <a href="{$a}">čia</a>';
 $string['contenthub:licenseagreementdescription'] = 'Prieš tęsdami, perskaitykite šią sutartį';
-$string['contenthub:licenseagreementtitle'] = 'Galutinio vartotojo licencijos sutartis (EULA)';
+$string['contenthub:licenseagreementtitle'] = 'Galutinio naudotojo licencijos sutartis (EULA)';
 $string['contenthub:register'] = 'Užregistruokite paskyrą H5P Hub <a href="{$a}">čia</a>';
 $string['contenthubeditsharing'] = 'Redaguoti bendrinimo informaciją';
 $string['contenthubsharinginprogress'] = 'Bendrinama...';
@@ -152,11 +152,11 @@ Dėkojame, kad pateikėte atsakymus į „{$a->hvpname}“ kurso „{$a->coursen
 Šis pranešimas patvirtina, kad jūsų atsakymai buvo išsaugoti.
 
 Šį H5P galite pasiekti adresu {$a->hvpurl}.';
-$string['emailconfirmsmall'] = 'Thank you for submitting your answers to \'{$a->hvpname}\'';
+$string['emailconfirmsmall'] = 'Dėkojame, kad pateikėte atsakymus į „{$a->hvpname}“';
 $string['emailconfirmsubject'] = 'Pateikimo patvirtinimas: {$a->hvpname}';
 $string['emailnotifybody'] = 'Sveiki, {$a->username},
 
-{$a->studentname} baigė \'{$a->hvpname}\' ({$a->hvpurl}) kurse \'{$a->coursename}\'.
+{$a->studentname} baigė „{$a->hvpname}“ ({$a->hvpurl}) kurse „{$a->coursename}“.
 
 Šį bandymą galite peržiūrėti adresu {$a->hvpreporturl}.';
 $string['emailnotifysmall'] = '{$a->studentname} baigė {$a->hvpname}. Žr. {$a->hvpreporturl}';
@@ -185,7 +185,7 @@ $string['finished'] = 'Baigta';
 $string['fullscreen'] = 'Per visą ekraną';
 $string['gpl'] = 'Bendroji Viešoji Licencija v3';
 $string['gradeheading'] = 'Rezultatai {$a}';
-$string['gradetopassmustbeset'] = 'Įvertinimas negali būti lygus nuliui, nes šios H5P veiklos užbaigimo metodas nustatytas taip, kad reikia išlaikymo įverčio. Nustatykite vertę, kuri nėra nulis.';
+$string['gradetopassmustbeset'] = 'Įvertinimas negali būti lygus nuliui, nes šios H5P veiklos užbaigimo metodas nustatytas taip, kad reikia išlaikymo įvertinimo. Nustatykite vertę, kuri nėra nulis.';
 $string['gradetopassnotset'] = 'Šiai H5P veiklai dar nėra nustatyto įvertinimo. Jį galima nustatyti H5P veiklos nustatymų skiltyje Įvertinimas.';
 $string['h5pfile'] = 'H5P failas';
 $string['h5ptitle'] = 'Apsilankykite H5P.org ir sužinokite daugiau šaunaus turinio.';
@@ -213,7 +213,7 @@ $string['icondescription'] = '640x480px. Jei nepasirinktas turinys, bus naudojam
 $string['installdenied'] = 'Neturite teisės įdiegti turinio tipų. Kreipkitės į svetainės administratorių.';
 $string['installedlibraries'] = 'Įdiegtos bibliotekos';
 $string['intro'] = 'Aprašymas';
-$string['invalidage'] = 'Netinkamas tipinio amžiaus įvesties formatas. Galimi įvesties formatai, atskirti kableliais: "1, 34-45, -50, -59-".';
+$string['invalidage'] = 'Netinkamas tipinio amžiaus įvesties formatas. Galimi įvesties formatai, atskirti kableliais: „1, 34-45, -50, -59-“.';
 $string['invalidaudioformat'] = 'Netinkamas garso failo formatas. Naudokite mp3 arba wav';
 $string['invalidcontentfolder'] = 'Netinkamas turinio aplankas';
 $string['invalidcontenttype'] = 'Pasirinktas turinio tipas yra netinkamas.';
@@ -235,7 +235,7 @@ $string['invalidparameters'] = 'Netinkami parametrai';
 $string['invalidselectoption'] = 'Pasirinkta parinktis yra netinkama.';
 $string['invalidsemanticsjson'] = 'Įtrauktas neteisingas semantics.json failas bibliotekoje {$a->%name}';
 $string['invalidsemanticstype'] = 'Vidinė H5P klaida: semantikoje nežinomas turinio tipas "{$a->@type}". Pašalinkite turinį!';
-$string['invalidtoken'] = 'Netinkamas saugumo požymis.';
+$string['invalidtoken'] = 'H5P gavo netinkamą prieigos raktą. Atnaujinkite puslapį ir bandykite dar kartą';
 $string['invalidvideoformat'] = 'Netinkamas vaizdo įrašo failo formatas. Naudokite mp4 ar webm';
 $string['javascriptloading'] = 'Laukiama JavaScript...';
 $string['keywordexists'] = 'Raktažodis jau yra!';
@@ -398,7 +398,7 @@ $string['reportingscaledscorelabel'] = 'Įverčių knygutėje įvertis:';
 $string['reportingscoredelimiter'] = 'iš';
 $string['reportingscorelabel'] = 'Įvertis:';
 $string['reportnotsupported'] = 'Nepalaikomas';
-$string['reportsubmitgradelabel'] = 'Pateikti įvertį';
+$string['reportsubmitgradelabel'] = 'Pateikti įvertinimą';
 $string['requiredinfo'] = 'Būtina informacija';
 $string['reuse'] = 'Pakartotinis naudojimas';
 $string['reusecontent'] = 'Naudoti turinį pakartotinai';

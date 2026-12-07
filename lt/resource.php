@@ -55,7 +55,7 @@ $string['filtername'] = 'išteklių pavadinimų automatinis susiejimas';
 $string['forcedownload'] = 'Priverstinis atsisiuntimas';
 $string['framesize'] = 'Rėmelio aukštis';
 $string['indicator:cognitivedepth'] = 'Kognityvinis failas';
-$string['indicator:cognitivedepth_help'] = 'Šis rodiklis pagrįstas pažinimo gyliu, kurį besimokantysis pasiekė Failo šaltinyje.';
+$string['indicator:cognitivedepth_help'] = 'Šis rodiklis pagrįstas pažinimo gyliu, kurį besimokantysis pasiekė Failo ištekliuje.';
 $string['indicator:cognitivedepthdef'] = 'Kognityvinis failas';
 $string['indicator:cognitivedepthdef_help'] = 'Dalyvis per šį analizės intervalą pasiekė šią pažintinės veiklos, kurią siūlo Failo ištekliai, procentą (Lygiai = Nėra peržiūros, Peržiūra)';
 $string['indicator:cognitivedepthdef_link'] = 'Learning_analytics_indicators#Cognitive_depth';

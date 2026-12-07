@@ -107,13 +107,13 @@ $string['memorylimithelp'] = '<p>Serverio PHP atminties limitas dabar nustatytas
 $string['mysqliextensionisnotpresentinphp'] = 'PHP nėra tinkamai sukonfigūruotas naudojant „MySQLi“ plėtinį, kad galėtų palaikyti ryšį su „MySQL“. Patikrinkite php.ini failą arba iš naujo sukompiliuokite PHP. „MySQLi“ plėtinio nėra PHP 4.';
 $string['nativeauroramysql'] = 'Aurora MySQL (native/auroramysql)';
 $string['nativeauroramysqlhelp'] = '<p>Duomenų bazėje yra saugoma dauguma Moodle nustatymų ir duomenų, todėl juos reikia sukonfigūruoti čia.</p>
-<p>Duomenų bazės pavadinimas, vartotojo vardas ir slaptažodis yra privalomi; lentelės prefiksas yra neprivalomas.</p>
+<p>Duomenų bazės pavadinimas, naudotojo vardas ir slaptažodis yra privalomi; lentelės prefiksas yra neprivalomas.</p>
 <p>Duomenų bazės pavadinime gali būti tik raidžių ir skaitmeninių simbolių, dolerio ženklas ($) ir apatinis brūkšnys (_).</p>
 <p>Jei duomenų bazės šiuo metu nėra, o jūsų nurodytas naudotojas turi leidimą, „Moodle“ bandys sukurti naują duomenų bazę su tinkamais leidimais ir nustatymais.</p>
 <p>Ši tvarkyklė nesuderinama su senu MyISAM varikliu.</p>';
 $string['nativemariadb'] = 'MariaDB (native/mariadb)';
 $string['nativemariadbhelp'] = '<p>Duomenų bazėje yra saugoma dauguma Moodle nustatymų ir duomenų, todėl juos reikia sukonfigūruoti čia.</p>
-<p>Duomenų bazės pavadinimas, vartotojo vardas ir slaptažodis yra privalomi; lentelės prefiksas yra neprivalomas.</p>
+<p>Duomenų bazės pavadinimas, naudotojo vardas ir slaptažodis yra privalomi; lentelės prefiksas yra neprivalomas.</p>
 <p>Duomenų bazės pavadinime gali būti tik raidžių ir skaitmeninių simbolių, dolerio ženklas ($) ir apatinis brūkšnys (_).</p>
 <p>Jei duomenų bazės šiuo metu nėra, o jūsų nurodytas naudotojas turi leidimą, „Moodle“ bandys sukurti naują duomenų bazę su tinkamais leidimais ir nustatymais.</p>
 <p>Ši tvarkyklė nesuderinama su senu MyISAM varikliu.</p>';
@@ -156,7 +156,7 @@ $string['sessionautostart'] = 'Automatinis seanso paleidimas';
 $string['sessionautostarterror'] = 'Tai turi būti išjungta';
 $string['sessionautostarthelp'] = '<p>„Moodle“ reikalauja seansų palaikymo ir be jų neveiks.</p> <p>Seansus galima įjungti php.ini faile. Ieškokite session.auto_start parametro.</p>';
 $string['sqliteextensionisnotpresentinphp'] = 'PHP nėra tinkamai sukonfigūruotas naudojant „SQLite“ plėtinį. Patikrinkite php.ini failą arba iš naujo sukompiliuokite PHP.';
-$string['upgradingqtypeplugin'] = 'Klausimo / tipo naujinimo papildinys';
+$string['upgradingqtypeplugin'] = 'Naujinamas klausimo tipo papildinys';
 $string['welcomep10'] = '{$a->installername} ({$a->installerversion})';
 $string['welcomep20'] = 'Matote šį puslapį, nes į kompiuterį sėkmingai įdiegėte ir paleidote <strong>{$a->packname} {$a->packversion}</strong> paketą. Sveikiname!';
 $string['welcomep30'] = 'Šiame <strong>{$a->installername}</strong> leidime yra taikomosios programos, skirtos aplinkai, kurioje veiks <strong>Moodle</strong>, sukurti:';

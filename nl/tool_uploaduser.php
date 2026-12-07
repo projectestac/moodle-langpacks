@@ -48,7 +48,7 @@ $string['errors'] = 'Fouten';
 $string['examplecsv'] = 'Voorbeeld tekstbestand';
 $string['examplecsv_help'] = 'Download dit voorbeeld tekstbestand om het te kunnen gebruiken en open het met een teksteditor of met rekenblad-software. Laat de eerste regel onveranderd en bewerk dan de volgende regels (records) and voeg jouw gebruikersgegevens toe. Voeg meer lijnen toe als nodig. Bewaar het bestand als CSV en upload het dan.
 
-Het voorbeeld tekst-bestand kan ook gebruikt worden om te testen omdat je een voorbeeld van de gebruikersgegevens kunt bekijken en dan kunt annuleren voor de accounts gemaakt worden.';
+Het voorbeeld tekst-bestand kan ook gebruikt worden om te testen omdat je een voorbeeldweergave van de gebruikersgegevens kunt bekijken en dan kunt annuleren voor de accounts gemaakt worden.';
 $string['infoprefix'] = 'Informatie:';
 $string['invalidtheme'] = 'Thema "{$a}" is niet geïnstalleerd en zal worden genegeerd.';
 $string['invalidupdatetype'] = 'Je kunt deze optie niet selecteren met het gekozen upload-type.';
@@ -62,7 +62,7 @@ $string['pluginname'] = 'Gebruiker upload';
 $string['privacy:metadata'] = 'De upload gebruikers-plugin bewaart geen persoonlijke gegevens.';
 $string['renameerrors'] = 'Fouten in hernoemen';
 $string['requiredtemplate'] = 'Vereist. Je kunt hier sjabloonsyntax gebruiken (%l = achternaam, %f = voornaam, %u = gebruikersnaam). Bekijk het helpbestand voor details en voorbeelden.';
-$string['rowpreviewnum'] = 'Voorbeeld rijen';
+$string['rowpreviewnum'] = 'Voorbeeldweergave rijen';
 $string['unassignedsysrole'] = 'Niet-toegewezen systeemrol {$a}';
 $string['uploadpicture_baduserfield'] = 'Het gespecificeerde gebruikersattribuut is niet geldig. Probeer opnieuw.';
 $string['uploadpicture_cannotmovezip'] = 'Kan zip-bestand niet naar tijdelijke map verplaatsten.';
@@ -76,9 +76,7 @@ $string['uploadpicture_usernotfound'] = 'De gebruiker met \'{$a->userfield}\' me
 $string['uploadpicture_userskipped'] = 'Gebruiker {$a} overgeslagen (heeft al een afbeelding)';
 $string['uploadpicture_userupdated'] = 'Foto geüpdatet voor gebruiker {$a}';
 $string['uploadpictures'] = 'Upload gebruikersfoto\'s';
-$string['uploadpictures_help'] = '<p>Gebruikersfoto\'s kunnen als zip-bestand of afbeeldingsbestand geüpload worden. De bestanden moeten als naam <i>gekozen-gebruikersattribuut.extentie</i> hebben. Bijvoorbeeld, als het gekozen gebruikersattribuut voor het koppelen van de afbeeldingen de gebruikersnaam is en de gebruikersnaam is user1234, dan moet de bestandsnaam user1234.jpg zijn.</p>
-<p>Ondersteunde afbeeldingsformaten zijn gif, jpg, en png.</p>
-<p>Afbeeldingsbestandsnamen zijn niet hoofdlettergevoelig.</p>';
+$string['uploadpictures_help'] = 'Gebruikersfoto’s kunnen worden geüpload als een zip-bestand met afbeeldingsbestanden. De afbeeldingsbestanden moeten de naam ‘gekozen-gebruikersattribuut.extensie’ hebben, bijvoorbeeld user1234.jpg voor een gebruiker met de gebruikersnaam user1234.';
 $string['uploaduser:uploaduserpictures'] = 'Gebruikersfoto\'s uploaden';
 $string['uploadusers'] = 'Uploaden';
 $string['uploadusers_help'] = 'Gebruikers kunnen geïmporteerd worden en optioneel aangemeld worden in een cursus vanuit een tekstbestand. Het bestand moet er als volgt uitzien:
@@ -88,7 +86,7 @@ $string['uploadusers_help'] = 'Gebruikers kunnen geïmporteerd worden en optione
 * Het eerste record van het bestand is speciaal: het bevat de lijst met veldnamen. Dit bepaalt de opmaak van de rest van het bestand.
 * Vereiste veldnamen zijn: username, firstname,  lastname, email';
 $string['uploadusers_link'] = 'admin/tool/uploaduser/index';
-$string['uploaduserspreview'] = 'Voorbeeld uploaden gebruikers';
+$string['uploaduserspreview'] = 'Voorbeeldweergave uploaden gebruikers';
 $string['uploadusersresult'] = 'Resultaat uploaden gebruikers';
 $string['useraccountupdated'] = 'Gebruiker geüpdatet';
 $string['useraccountuptodate'] = 'Gebruiker up-to-date';

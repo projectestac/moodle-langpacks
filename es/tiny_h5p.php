@@ -42,4 +42,4 @@ $string['invalidh5purl'] = 'URL inválida';
 $string['modaltitle'] = 'Insertar contenido H5P';
 $string['noh5pcontent'] = 'Sin contenido H5P añadido';
 $string['pluginname'] = 'Insertar H5P';
-$string['privacy:metadata'] = 'El plugin H5P para TinyMCE no almacena ningún dato personal.';
+$string['privacy:metadata'] = 'La extensión H5P para TinyMCE no almacena ningún dato personal.';

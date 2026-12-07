@@ -25,16 +25,19 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['currentsection'] = 'Este tema';
-$string['hidefromothers'] = 'Agochar o tema';
+$string['currentsection'] = 'Sección actual';
+$string['hidefromothers'] = 'Agochar';
 $string['indentation'] = 'Permitir o sangrado na páxina do curso';
-$string['indentation_help'] = 'Permitir que o profesorado, e outros usuarios con capacidade de xestión de actividades, sangrar elementos na páxina do curso.';
+$string['indentation_help'] = 'Permitir que o profesorado e outros usuarios co permiso para xestionar actividades sangren elementos na páxina do curso.';
 $string['legacysectionname'] = 'Tema';
+$string['newsection'] = 'Nova sección';
 $string['page-course-view-topics'] = 'Calquera páxina principal do curso en formato de seccións personalizadas';
 $string['page-course-view-topics-x'] = 'Calquera páxina do curso en formato de seccións personalizadas';
-$string['plugin_description'] = 'O curso divídese en seccións personalizables.';
+$string['plugin_description'] = 'O curso divídese en seccións personalizábeis.';
 $string['pluginname'] = 'Seccións personalizadas';
 $string['privacy:metadata'] = 'O complemento de formato de seccións personalizadas non almacena ningún dato persoal.';
 $string['section0name'] = 'Xeral';
-$string['sectionname'] = 'Tema';
-$string['showfromothers'] = 'Amosar o tema';
+$string['section_highlight_feedback'] = 'Resaltouse a sección {$a->name}.';
+$string['section_unhighlight_feedback'] = 'Quitouse o resalte da sección {$a->name}.';
+$string['sectionname'] = 'Sección';
+$string['showfromothers'] = 'Amosar';

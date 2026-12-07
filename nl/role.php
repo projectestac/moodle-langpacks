@@ -121,9 +121,9 @@ $string['cohort:assign'] = 'Site-groepsleden toevoegen en verwijderen';
 $string['cohort:configurecustomfields'] = 'Configureer aangepaste site-groep-velden';
 $string['cohort:manage'] = 'Site-groepen maken, verwijderen en verplaatsen';
 $string['cohort:view'] = 'Bekijk site-groepen';
-$string['comment:delete'] = 'Verwijder notities';
-$string['comment:post'] = 'Post notities';
-$string['comment:view'] = 'Bekijk notities';
+$string['comment:delete'] = 'Verwijder opmerkingen';
+$string['comment:post'] = 'Post opmerkingen';
+$string['comment:view'] = 'Bekijk opmerkingen';
 $string['competency:competencygrade'] = 'Stel het competentiecijfer in';
 $string['competency:competencymanage'] = 'Beheer competentiekaders';
 $string['competency:competencyview'] = 'Bekijk competentiekaders';
@@ -349,29 +349,7 @@ $string['novisibleroles'] = 'Geen rollen';
 $string['overrideanotherrole'] = 'Nog een rol overschrijven';
 $string['overridecontext'] = 'Context overschrijven';
 $string['overridepermissions'] = 'Rechten overschrijven';
-$string['overridepermissions_help'] = '<p>
-Overschrijvingen zijn specifieke rechten, bedoeld om alleen in een bepaalde context een rol te overschrijven. Hiermee kun je de rechten van een gebruiker bijregelen waar nodig.
-</p>
-
-<p>
-Bijvoorbeeld: als gebruikers met de leerling rol in jouw cursus gewoonlijk nieuwe discussies kunnen starten in een forum, maar er is één bepaald forum waar je dat recht wil beperken, dan kun je een overschrijving zetten die het recht van leerlingen om nieuwe discussies te starten VOORKOMT.
-</p>
-
-<p>
-Overschrijvingen kunnen ook gebruikt worden om delen van je site en cursussen meer open te stellen en gebruikers daar extra rechten te geven waar nodig. Zo zou je bijvoorbeeld kunnen je leerlingen het recht geven om bepaalde opdrachten te beoordelen
-</p>
-
-<p>
-De interface is gelijkaardig aan die van het definiëren van rollen, behalve dat soms enkel de relevante mogelijkheden getoond worden. Je zult ook sommige mogelijkheden opgelicht zien: die tonen je welke rechten voor die rol actief zouden zijn ZONDER overschrijven actief. (dit is als je overschrijving in ingesteld als OVERERVEN).
-</p>
-
-<p>
-See also
-<a href="help.php?file=roles.html">Rollen</a>,
-<a href="help.php?file=contexts.html">Contexten</a>,
-<a href="help.php?file=assignroles.html">Rollen toewijzen</a> en
-<a href="help.php?file=permissions.html">Rechten</a>.
-</p>';
+$string['overridepermissions_help'] = 'Met het overschrijven van rechten kunnen bepaalde bevoegdheden in een specifieke context worden toegestaan of geblokkeerd.';
 $string['overridepermissions_link'] = 'admin/roles/override';
 $string['overridepermissionsforrole'] = 'Rechten overschrijven voor de rol \'{$a->role}\' in {$a->context}';
 $string['overridepermissionsin'] = 'Rechten overschrijven in {$a}';
@@ -482,7 +460,7 @@ $string['roleshortname'] = 'Korte naam';
 $string['roleshortname_help'] = 'De korte rolnaam is een identificatie van de rol op systeemniveau waarin enkel ASCII alfanumerieke tekens toegestaan zijn.';
 $string['roletoassign'] = 'Toe te wijzen rol';
 $string['roletooverride'] = 'Te overschrijven rol';
-$string['safeoverridenotice'] = 'Opmerking: mogelijkheden met hogere risico\'s zijn geblokkeerd omdat je alleen het recht hebt om veilige mogelijkheden te overschrijven';
+$string['safeoverridenotice'] = 'Opmerking: mogelijkheden met hogere risico\'s zijn vergrendeld omdat je alleen het recht hebt om veilige mogelijkheden te overschrijven';
 $string['search:query'] = 'Zoek in heel de site';
 $string['selectanotheruser'] = 'Selecteer nog een gebruiker';
 $string['selectauser'] = 'Selecteer een gebruiker';

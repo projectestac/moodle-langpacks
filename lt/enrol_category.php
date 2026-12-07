@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['category:config'] = 'Konfigūruoti kategorijų registravimo atvejus';
+$string['category:config'] = 'Konfigūruoti kategorijų registracijos egzempliorius';
 $string['category:synchronised'] = 'Vaidmenų priskyrimai sinchronizuoti su registracija į kursus';
 $string['enrolcategorysynctask'] = 'Kategorijos įregistravimo sinchronizavimo užduotis';
 $string['pluginname'] = 'Nuotolinės registracijos paslauga';

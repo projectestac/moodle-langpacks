@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['authpluginnotfound'] = 'O engadido de autenticación «{$a}» non está activado.';
+$string['authpluginnotfound'] = 'O complemento de autenticación «{$a}» non está activado.';
 $string['blocknotexist'] = 'O bloque {$a} non existe';
 $string['cannotbenull'] = '{$a} non pode ser NULO.';
 $string['cannotdowngrade'] = 'Non é posíbel reverter {$a->plugin} dende {$a->oldversion} cara a {$a->newversion}.';

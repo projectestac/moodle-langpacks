@@ -211,14 +211,12 @@ $string['usercount'] = 'Número de usuarios';
 $string['usercounttotal'] = 'Número de usuarios ({$a})';
 $string['usergroupmembership'] = 'Membresía dos usuarios seleccionados:';
 $string['visibility'] = 'Visibilidade dos membros do grupo';
-$string['visibility_help'] = '* Visíbel para todos: todos os participantes no curso poden ver quen está no grupo
-* Visíbel só visible para os membros: os participantes do curso que non estean no grupo non poden ver o grupo ou aos seus membros
-* Ver só a súa propia pertenza: un usuario pode ver que está no grupo, mais non pode ver aos outros membros do grupo
-* Oculto - só o profesorado pode ver o grupo e os seus membros
+$string['visibility_help'] = '* Visíbel para todos: todos os participantes do curso poden ver quen está no grupo
+* Visíbel só para os membros: os participantes do curso que non están no grupo non poden ver o grupo nin os seus membros
+* Ver só a propia pertenza: un usuario pode ver que está no grupo, pero non pode ver os outros membros do grupo
+* Agochado: só o profesorado pode ver o grupo e os seus membros
 
-Os usuarios coa posibilidade de ver grupos agochados sempre poden ver a pertenza ao grupo.
-
-Teña en conta que non pode cambiar esta configuración se o grupo ten membros.';
+Os usuarios coa capacidade de ver os grupos agochados sempre poden ver a pertenza ao grupo.';
 $string['visibilityall'] = 'Visíbel por todos';
 $string['visibilitymembers'] = 'Visíbel só para os membros';
 $string['visibilitynone'] = 'Agochado';

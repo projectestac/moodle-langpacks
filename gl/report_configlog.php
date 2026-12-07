@@ -26,11 +26,18 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['configlog'] = 'Cambios de configuración';
-$string['plugin'] = 'Engadido';
+$string['datefrom'] = 'Data dende';
+$string['dateto'] = 'Data ata';
+$string['entityconfigchange'] = 'Cambio na configuración';
+$string['plugin'] = 'Complemento';
 $string['pluginname'] = 'Cambios de configuración';
-$string['privacy:metadata'] = 'O engadido de cambios de configuración non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de cambios de configuración non almacena ningún dato persoal.';
 $string['setting'] = 'Axuste';
 $string['timemodified'] = 'Data';
+$string['user'] = 'Usuario';
+$string['user_help'] = 'Buscar polo nome ou polos apelidos do usuario';
+$string['usernone'] = 'CLI ou instalación';
 $string['value'] = 'Novo valor';
+$string['value_help'] = 'Buscar polo valor novo ou orixinal da configuración';
 $string['valuenew'] = 'Novo valor';
 $string['valueold'] = 'Valor orixinal';

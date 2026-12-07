@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['accessreview:addinstance'] = 'Block "Prüfung zur Barrierefreiheit" hinzufügen';
+$string['accessreview:addinstance'] = 'Neuen Block "Prüfung zur Barrierefreiheit" hinzufügen';
 $string['accessreview:view'] = 'Prüfung zur Barrierefreiheit anzeigen';
 $string['checktypes'] = 'Types';
 $string['downloadreport'] = 'Herunterladen';

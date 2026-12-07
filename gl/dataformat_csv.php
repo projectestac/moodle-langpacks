@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['dataformat'] = 'Valores separados por coma (.csv)';
-$string['privacy:metadata'] = 'O engadido de formato CSV non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de formato CSV non almacena ningún dato persoal.';
 $string['shortname'] = 'CSV';

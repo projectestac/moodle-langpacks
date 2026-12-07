@@ -87,7 +87,7 @@ Prisijunkite kaip anksčiau, naudodami prisijungimo puslapyje esančią nuorodą
 $string['emailpasswordchangeinfosubject'] = '{$a}: slaptažodžio keitimo informacija';
 $string['info'] = 'Išorinė paskyra';
 $string['issuer'] = 'Paslauga „OAuth 2“';
-$string['issuernologin'] = 'Šis išdavėjas negali būti naudojamas prisijungimui';
+$string['issuernologin'] = 'Šis išdavėjas negali būti naudojamas prisijungimui.';
 $string['key'] = 'Raktas';
 $string['linkedlogins'] = 'Susieti prisijungimai';
 $string['linkedloginshelp'] = 'Pagalba su susietais prisijungimais';

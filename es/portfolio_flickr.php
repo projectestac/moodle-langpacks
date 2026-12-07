@@ -28,8 +28,7 @@ defined('MOODLE_INTERNAL') || die();
 $string['apikey'] = 'Clave de API';
 $string['contenttype'] = 'Tipos de contenido';
 $string['err_noapikey'] = 'No hay una clave de API';
-$string['err_noapikey_help'] = 'No hay ninguna clave API configurado para este plugin.
-Puede obtener una de estas desde la página de servicios de Flickr.';
+$string['err_noapikey_help'] = 'No hay ninguna clave API configurada para esta extensión. Puede obtener una desde la página de servicios de Flickr.';
 $string['hidefrompublicsearches'] = '¿Ocultar las imágenes de las búsquedas públicas?';
 $string['isfamily'] = 'Visible a la familia';
 $string['isfriend'] = 'Visible para amigos';
@@ -39,7 +38,7 @@ $string['noauthtoken'] = 'No se ha podido recuperar una ficha de autentificació
 $string['other'] = 'Rótulos, ilustraciones, CGI u otras imágenes no fotográficas.';
 $string['photo'] = 'Fotos';
 $string['pluginname'] = 'Flickr.com';
-$string['privacy:metadata'] = 'Este plugin envía información a la cuenta asociada de Flickr. No se almacena ninguna información localmente.';
+$string['privacy:metadata'] = 'Esta extensión envía datos externamente a una cuenta de Flickr vinculada. No almacena datos localmente.';
 $string['privacy:metadata:data'] = 'Información personal enviada a través del subsistema de portafolio.';
 $string['restricted'] = 'Restringidos';
 $string['safe'] = 'Seguro';

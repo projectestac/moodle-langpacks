@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['countparticipantsfound'] = '{$a} dalyviai';
+$string['countparticipantsfound'] = 'Rasta dalyvių: {$a}';
 $string['filterbykeyword'] = 'Raktažodis';
 $string['moodlenetprofile'] = 'MoodleNet profilio ID';
 $string['moodlenetprofile_help'] = 'Jūsų MoodleNet profilio ID susieja jūsų MoodleNet profilį su šia svetaine.';
@@ -48,7 +48,7 @@ $string['privacy:metadata:confirmed'] = 'Ar tai aktyvus naudotojas ar ne.';
 $string['privacy:metadata:country'] = 'Šalis, kurioje yra naudotojas.';
 $string['privacy:metadata:courseid'] = 'Kurso ID';
 $string['privacy:metadata:currentlogin'] = 'Dabartinis naudotojo prisijungimas.';
-$string['privacy:metadata:data'] = 'Duomenys, susieti su naudotojo lauku.';
+$string['privacy:metadata:data'] = 'Duomenys, susieti su pasirinktiniu naudotojo lauku.';
 $string['privacy:metadata:deleted'] = 'Žyma, rodanti ar naudotojas buvo pašalintas ar ne.';
 $string['privacy:metadata:department'] = 'Skyrius, kuriame gali būti randamas naudotojas.';
 $string['privacy:metadata:description'] = 'Bendra informacija apie naudotoją.';
@@ -56,7 +56,7 @@ $string['privacy:metadata:devicename'] = 'Įrenginio pavadinimas, occam ar iPhon
 $string['privacy:metadata:devicetablesummary'] = 'Šioje lentelėje saugoma naudotojo mobiliųjų įrenginių informacija, kad būtų galima siųsti TIESIOGINIUS pranešimus';
 $string['privacy:metadata:email'] = 'El. pašto adresas kontaktams.';
 $string['privacy:metadata:emailstop'] = 'Nuostatos išjungti pranešimų siuntimą naudotojui.';
-$string['privacy:metadata:fieldid'] = 'ID, susietas su naudotojo lauku.';
+$string['privacy:metadata:fieldid'] = 'ID, susietas su pasirinktiniu naudotojo lauku.';
 $string['privacy:metadata:filelink'] = 'Naudotojo failų lentelėje saugomi keli skirtingi failai.';
 $string['privacy:metadata:firstaccess'] = 'Laikas, kai naudotojas pirmą kartą prisijungė prie puslapio.';
 $string['privacy:metadata:firstip'] = 'Įrašytas pirmas IP adresas';
@@ -68,7 +68,7 @@ $string['privacy:metadata:icq'] = 'Naudotojo ICQ numeris.';
 $string['privacy:metadata:id'] = 'Naudotojo ID';
 $string['privacy:metadata:idnumber'] = 'Institucijos suteiktas identifikavimo numeris';
 $string['privacy:metadata:imagealt'] = 'Alternatyvus tekstas naudotojo paveikslėliui.';
-$string['privacy:metadata:infotablesummary'] = 'Saugoma individuali naudotojo informacija.';
+$string['privacy:metadata:infotablesummary'] = 'Saugoma pasirinktinių naudotojo laukų informacija.';
 $string['privacy:metadata:institution'] = 'Institucija, kurios narys yra naudotojas.';
 $string['privacy:metadata:lang'] = 'Naudotojo nuostatos kalbos rodymui.';
 $string['privacy:metadata:lastaccess'] = 'Laikas, kai naudotojas paskutinį kartą apsilankė svetainėje.';
@@ -138,7 +138,7 @@ $string['privacy:sessionpath'] = 'Sesijos data';
 $string['supportmessagealternative'] = 'Vietoj to galite siųsti el. laišką {$a}.';
 $string['supportmessagenotsent'] = 'Deja, jūsų žinutės nepavyko išsiųsti.';
 $string['supportmessagesent'] = 'Jūsų žinutė buvo išsiųsta.';
-$string['supportmessagesentforloggedoutuser'] = 'Būkite atsargus su šiuo pranešimu. Siuntėjas nebuvo prisijungęs, todėl jo tapatybė nepatvirtinta.';
+$string['supportmessagesentforloggedoutuser'] = 'Šį pranešimą vertinkite atsargiai. Siuntėjas nebuvo prisijungęs, todėl jo tapatybė nepatvirtinta.';
 $string['target:upcomingactivitiesdue'] = 'Numatytos artėjančios veiklos';
 $string['target:upcomingactivitiesdue_help'] = 'Šis tikslas sukuria priminimus apie artėjančias veiklas.';
 $string['target:upcomingactivitiesdueinfo'] = 'Visų numatytų artėjančių veiklų įžvalgų sąrašas yra čia. Besimokantieji šias įžvalgas gavo iškart.';

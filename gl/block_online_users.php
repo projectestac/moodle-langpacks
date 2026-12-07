@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['configtimetosee'] = 'Número de minutos que determinan o período de inactividade após o cal un usuario xa non se considera conectado.';
+$string['configtimetosee'] = 'Número de minutos que determinan o período de inactividade despois do cal un usuario xa non se considera conectado.';
 $string['nouser'] = 'Non hai usuarios conectados';
 $string['numuser'] = '{$a} usuario conectado';
 $string['numusers'] = '{$a} usuarios conectados';

@@ -25,4 +25,13 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['deleteselected'] = 'Eliminar os ficheiros seleccionados';
+$string['filemanager'] = 'Xestor de ficheiros';
 $string['hasmissingfiles'] = 'Advertencia! Parece que faltan os ficheiros seguintes que están referenciados na área de texto.';
+$string['managefiles'] = 'Xestionar ficheiros';
+$string['missingfiles'] = 'Ficheiros perdidos';
+$string['pluginname'] = 'Xestionar ficheiros';
+$string['privacy:metadata'] = 'O complemento atto_managefiles non almacena ningún dato persoal.';
+$string['unusedfilesdesc'] = 'Na área de texto non se empregan os seguintes ficheiros incrustados:';
+$string['unusedfilesheader'] = 'Ficheiros non utilizados';
+$string['unusedfilesremovalnotice'] = 'Os ficheiros non utilizados eliminaranse automaticamente ao gardar os cambios.';

@@ -39,4 +39,4 @@ $string['mustbeunique'] = 'As cualificacións do nivel deben ser únicas dentro 
 $string['mustchooseone'] = 'Ten que seleccionar un destes elementos';
 $string['mustdefinelevel'] = 'É obrigatorio polo menos un nivel';
 $string['pluginname'] = 'Rúbrica';
-$string['privacy:metadata'] = 'O engadido de Rúbrica só almacena os detalles do formulario de avaliación. O propio módulo de Obradoiro almacena os datos persoais auténticos do cumprimento do formulario e están anexados ás avaliacións exportadas.';
+$string['privacy:metadata'] = 'O complemento de Rúbrica só almacena os detalles do formulario de avaliación. O propio módulo de Obradoiro almacena os datos persoais auténticos do cumprimento do formulario e están anexados ás avaliacións exportadas.';

@@ -44,7 +44,7 @@ $string['cachedef_plugininfo'] = 'Tai išsaugo papildinių su mobiliaisiais prie
 $string['cachedef_subscriptiondata'] = 'Čia saugoma Moodle programėlės prenumeratos informacija.';
 $string['clickheretolaunchtheapp'] = 'Spauskite čia, jei programėlė nepasileidžia automatiškai.';
 $string['configmobilecssurl'] = 'Mobiliosios programėlės išvaizdos pritaikymas CSS failu';
-$string['customlangstrings'] = 'Pasirinktos kalbos eilutės';
+$string['customlangstrings'] = 'Pasirinktinės kalbos eilutės';
 $string['customlangstrings_desc'] = 'Čia galima pritaikyti programėlėje rodomus žodžius ir frazes. Įveskite kiekvieną pasirinktą kalbos eilutę naujoje eilutėje formatu: eilutės identifikatorius, pasirinktos kalbos eilutė ir kalbos kodas, atskiriami statmenu simboliu. Pavyzdžiui:
 <pre>
 mm.user.student|Besimokantieji|lt
@@ -68,7 +68,7 @@ Tai matysite tik anglų kalba|https://someurl.xyz/english|browser|en_only
 $string['darkmode'] = 'Tamsus režimas';
 $string['disabledfeatures'] = 'Išjungtos funkcijos';
 $string['disabledfeatures_desc'] = 'Čia pažymėkite funkcijas, kurias norite išjungti svetainės mobiliojoje programėlėje. Atminkite, kad kai kurios funkcijos jau gali būti išjungtos pagal kitus svetainės nustatymus. Pakeitimų peržiūrai, turite atsijungti ir vėl prisijungti programėlėje.';
-$string['displayerrorswarning'] = '"Rodyti derinimo pranešimus" (debugdisplay) įjungtas. Jis turėtų būti išjungtas.';
+$string['displayerrorswarning'] = '„Rodyti derinimo pranešimus“ (debugdisplay) įjungtas. Jis turėtų būti išjungtas.';
 $string['downloadcourse'] = 'Atsisiųsti kursą';
 $string['downloadcourses'] = 'Atsisiųsti kursus';
 $string['enablesmartappbanners'] = 'Įjungti programėlės reklamjuostę';
@@ -87,8 +87,8 @@ $string['insecurealgorithmwarning'] = 'Atrodo, kad HTTPS sertifikate naudojamas 
 $string['invalidcertificatechainwarning'] = 'Atrodo, kad sertifikatų grandinė neteisinga. Šis sertifikatas gali veikti naršyklėje, bet ne programoje mobiliesiems.';
 $string['invalidcertificateexpiredatewarning'] = 'Panašu, kad svetainės HTTPS sertifikato galiojimo laikas baigėsi.';
 $string['invalidcertificatestartdatewarning'] = 'Atrodo, kad svetainės HTTPS sertifikatas dar negalioja (su pradžios data ateityje).';
-$string['invalidprivatetoken'] = 'Neteisingas privatus prieigos raktas. Ženklas neturi būti tuščias arba perduodamas per GET parametrą.';
-$string['invaliduserquotawarning'] = 'Naudotojo kvota (naudotojo kvota) nustatyta kaip netinkamas skaičius. Svetainės saugos nustatymuose turėtų būti nustatytas tinkamas skaičius (sveiko skaičiaus reikšmė).';
+$string['invalidprivatetoken'] = 'Neteisingas privatus prieigos raktas. Prieigos raktas neturi būti tuščias arba perduodamas per GET parametrą.';
+$string['invaliduserquotawarning'] = 'Naudotojo kvota (naudotojo kvota) nustatyta kaip netinkamas skaičius. Svetainės saugumo nustatymuose turėtų būti nustatytas tinkamas skaičius (sveiko skaičiaus reikšmė).';
 $string['iosappid'] = '„iOS“ programėlės unikalus identifikatorius';
 $string['iosappid_desc'] = 'Nustatymas gali būti paliktas kaip numatyta, nebent turite tinkintą „iOS“ programėlę.';
 $string['launchviasiteinbrowser'] = 'Paleisti per svetainę sistemos naršyklėje';
@@ -101,12 +101,12 @@ $string['managefiletypes'] = 'Tvarkyti failų tipus';
 $string['minimumversion'] = 'Jei nurodyta programos versija (3.8.0 arba naujesnė), bet kurie naudotojai, naudojantys senesnę programos versiją, bus raginami naujovinti savo programą prieš jiems suteikiant prieigą prie svetainės.';
 $string['minimumversion_key'] = 'Reikalinga minimali programos versija';
 $string['mobileapp'] = 'Mobilioji programėlė';
-$string['mobileappearance'] = 'Mobiliųjų išvaizda';
-$string['mobileappenabled'] = 'Svetainei įgalinta mobiliųjų programėlių prieiga. <br /><a href="{$a}"> Atsisiųsti mobiliąją programėlę</a>.';
+$string['mobileappearance'] = 'Mobiliosios programėlės išvaizda';
+$string['mobileappenabled'] = 'Svetainei įjungta mobiliųjų programėlių prieiga. <br /><a href="{$a}"> Atsisiųsti mobiliąją programėlę</a>.';
 $string['mobileappsubscription'] = 'Moodle programėlės prenumerata';
-$string['mobileauthentication'] = 'Mobiliųjų autentifikavimas';
+$string['mobileauthentication'] = 'Mobiliosios programėlės autentifikavimas';
 $string['mobilecssurl'] = 'CSS';
-$string['mobilefeatures'] = 'Mobiliųjų funkcijos';
+$string['mobilefeatures'] = 'Mobiliosios programėlės funkcijos';
 $string['mobilenotificationsdisabledwarning'] = 'Pranešimai mobiliuosiuose nėra įjungti. Jie turėtų būti įgalinti pranešimų nustatymuose.';
 $string['mobilesettings'] = 'Mobilieji nustatymai';
 $string['moodleappsportalfeatureswarning'] = 'Atminkite, kad kai kurios funkcijos gali būti apribotos, atsižvelgiant į jūsų Moodle programos prenumeratą. Norėdami gauti daugiau informacijos, apsilankykite <a href="{$a}" target="_blank">Moodle Apps portale</a>.';
@@ -138,7 +138,7 @@ $string['qrkeyttl_desc'] = 'Laikotarpis, kurį galioja automatinio prisijungimo 
 $string['qrsameipcheck'] = 'QR autentifikavimo ta pati IP patikra';
 $string['qrsameipcheck_desc'] = 'Ar naudotojai turi naudoti tą patį tinklą ir generuodami, ir nuskaitydami prisijungimo QR kodą. Išjunkite jį tik tuo atveju, jei naudotojai praneša apie QR prisijungimo problemas.';
 $string['qrsiteadminsnotallowed'] = 'Saugumo sumetimais svetainės administratoriams arba jei esate prisijungę kito naudotojo vardu, prisijungti naudojant QR kodą neleidžiama.';
-$string['readingthisemailgettheapp'] = 'Ar skaitote tai el. laiške? <a href="{$a}">Atsisiųskite programą mobiliesiems ir gaukite pranešimus savo mobiliajame įrenginyje</a>.';
+$string['readingthisemailgettheapp'] = 'Skaitote tai el. laiške? <a href="{$a}">Atsisiųskite mobiliąją programėlę ir gaukite pranešimus savo mobiliajame įrenginyje</a>.';
 $string['remoteaddons'] = 'Nuotoliniai papildiniai';
 $string['responsivemainmenuitems'] = 'Reaguojantys meniu elementai';
 $string['scanqrcode'] = 'Nuskaityti QR kodą';

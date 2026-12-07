@@ -26,5 +26,5 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Protocolo SOAP';
-$string['privacy:metadata'] = 'O engadido de Protocolo SOAP non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de Protocolo SOAP non almacena ningún dato persoal.';
 $string['soap:use'] = 'Usar o protocolo SOAP';

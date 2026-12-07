@@ -25,5 +25,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['donottrack'] = 'Activar «Non rastrexar» nas ligazóns de Vimeo';
+$string['donottrack_desc'] = 'Se se activa, o reprodutor non rastrexará ningún dato da sesión, incluídas todas as cookies e as analíticas.';
 $string['pluginname'] = 'Vimeo';
 $string['pluginname_help'] = 'Vimeo, sitio para compartir vídeos';
+$string['privacy:metadata'] = 'O complemento multimedia Vimeo non almacena ningún dato persoal.';

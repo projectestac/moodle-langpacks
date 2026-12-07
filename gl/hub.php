@@ -27,6 +27,8 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['activeparticipantnumberaverage'] = 'Media numérica de participantes activos recentemente ({$a})';
 $string['activeusersnumber'] = 'Número de usuarios activos recentemente ({$a})';
+$string['aiusagedata'] = 'Datos de uso da IA';
+$string['aiusagestats'] = 'Estatísticas de uso da IA ({$a->timefrom} - {$a->timeto})';
 $string['analyticsactions'] = 'Número de accións realizadas con predicións xeradas ({$a})';
 $string['analyticsactionsnotuseful'] = 'Número de accións que marcan unha previsión non útil ({$a})';
 $string['analyticsenabledmodels'] = 'Número de modelos de previsión activados ({$a})';
@@ -36,6 +38,7 @@ $string['audience_help'] = 'Seleccionar a audiencia a que se dirixe este curso.'
 $string['audienceadmins'] = 'Administradores de Moodle';
 $string['audienceeducators'] = 'Educadores';
 $string['audiencestudents'] = 'alumnos';
+$string['average_time'] = 'Tempo medio de procesamento ({$a})';
 $string['badgesnumber'] = 'Número de insignias ({$a})';
 $string['communityremoved'] = 'Esa ligazón de curso foi retirada da súa lista';
 $string['confirmregistration'] = 'Confirmar o rexistro';
@@ -65,7 +68,8 @@ $string['errorcoursewronglypublished'] = 'O centro devolveu un erro de publicaci
 $string['errorotherhubsnotsupported'] = 'Esta páxina xa non se pode usar para o rexistro con sitios personalizados';
 $string['errorregistrationupdate'] = 'Produciuse un erro durante a actualización do rexistro ({$a})';
 $string['errorws'] = '{$a}';
-$string['errorwstokenreset'] = 'Restabeleceuse o testemuño de rexistro neste sitio. Agora pode rexistrar o seu sitio de novo.';
+$string['errorwstokenreset'] = '{$a}. Restabeleceuse o testemuño de rexistro neste sitio. Agora pode volver rexistrar o seu sitio.';
+$string['fail_count'] = 'Número de fallos ({$a})';
 $string['geolocation'] = 'Xeolocalización';
 $string['geolocation_help'] = 'No futuro poderemos fornecer buscas baseadas en localización. Se quere especificar a localización do seu curso, use un valor de latitude/lonxitude aquí (i.e: -31.947884,115.871285). Unha das vías para atopala é usar Google Maps.';
 $string['imageurl'] = 'URL da imaxe';
@@ -80,6 +84,7 @@ $string['licence_link'] = 'licenzas';
 $string['logourl'] = 'URL do logotipo';
 $string['mobilenotificationsenabled'] = 'Notificacións móbiles activadas ({$a})';
 $string['mobileservicesenabled'] = 'Servizos móbiles activados ({$a})';
+$string['models'] = 'Modelos';
 $string['modulenumberaverage'] = 'Media numérica de módulos de curso ({$a})';
 $string['mustselectsubject'] = 'Debe seleccionar un asunto';
 $string['name'] = 'Nome';
@@ -87,16 +92,19 @@ $string['name_help'] = 'Este nome amosarase na listaxe do curso.';
 $string['neverchecked'] = 'Non comprobado nunca';
 $string['next'] = 'Seguinte';
 $string['no'] = 'Non';
+$string['noaiusagedata'] = 'Datos de uso da IA (ningún)';
 $string['nocheckstatusfromunreghub'] = 'O sitio non está rexistrado no centro de modo que non se pode comprobar o seu estado.';
 $string['nohubselected'] = 'Non hai ningún centro seleccionado';
 $string['none'] = 'Ningún';
 $string['operation'] = 'Accións';
 $string['participantnumberaverage'] = 'Media numérica de participantes ({$a})';
+$string['pluginusagedata'] = 'Datos de uso dos complementos recollidos de: <a href="{$a->overview}">Vista xeral de complementos</a>, <a href="{$a->activities}">Xestionar as actividades</a> e <a href="{$a->blocks}">Xestionar os bloques</a>';
 $string['policyagreed'] = 'Aviso de privacidade e acordo de procesamento de datos';
 $string['policyagreeddesc'] = 'Acepto o <a href="{$a}" target="_blank">aviso de privacidade e un acordo de procesamento de datos</a>';
 $string['postaladdress'] = 'Enderezo postal';
 $string['postaladdress_help'] = 'Enderezo postal deste sitio, ou da entidade representada por este sitio.';
 $string['postsnumber'] = 'Número de mensaxes ({$a})';
+$string['predominant_error'] = 'Erro HTTP predominante ({$a})';
 $string['previousregistrationdeleted'] = 'O rexistro previo eliminouse de {$a}. Pode reiniciar o proceso de rexistro. Grazas.';
 $string['primaryauthtype'] = 'Tipo de autenticación primaria ({$a})';
 $string['questionsnumber'] = 'Número de preguntas ({$a})';
@@ -106,16 +114,17 @@ $string['registeredsites'] = 'Sitios rexistrados';
 $string['registereduserdevices'] = 'Número de usuarios con dispositivos móbiles rexistrados ({$a})';
 $string['registerwithmoodleorg'] = 'Rexistre o seu sitio';
 $string['registerwithmoodleorgcomplete'] = 'Complete o rexistro do seu sitio';
-$string['registerwithmoodleorginfo'] = 'Encantaríanos seguir en contacto e fornecerlle cousas importantes para o seu sitio Moodle ao rexistrarse:
+$string['registerwithmoodleorginfo'] = 'Ao rexistrar o seu sitio, envíanse periodicamente <a href="{$a->moreinformation}" class="focus-expand">estatísticas anónimas do sitio</a> a Moodle HQ. Isto axúdanos a saber como usa Moodle e a tomar decisións sobre funcións e complementos novos.
 
-* Pode subscribirse para recibir notificacións de novas versións de Moodle, alertas de seguridade e outras novas importantes.
-* Poderá acceder e activar notificacións automáticas móbiles dende o seu sitio Moodle mediante a nosa aplicación gratuíta Moodle.
-* Colaborará coas nosas estatísticas de Moodle da comunidade mundial, que nos axudan a mellorar Moodle e os nosos sitios da comunidade.
-* Se o desexa, o seu sitio pode ser incluído na lista de sitios rexistrados de Moodle no seu país.';
+Ademais, permítelle:
+
+* Estar ao día das actualizacións importantes, como as alertas de seguranza e as novas versións dispoñíbeis.
+* Activar as notificacións automáticas no móbil para a <a href="{$a->moodleapp}">aplicación Moodle</a>.
+* Dar máis visibilidade ao seu sitio incluíndoo na lista de sitios Moodle rexistrados do seu país (opcional).';
 $string['registerwithmoodleorginfoapp'] = 'Sobre a apli do Moodle';
 $string['registerwithmoodleorginfosites'] = 'Outros sitios no meu país';
 $string['registerwithmoodleorginfostats'] = 'Estatísticas de Moodle';
-$string['registerwithmoodleorgremove'] = 'Está a piques de dar de baixa o seu sitio. Xa non recibirá notificacións e alertas de seguridade e os usuarios non poderán recibir notificacións automáticas do seu sitio na súa aplicación Moodle. Non obstante, poderá volver rexistrarse en calquera momento. Confirma que quere continuar?';
+$string['registerwithmoodleorgremove'] = 'Está a piques de anular o rexistro do seu sitio. Xa non recibirá as notificacións das alertas de seguranza e os usuarios non poderán recibir notificacións automáticas do seu sitio na aplicación Moodle. Pero poderá volver rexistralo en calquera momento. Seguro que quere continuar?';
 $string['registerwithmoodleorgupdate'] = 'Actualice o rexistro do seu sitio';
 $string['registrationconfirmed'] = 'Confirmouse o rexistro do sitio';
 $string['registrationconfirmedon'] = 'Grazas por rexistrar o seu sitio. A información rexistrada manterase actualizada coa tarefa programada «Rexistro do sitio».';
@@ -147,17 +156,38 @@ $string['sitelang'] = 'Idioma';
 $string['sitelang_help'] = 'O idioma do seu sitio presentarase na listaxe do sitio.';
 $string['sitename'] = 'Nome';
 $string['sitename_help'] = 'O nome do sitio amosarase na listaxe do sitio se o centro o permite.';
+$string['siteorganisationtype'] = 'Tipo de organización';
+$string['siteorganisationtype:charityornotforprofit'] = 'Organización benéfica ou sen ánimo de lucro';
+$string['siteorganisationtype:charterschool'] = 'Centro concertado';
+$string['siteorganisationtype:college'] = 'Centro de estudos superiores';
+$string['siteorganisationtype:collegedepartment'] = 'Departamento dun centro de estudos superiores';
+$string['siteorganisationtype:commercialcourseprovider'] = 'Empresa de formación';
+$string['siteorganisationtype:companydepartment'] = 'Departamento dunha empresa';
+$string['siteorganisationtype:companyinternal'] = 'Formación interna dunha empresa';
+$string['siteorganisationtype:donotshare'] = 'Prefiro non indicalo';
+$string['siteorganisationtype:government'] = 'Administración pública';
+$string['siteorganisationtype:highschool'] = 'Centro de educación secundaria';
+$string['siteorganisationtype:highschooldepartment'] = 'Departamento dun centro de educación secundaria';
+$string['siteorganisationtype:highschooldistrict'] = 'Rede de centros de educación secundaria';
+$string['siteorganisationtype:hospital'] = 'Hospital';
+$string['siteorganisationtype:independentteacher'] = 'Docente independente';
+$string['siteorganisationtype:other'] = 'Outro';
+$string['siteorganisationtype:primaryschool'] = 'Centro de educación primaria';
+$string['siteorganisationtype:schooldistrict'] = 'Rede de centros educativos';
+$string['siteorganisationtype:universitydepartment'] = 'Departamento universitario';
+$string['siteorganisationtype:wholeuniversity'] = 'Universidade (completa)';
+$string['siteorganisationtype_help'] = 'Se indica o tipo de organización, axudaranos a entender mellor os tipos de organizacións que usan Moodle e as súas necesidades.';
 $string['sitephone'] = 'Teléfono';
 $string['sitephone_help'] = 'O seu número de teléfono so o verá o administrador do centro.';
 $string['siteprivacy'] = 'Listaxe de sitios';
 $string['siteprivacy_help'] = 'Pode optar por ter o seu sitio listado publicamente na lista de sitios rexistrados, con ou sen unha ligazón ao seu sitio.';
-$string['siteprivacylinked'] = 'Publicar o nome do sitio cunha ligazón';
+$string['siteprivacylinked'] = 'Amosar o nome do meu sitio coa ligazón';
 $string['siteprivacynotpublished'] = 'Non publique este sitio, por favor';
-$string['siteprivacypublished'] = 'Publicar só o nome do sitio';
+$string['siteprivacypublished'] = 'Amosar só o nome do meu sitio';
 $string['siteregistrationcontact'] = 'Formulario de contacto';
 $string['siteregistrationcontact_help'] = 'Se o permite, outras persoas serán quen de contactar con vostede vía un formulario de contacto no centro. Nunca serán quen de ver o seu enderezo de correo.';
-$string['siteregistrationemail'] = 'Notificacións de novas versións do Moodle, alertas de seguridade e outras novas importantes';
-$string['siteregistrationemail_help'] = 'Ten a posibilidade de subscribirte á nosa lista de correo de baixo volume para recibir notificacións de novas versións do Moodle, alertas de seguridade e outras novas importantes. Pódese dar de baixa en calquera momento.';
+$string['siteregistrationemail'] = 'Notificacións das novas versións de Moodle, alertas de seguranza e outras novidades importantes';
+$string['siteregistrationemail_help'] = 'Pode subscribirse á nosa lista de correo, de poucas mensaxes, para recibir notificacións das novas versións de Moodle, alertas de seguranza e outras novidades importantes. Pode darse de baixa en calquera momento.';
 $string['siteregistrationupdated'] = 'Actualizouse o rexistro do sitio';
 $string['siterelease'] = 'Versión publicada de Moodle';
 $string['siterelease_help'] = 'Número da versión publicada de Moodle neste sitio.';
@@ -170,6 +200,10 @@ $string['siteversion_help'] = 'A versión de Moodle deste sitio.';
 $string['skipregistration'] = 'Omitir';
 $string['subject'] = 'Asunto';
 $string['subject_help'] = 'Seleccionar a principal área temática que cobre o curso.';
+$string['success_count'] = 'Número de éxitos ({$a})';
+$string['time_range'] = 'Intervalo de tempo';
+$string['timefrom'] = 'Dende ({$a})';
+$string['timeto'] = 'Ata ({$a})';
 $string['type'] = 'Publicitado / compartido';
 $string['unregister'] = 'Dar de baixa';
 $string['unregistrationerror'] = 'Produciuse un erro ao tentar dar de baixa o sitio: {$a}';

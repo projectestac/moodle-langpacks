@@ -36,4 +36,4 @@ $string['offlineattemptserror'] = 'Non é posíbel que se active unha proba fór
 $string['offlinedatamessage'] = 'Vostede xa traballou neste intento usando un dispositivo móbil. Os datos foron gardados por última vez neste sitio hai {$a}.';
 $string['pleaseconfirm'] = 'Verifique e confirme que non ten ningún traballo sen gardar.';
 $string['pluginname'] = 'Regra de acceso a intentos sen conexión';
-$string['privacy:metadata'] = 'O engadido de regra de acceso a intentos sen conexión non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de regra de acceso a intentos sen conexión non almacena ningún dato persoal.';

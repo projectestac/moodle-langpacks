@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $string['assignrole'] = 'Rol \'{$a->role_shortname}\' toewijzen aan gebruiker \'{$a->user_username}\' in cursus \'{$a->course_shortname}\' (id {$a->course_id})';
 $string['assignrolefailed'] = 'Rol \'{$a->role_shortname}\' toewijzen aan gebruiker \'{$a->user_username}\' in cursus \'{$a->course_shortname}\' (id {$a->course_id}) mislukt';
-$string['autocreate'] = '<p>Vakken kunnen automatisch aangemaakt worden als er aanmeldingen zijn bij een cursus die in Moodle nog niet bestaat.</p><p>Als je automatisch cursus maken gebruikt, dan is het aangewezen dat je uit de relevante rollen de volgende mogelijkheden verwijdert om wijzigingen aan het IDnummer, korte naam, volledige naam en beschrijving van de cursus te verhinderen: moodle/course:changeidnumber, moodle/course:changeshortname, moodle/course:changefullname and moodle/course:changesummary.<p>';
+$string['autocreate'] = '<p>Cursussen kunnen automatisch aangemaakt worden als er aanmeldingen zijn bij een cursus die in Moodle nog niet bestaat.</p><p>Als je automatisch cursus maken gebruikt, dan is het aangewezen dat je uit de relevante rollen de volgende mogelijkheden verwijdert om wijzigingen aan het IDnummer, korte naam, volledige naam en beschrijving van de cursus te verhinderen: moodle/course:changeidnumber, moodle/course:changeshortname, moodle/course:changefullname and moodle/course:changesummary.</p>';
 $string['autocreate_key'] = 'Automatisch aanmaken';
 $string['autocreation_settings'] = 'Instellingen voor het automatisch aanmaken van cursussen.';
 $string['autoupdate_settings'] = 'Automatische cursus update-instellingen';
@@ -48,7 +48,7 @@ $string['course_fullname'] = 'Optioneel: LDAP-veld waaruit de volledige naam geh
 $string['course_fullname_key'] = 'Volledige naam';
 $string['course_fullname_updateonsync'] = 'Update volledige naam tijdens synchronisatiescript';
 $string['course_fullname_updateonsync_key'] = 'Update volledige naam';
-$string['course_idnumber'] = 'Pad naar de unique identifier in LDAP, gewoonlijk  <em>cn</em> of <em>uid</em>. Het is aangewezen de waarde vast te zetten als je automatisch aanmaken van cursussenn gebruikt.';
+$string['course_idnumber'] = 'LDAP-attribuut waaruit het cursus-ID-nummer gehaald moet worden. Gewoonlijk \'cn\' of \'\'uid\'';
 $string['course_idnumber_key'] = 'ID nummer';
 $string['course_search_sub'] = 'Zoek groepslidmaatschap in subcontexts';
 $string['course_search_sub_key'] = 'Doorzoek subcontexts';

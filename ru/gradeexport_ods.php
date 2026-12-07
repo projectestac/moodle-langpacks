@@ -30,4 +30,4 @@ $string['ods:publish'] = 'Опубликовывать ссылку для эк�
 $string['ods:view'] = 'Использовать экспорт оценок в формате OpenDocument';
 $string['pluginname'] = 'Таблица OpenDocument';
 $string['privacy:metadata'] = 'Плагин «Экспорт оценок в таблицы OpenDocument» не хранит никаких персональных данных.';
-$string['timeexported'] = 'Последние загруженные из этого курса';
+$string['timeexported'] = 'Unix-время скачивания из этого курса';

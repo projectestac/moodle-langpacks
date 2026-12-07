@@ -44,7 +44,7 @@ $string['enrolledincourserole'] = 'Matriculado en «{$a->course}» como «{$a->r
 $string['enrolusers'] = 'Matricular usuarios';
 $string['enroluserscohorts'] = 'Matricular os usuarios e círculos seleccionados';
 $string['expiredaction'] = 'Acción na expiración da matriculación';
-$string['expiredaction_help'] = 'Seleccionar unha acción para realizar cando a matriculación dun usuario expire. Vexa que algúns datos de usuario e axustes púrganse do curso durante a desmatriculación do curso.';
+$string['expiredaction_help'] = 'Seleccione a acción que se realizará cando caduque a matrícula dun usuario. Teña en conta que ao dar de baixa un usuario dun curso elimínanse do curso algúns datos e axustes do usuario.';
 $string['expirymessageenrolledbody'] = 'Prezado/a {$a->user}:
 
 Esta é unha notificación de que a súa matriculación no curso «{$a->course}» está próxima a expirar en {$a->timeend}.
@@ -57,17 +57,18 @@ $string['expirymessageenrollerbody'] = 'A matriculación no curso «{$a->course}
 
 Para estender a súa matriculación, vaia a {$a->extendurl}';
 $string['expirymessageenrollersubject'] = 'Notificación de expiración da matriculación';
+$string['managemanualenrolements'] = 'Xestionar as matrículas manuais';
 $string['manual:config'] = 'Configurar instancias de matriculación manual';
 $string['manual:enrol'] = 'Matricular usuarios';
 $string['manual:manage'] = 'Xestionar matriculacións de usuarios';
-$string['manual:unenrol'] = 'Desmatricular usuarios do curso';
-$string['manual:unenrolself'] = 'Desmatricularse do curso';
-$string['manualpluginnotinstalled'] = 'O engadido «Manual» aínda non foi instalado';
+$string['manual:unenrol'] = 'Dar de baixa usuarios do curso';
+$string['manual:unenrolself'] = 'Darse de baixa do curso';
+$string['manualpluginnotinstalled'] = 'O complemento «Manual» aínda non foi instalado';
 $string['messageprovider:expiry_notification'] = 'Notificacións de expiración da matriculación';
 $string['now'] = 'Agora';
 $string['pluginname'] = 'Matriculacións manuais';
-$string['pluginname_desc'] = 'O engadido de matriculación manual permítelles aos usuarios ser matriculados manualmente por medio dunha ligazón nos axustes da administración do curso, por un usuario cos permisos adecuados, como pode ser un profesor. O engadido xa debería estar activado normalmente, xa que outros engadidos de matriculación, como o de automatriculación o requiren.';
-$string['privacy:metadata'] = 'O engadido de matriculacións manuais non almacena ningún dato persoal.';
+$string['pluginname_desc'] = 'O complemento de matriculación manual permítelles aos usuarios ser matriculados manualmente por medio dunha ligazón nos axustes da administración do curso, por un usuario cos permisos adecuados, como pode ser un profesor. O complemento xa debería estar activado normalmente, xa que outros complementos de matriculación, como o de automatriculación o requiren.';
+$string['privacy:metadata'] = 'O complemento de matriculacións manuais non almacena ningún dato persoal.';
 $string['selectcohorts'] = 'Escoller círculos';
 $string['selection'] = 'Selección';
 $string['selectusers'] = 'Escoller usuarios';
@@ -78,11 +79,11 @@ $string['status_help'] = 'Este axuste determina cando os usuarios poden ser matr
 $string['statusdisabled'] = 'Desactivado';
 $string['statusenabled'] = 'Activado';
 $string['syncenrolmentstask'] = 'Sincronizar as tarefas de matriculación manual';
-$string['unenrol'] = 'Desmatricular o usuario';
-$string['unenrolselectedusers'] = 'Desmatricular os usuarios seleccionados';
-$string['unenrolselfconfirm'] = 'Confirma que quere desmatricularse a si mesmo do curso «{$a}»?';
-$string['unenroluser'] = 'Confirma que quere desmatricular a «{$a->user}» do curso «{$a->course}»?';
-$string['unenrolusers'] = 'Desmatricular usuarios';
-$string['wscannotenrol'] = 'A instancia do engadido non pode matricular un usuario no curso co id = {$a->courseid}';
-$string['wsnoinstance'] = 'Non existe a instancia do engadido de matriculación manual ou ben está desactivado no curso (id = {$a->courseid})';
+$string['unenrol'] = 'Dar de baixa o usuario';
+$string['unenrolselectedusers'] = 'Dar de baixa os usuarios seleccionados';
+$string['unenrolselfconfirm'] = 'Confirma que quere darse de baixa do curso «{$a}»?';
+$string['unenroluser'] = 'Confirma que quere dar de baixa a «{$a->user}» do curso «{$a->course}»?';
+$string['unenrolusers'] = 'Dar de baixa usuarios';
+$string['wscannotenrol'] = 'A instancia do complemento non pode matricular un usuario no curso co id = {$a->courseid}';
+$string['wsnoinstance'] = 'Non existe a instancia do complemento de matriculación manual ou ben está desactivado no curso (id = {$a->courseid})';
 $string['wsusercannotassign'] = 'Non ten permiso para asignar este rol de ({$a->roleid}) ao usuario ({$a->userid}) neste curso({$a->courseid}).';

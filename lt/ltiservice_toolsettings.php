@@ -30,4 +30,4 @@ $string['ltiservice_toolsettings'] = 'Įrankio Nustatymai';
 $string['ltiservice_toolsettings_help'] = 'Leisti įrankiui išsaugoti ir nuskaityti nustatymų reikšmes.';
 $string['notallow'] = 'nenaudoti';
 $string['pluginname'] = 'Įrankio nustatymų paslauga';
-$string['privacy:metadata'] = '"Įrankio nustatymų paslauga" papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = '„Įrankio nustatymų paslauga“ papildinys nesaugo jokių asmeninių duomenų.';

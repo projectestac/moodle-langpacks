@@ -271,7 +271,7 @@ $string['general_error_unable_connect'] = 'Kon geen verbinding maken. Controleer
 Details: {$a}';
 $string['guest_invitation_full_message'] = 'Beste,
 <p>Je bent uitgenodigd voor een BigBlueButton-sessie <strong>{$a->name}</strong> in de cursus {$a->course_fullname}.</p>
-<p>Link: {$a->guestjoinurl}<br/>
+<p>Link: {$a->guestjoinurl}</p>
 <p>Wachtwoord: {$a->guestpassword}</p>
 <p>Als je hulp nodig hebt, neem dan contact op met {$a->sender}.</p>';
 $string['guest_invitation_small_message'] = 'Beste,,
@@ -407,11 +407,11 @@ $string['notification_instance_created_subject'] = 'Er is een nieuwe BigBlueButt
 $string['notification_instance_description'] = 'Beschrijving';
 $string['notification_instance_end_date'] = 'Einddatum';
 $string['notification_instance_name'] = 'Titel';
-$string['notification_instance_start_date'] = 'Start date';
+$string['notification_instance_start_date'] = 'Startdatum';
 $string['notification_instance_updated_intro'] = 'De <a href="{$a->link}">{$a->name}</a> BigBlueButton-ruimte is bijgewerkt.';
 $string['notification_instance_updated_small'] = 'De {$a->name} BigBlueButton-sessie is bijgewerkt';
 $string['notification_instance_updated_subject'] = 'Je BigBlueButton-ruimte is bijgewerkt';
-$string['notification_recording_ready_html'] = 'Er is nu een opname beschikbaar voor de sessie in de BigBlueButton-ruimte <b><a href="{$a->link}">{$a->name}</a></b>.';
+$string['notification_recording_ready_html'] = 'Er is nu een opname beschikbaar voor de sessie in de BigBlueButton-ruimte <b><a href="{$a->link}">{$a->name}</a>.';
 $string['notification_recording_ready_plain'] = 'Er is nu een opname beschikbaar voor de sessie in de BigBlueButton-ruimte {$a->name}. Ga naar {$a->link} voor de link naar de opname.';
 $string['notification_recording_ready_small'] = 'Er is een nieuwe opname beschikbaar voor de {$a->name} BigBlueButton-ruimte';
 $string['notification_recording_ready_subject'] = 'Opname beschikbaar';

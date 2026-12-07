@@ -25,11 +25,11 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['availableplugins'] = 'Plugins disponibles';
-$string['configenableplagiarism'] = 'Esta opción permite a los administradores configurar los plugins de plagio (si están instalados)';
-$string['configplagiarismplugins'] = 'Por favor, elija el plugin de plagio que desearía configurar';
-$string['enableplagiarism'] = 'Habilitar plugins de plagio';
-$string['manageplagiarism'] = 'Gestionar plugins de plagio';
-$string['nopluginsinstalled'] = 'No hay plugins de plagio instalados.';
+$string['availableplugins'] = 'Extensiones disponibles';
+$string['configenableplagiarism'] = 'Esta opción permite a los administradores configurar las extensiones de detección de plagio (si están instaladas)';
+$string['configplagiarismplugins'] = 'Por favor, elija la extensión de detección de plagio que desea configurar';
+$string['enableplagiarism'] = 'Habilitar extensiones de detección de plagio';
+$string['manageplagiarism'] = 'Gestionar extensiones de detección de plagio';
+$string['nopluginsinstalled'] = 'No hay extensiones de detección de plagio instaladas.';
 $string['plagiarism'] = 'Prevención del plagio';
-$string['privacy:metadata:plagiarism'] = 'El subsistema de detección de plagio actúa como un canal, pasando solicitudes de plugins a los diferentes plugins para detección de plagio.';
+$string['privacy:metadata:plagiarism'] = 'El subsistema de detección de plagio actúa como un canal que transmite solicitudes de las extensiones a las distintas extensiones de detección de plagio.';

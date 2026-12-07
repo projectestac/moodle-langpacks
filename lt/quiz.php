@@ -159,10 +159,10 @@ $string['cannotstartmissingquestion'] = 'Negalima pradėti testo bandymo. Testo 
 $string['cannotstartnoquestions'] = 'Nepavyko pradėti bandymo šiame teste. Testas dar nėra nustatytas. Klausimai nebuvo pridėti.';
 $string['cannotwrite'] = 'Nepavyksta rašyti į eksporto failą ({$a})';
 $string['canredoquestions'] = 'Leisti keisti per bandymą';
-$string['canredoquestions_desc'] = 'Jei įjungta, baigus bandyti atsakyti į klausimą, rodomas mygtukas „Išbandyti kitą klausimą, panašų į šį“. Tai leidžia bandyti atsakyti į panašų klausimą (atsitiktinai pasirinktą) arba pakartoti tą patį klausimą, neatliekant viso testo ir nepradedant kito bandymo. Ši parinktis naudinga atliekant praktikos testus.
+$string['canredoquestions_desc'] = 'Jei įjungta, baigus bandyti atsakyti į klausimą, rodomas mygtukas „Bandyti kitą panašų klausimą“. Tai leidžia bandyti atsakyti į panašų klausimą (atsitiktinai pasirinktą) arba pakartoti tą patį klausimą, neatliekant viso testo ir nepradedant kito bandymo. Ši parinktis naudinga atliekant praktikos testus.
 
 Šis parametras turi įtakos tik tiems klausimams ir klausimo veikimui (pvz.,  Tiesioginis grįžtamasis ryšys ar Sąveikaujantis su keliais bandymais), kai klausimą galima užbaigti prieš pateikiant bandymą.';
-$string['canredoquestions_help'] = 'Jei įjungta, baigus bandyti atsakyti į klausimą, rodomas mygtukas „Išbandyti kitą klausimą, panašų į šį“. Tai leidžia bandyti atsakyti į panašų klausimą (atsitiktinai pasirinktą) arba pakartoti tą patį klausimą, neatliekant viso testo ir nepradedant kito bandymo. Ši parinktis naudinga atliekant praktikos testus.
+$string['canredoquestions_help'] = 'Jei įjungta, baigus bandyti atsakyti į klausimą, rodomas mygtukas „Bandyti kitą panašų klausimą“. Tai leidžia bandyti atsakyti į panašų klausimą (atsitiktinai pasirinktą) arba pakartoti tą patį klausimą, neatliekant viso testo ir nepradedant kito bandymo. Ši parinktis naudinga atliekant praktikos testus.
 
 Šis parametras turi įtakos tik tiems klausimams ir klausimo veikimui (pvz.,  Tiesioginis grįžtamasis ryšys ar Sąveikaujantis su keliais bandymais), kai klausimą galima užbaigti prieš pateikiant bandymą.';
 $string['canredoquestionsyes'] = 'Taip, pasiūlyti galimybę išbandyti kitą klausimą';
@@ -190,7 +190,7 @@ $string['completionminattempts'] = 'Mažiausias bandymų skaičius';
 $string['completionminattemptsdesc'] = 'Privalomas mažiausias bandymų skaičius: {$a}';
 $string['completionminattemptserror'] = 'Minimalus bandymų skaičius turi būti mažesnis arba lygus leidžiamiems bandymams.';
 $string['completionminattemptsgroup'] = 'Privalomi bandymai';
-$string['completionpassorattemptsexhausteddesc'] = 'Besimokantysis turi pasiekti teigiamą įvertį arba išnaudoti visus galimus bandymus atlikti šią veiklą';
+$string['completionpassorattemptsexhausteddesc'] = 'Besimokantysis turi pasiekti teigiamą įvertinimą arba išnaudoti visus galimus bandymus atlikti šią veiklą';
 $string['configadaptive'] = 'Jei pasirinksite šios parinkties reikšmę Taip, besimokančiajam bus leidžiama pasirinkti kelis atsakymus į klausimą net per tą patį bandymą atlikti testą.';
 $string['configattemptsallowed'] = 'Besimokančiajam leidžiamų bandymų atlikti testą skaičiaus apribojimas.';
 $string['configdecimaldigits'] = 'Skaitmenų skaičius, kuris turėtų būti rodomas po kablelio rodant įvertinimus.';
@@ -220,7 +220,7 @@ $string['configtimelimitsec'] = 'Numatytoji testų laiko riba sekundėmis. 0 rei
 $string['configurerandomquestion'] = 'Konfigūruoti klausimą';
 $string['confirmclose'] = 'Kai pateiksite atsakymus, jų pakeisti nebegalėsite.';
 $string['confirmremovequestion'] = 'Ar tikrai norite pašalinti šį „{$a}“ klausimą?';
-$string['confirmremovesectionheading'] = 'Ar tikrai norite pašalinti šią \'{$a}\' dalies antraštę?';
+$string['confirmremovesectionheading'] = 'Ar tikrai norite pašalinti šią „{$a}“ dalies antraštę?';
 $string['confirmserverdelete'] = 'Ar tikrai norite pašalinti serverį <b>{$a}</b> iš sąrašo?';
 $string['connectionerror'] = 'Tinklo ryšys prarastas. (Automatiškai neišsaugota).
 
@@ -302,13 +302,13 @@ $string['editquestions'] = 'Redaguoti klausimus';
 $string['editquiz'] = 'Testo redagavimas';
 $string['editquizquestions'] = 'Redaguoti testo klausimus';
 $string['emailconfirmautosubmitsmall'] = 'Dėkojame, kad pateikėte atsakymus į „{$a->quizname}“';
-$string['emailconfirmbody'] = 'Gerb. {$a->username},
+$string['emailconfirmbody'] = 'Sveiki, {$a->username},
 
-dėkojame, kad pateikėte savo atsakymus į kurso {$a->coursename} testą {$a->quizname} {$a->submissiontime}.
+Dėkojame, kad {$a->submissiontime} pateikėte atsakymus į kurso „{$a->coursename}“ testą „{$a->quizname}“.
 
-Šis el. laiškas patvirtina, kad Jūsų atsakymai priimti.
+Šiuo laišku patvirtiname, kad jūsų atsakymai išsaugoti.
 
-Prie testo galite prieiti spustelėję {$a->quizurl}.';
+Testą galite pasiekti adresu {$a->quizurl}.';
 $string['emailconfirmbodyautosubmit'] = 'Sveiki, {$a->username},
 
 Baigėsi kurso „{$a->coursename}“ testo „{$a->quizname}“ laikas. Jūsų atsakymai buvo pateikti automatiškai {$a->submissiontime}.
@@ -320,20 +320,22 @@ $string['emailconfirmsmall'] = 'Dėkojame, kad pateikėte savo atsakymus į {$a-
 $string['emailconfirmsubject'] = 'Testo pateikimo patvirtinimas: {$a->quizname}';
 $string['emailmanualgradedbody'] = 'Sveiki, {$a->studentname},
 
-Jūsų atsakymai į \'{$a->quizname}\' kurse \'{$a->coursename}\' {$a->attempttimefinish} dabar jau įvertinti.
+Jūsų {$a->attempttimefinish} pateikti atsakymai į kurso „{$a->coursename}“ testą „{$a->quizname}“ įvertinti.
 
-Galėsite peržiūrėti savo rezultatą ir atsiliepimus apsilankę „{$a->quizurl}“ ir peržiūrėję savo bandymą.';
-$string['emailmanualgradedsubject'] = 'Jūsų bandymas atlikti {$a->quizname} buvo įvertintas';
-$string['emailnotifybody'] = 'Gerb. {$a->username},
+Savo rezultatą ir atsiliepimus galite peržiūrėti adresu {$a->quizurl}, atidarę bandymo peržiūrą.';
+$string['emailmanualgradedsubject'] = 'Jūsų testo „{$a->quizname}“ bandymas įvertintas';
+$string['emailnotifybody'] = 'Sveiki, {$a->username},
 
-{$a->studentname} atliko kursų {$a->coursename} testą {$a->quizname} ({$a->quizurl}). Šį bandymą galite peržiūrėti spustelėję {$a->quizreviewurl}.';
+{$a->studentname} atliko kurso „{$a->coursename}“ testą „{$a->quizname}“ ({$a->quizurl}).
+
+Šį bandymą galite peržiūrėti adresu {$a->quizreviewurl}.';
 $string['emailnotifysmall'] = '{$a->studentname} atliko {$a->quizname}. Žiūrėkite {$a->quizreviewurl}';
 $string['emailnotifysubject'] = '{$a->studentname} atliko testą {$a->quizname}';
 $string['emailoverduebody'] = 'Sveiki, {$a->studentname},
 
-kurse {$a->coursename} Jūs pradėjote testo "{$a->quizname}" bandymą, bet niekada jo nepateikėte. Jis turėtų būti pateiktas {$a->attemptduedate}.
+Kurse „{$a->coursename}“ pradėjote testo „{$a->quizname}“ bandymą, bet jo nepateikėte. Bandymą reikėjo pateikti iki {$a->attemptduedate}.
 
-Jei Jūs vis dar norite pateikti šį bandymą, eikite į {$a->attemptsummaryurl} ir paspauskite pateikimo mygtuką. Turite tai padaryti iki {$a->attemptgraceend}, kitaip Jūsų bandymas nebus įskaitytas.';
+Jei vis dar norite jį pateikti, eikite adresu {$a->attemptsummaryurl} ir spustelėkite pateikimo mygtuką. Tai turite padaryti iki {$a->attemptgraceend}, kitaip bandymas nebus įskaitytas.';
 $string['emailoverduesmall'] = 'Jūs nepateikėte savo bandymo teste {$a->quizname}. Prašome eiti į {$a->attemptsummaryurl} iki {$a->attemptgraceend}, jeigu vis dar norite pateikti.';
 $string['emailoverduesubject'] = 'Testui atlikti skirtas laikas jau baigėsi: {$a->quizname}';
 $string['empty'] = 'Tuščia';
@@ -425,7 +427,7 @@ $string['generalfeedback_help'] = 'Bendrasis atsiliepimas yra tekstas, rodomas p
 $string['gobacktoquiz'] = 'Eiti atgal';
 $string['graceperiod'] = 'Atidėjimo laikotarpis';
 $string['graceperiod_desc'] = 'Jei nustatyme „Kai laikas baigiasi“ yra parinkta "Yra papildomas pateikimo laikas...", tai čia yra numatytas papildomas pateikimo laikas.';
-$string['graceperiod_help'] = 'Tai yra, jei nustatyme, kai laikas baigiasi yra parinkta "Yra papildomas pateikimo laikas...", atidėjimo laikas, po kurio bus leidžiamas pateikimas.';
+$string['graceperiod_help'] = 'Tai yra, jei nustatyme, kai laikas baigiasi yra parinkta „Yra papildomas pateikimo laikas...“, atidėjimo laikas, po kurio bus leidžiamas pateikimas.';
 $string['graceperiodmin'] = 'Paskutinis atidėjimo laikotarpis';
 $string['graceperiodmin_desc'] = 'Testo pabaigoje yra galima problema. Viena vertus, norime leisti besimokantiesiems tęsti darbą iki paskutinės sekundės – naudojant laikmatį, kuris automatiškai pateikia testą, kai baigiasi laikas. Kita vertus, serveris gali būti perkrautas ir atsakymų apdorojimas užtruks šiek tiek laiko. Todėl mes priimsime atsakymus iki laiko, kai pasibaigs laikas, todėl jie nebus baudžiami už lėtą serverio darbą. Tačiau besimokantysis gali sukčiauti ir gauti keletą sekundžių atsakyti į testą. Turite padaryti kompromisą, atsižvelgdami į tai, kiek pasitikite savo serverio našumu testų metu.';
 $string['graceperiodtoosmall'] = 'Atidėjimo laikotarpis turi būti daugiau nei {$a}.';
@@ -532,7 +534,7 @@ $string['manualgrading'] = 'Vertinimas';
 $string['mark'] = 'Pateikti';
 $string['markall'] = 'Pateikimo puslapis';
 $string['marks'] = 'Balai';
-$string['marks_help'] = 'Už kiekvieną klausimą gautas balas ir bendras bandymo rezultatas.';
+$string['marks_help'] = 'Už kiekvieną klausimą gautas balas ir bendras bandymo rezultatas. „Balai“ galima pasirinkti tik tada, kai pasirinktas „Didžiausias balų skaičius“.';
 $string['match'] = 'Atitikimas';
 $string['matchanswer'] = 'Atitinkantis atsakymas';
 $string['matchanswerno'] = 'Atitinkantis atsakymas {$a}';
@@ -841,7 +843,7 @@ $string['randomquestion_help'] = 'Atsitiktinis klausimas yra būdas įterpti pas
 $string['randomquestiontags'] = 'Žymės';
 $string['randomquestiontags_help'] = 'Galite riboti atrankos kriterijus, nurodydami klausimo žymes čia.
 
-Atsitiktiniai klausimai bus parinkti iš klausimų, kuriuose yra visos šios žymos.';
+Atsitiktiniai klausimai bus parinkti iš klausimų, kuriuose yra visos šios žymės.';
 $string['randomquestionusinganewcategory'] = 'Atsitiktinis klausimas, naudojantis naują kategoriją';
 $string['randomsystemwithsubcat'] = 'Bet kuri sistemos lygmens kategorija';
 $string['randomwithsubcat'] = 'Klausimai iš šios kategorijos ir jos subkategorijų.';
@@ -850,7 +852,7 @@ $string['reattemptquiz'] = 'Dar kartą atlikti testą';
 $string['recentlyaddedquestion'] = 'Neseniai įtrauktas klausimas!';
 $string['recurse'] = 'Įtraukti ir klausimus iš subkategorijų';
 $string['redoesofthisquestion'] = 'Kiti klausimų bandymai čia: {$a}';
-$string['redoquestion'] = 'Bandyti kitą klausimą kaip šį';
+$string['redoquestion'] = 'Bandyti kitą panašų klausimą';
 $string['regrade'] = 'Iš naujo vertinti visus bandymus';
 $string['regradecomplete'] = 'Visi bandymai įvertinti iš naujo';
 $string['regradecount'] = '{$a->changed} iš {$a->attempt} įvertinimų buvo pakeisti (-a)';
@@ -961,8 +963,8 @@ $string['savingnewmaximumgrade'] = 'Saugomas maksimalus įvertinimas.';
 $string['score'] = 'Neapdorotas balas';
 $string['scores'] = 'Balai';
 $string['search:activity'] = 'Testas - veiklos informacija';
-$string['sectionheadingedit'] = 'Redaguoti antraštę \'{$a}\'';
-$string['sectionheadingremove'] = 'Pašalinti antraštę \'{$a}\'';
+$string['sectionheadingedit'] = 'Redaguoti antraštę „{$a}“';
+$string['sectionheadingremove'] = 'Pašalinti antraštę „{$a}“';
 $string['sectionnoname'] = 'Skyrius be pavadinimo';
 $string['seequestions'] = '(Pamatyti klausimus)';
 $string['select'] = 'Pasirinkti';

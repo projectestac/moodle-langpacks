@@ -32,9 +32,9 @@ $string['editingended'] = 'Koregavimo laikas baigėsi';
 $string['editingends'] = 'Koregavimo laikas baigiasi';
 $string['entries'] = 'Įrašai';
 $string['feedbackupdated'] = 'Atsakyti atnaujintus {$a} įrašus';
-$string['journalmail'] = '{$a->teacher} atsakė į jūsų žurnalo įrašus žurnale \'{$a->journal}\'
+$string['journalmail'] = '{$a->teacher} atsakė į jūsų žurnalo įrašus žurnale „{$a->journal}“
 
-You can see it appended to your journal entry:
+Atsakymą rasite prie savo žurnalo įrašo:
 
     {$a->url}';
 $string['journalmailhtml'] = '{$a->teacher} atsakė į jūsų žurnalo įrašus žurnale \'<i>{$a->journal}</i>\'<br /><br />

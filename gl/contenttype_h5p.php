@@ -31,4 +31,4 @@ $string['h5p:upload'] = 'Subir novo contido H5P';
 $string['h5p:useeditor'] = 'Crear ou editar contido usando o editor H5P';
 $string['pluginname'] = 'H5P';
 $string['pluginname_help'] = 'Banco de contido para subir e compartir contido H5P';
-$string['privacy:metadata'] = 'O engadido banco de contidos H5P non garda información persoal algunha';
+$string['privacy:metadata'] = 'O complemento banco de contidos H5P non garda información persoal algunha';

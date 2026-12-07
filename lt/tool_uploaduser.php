@@ -84,7 +84,7 @@ $string['uploadusers_help'] = 'Naudotojai gali būti įkeliami (ir pasirinktinai
 * Kiekvienoje failo eilutėje yra vienas įrašas
 * Kiekvienas įrašas yra duomenų serija, atskirta pasirinktu skyrikliu
 * Pirmajame įraše yra laukų pavadinimų sąrašas, apibrėžiantis likusio failo formatą
-* Privalomi laukų pavadinimai yra naudotojo vardas, slaptažodis, vardas, pavardė, el. paštas';
+* Privalomi laukų pavadinimai: username, password, firstname, lastname, email';
 $string['uploadusers_link'] = 'admin/tool/uploaduser/index';
 $string['uploaduserspreview'] = 'Įkelti naudotojo peržiūrą';
 $string['uploadusersresult'] = 'Įkelti naudotojo rezultatus';

@@ -25,7 +25,35 @@
 
 defined('MOODLE_INTERNAL') || die();
 
+$string['competencyscale'] = 'Escala de competencias: {$a}';
+$string['competencyscaledescription'] = 'Escala de competencias creada pola importación';
+$string['confirm'] = 'Confirmar';
 $string['confirmcolumnmappings'] = 'Confirmar as asignacións de columna';
+$string['csvdelimiter'] = 'Separador do CSV';
+$string['description'] = 'Descrición';
+$string['descriptionformat'] = 'Formato da descrición';
+$string['encoding'] = 'Codificación';
+$string['export'] = 'Exportar';
+$string['exportid'] = 'ID exportado (opcional)';
 $string['exportnavlink'] = 'Exportar marco de competencia';
+$string['idnumber'] = 'Número de ID';
+$string['import'] = 'Importar';
+$string['importfile'] = 'Ficheiro CSV coa descrición do marco';
+$string['importfile_help'] = 'Pódese importar un marco de competencias mediante un ficheiro de texto. Para ver o formato do ficheiro, pode crear un marco de competencias novo no sitio e despois exportalo.';
 $string['importfile_link'] = 'admin/tool/lpimportcsv';
-$string['pluginname'] = 'Importar marco de competencia';
+$string['importingfile'] = 'Importando os datos do ficheiro';
+$string['invalidimportfile'] = 'O formato do ficheiro non é válido.';
+$string['isframework'] = 'É un marco';
+$string['noframeworks'] = 'Aínda non se creou ningún marco de competencias';
+$string['parentidnumber'] = 'Número de ID do pai';
+$string['pluginname'] = 'Importar un marco de competencias';
+$string['privacy:metadata'] = 'O complemento Importar un marco de competencias non almacena ningún dato persoal.';
+$string['processingfile'] = 'Procesando o ficheiro';
+$string['relatedidnumbers'] = 'Números de ID das competencias relacionadas';
+$string['ruleconfig'] = 'Configuración da regra (opcional)';
+$string['ruleoutcome'] = 'Resultado da regra (opcional)';
+$string['ruletype'] = 'Tipo de regra (opcional)';
+$string['scaleconfiguration'] = 'Configuración da escala';
+$string['scalevalues'] = 'Valores da escala';
+$string['shortname'] = 'Nome curto';
+$string['taxonomy'] = 'Taxonomía';

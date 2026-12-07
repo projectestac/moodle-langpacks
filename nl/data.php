@@ -28,10 +28,10 @@ defined('MOODLE_INTERNAL') || die();
 $string['action'] = 'Actie';
 $string['actionsmenu'] = 'Actiemenu';
 $string['add'] = 'Item toevoegen';
-$string['addcomment'] = 'Voeg notitie toe';
+$string['addcomment'] = 'Voeg opmerking toe';
 $string['addtemplate'] = 'Sjabloon item toevoegen';
 $string['advancedsearch'] = 'Geavanceerd zoeken';
-$string['allowcomments'] = 'Commentaar toevoegen toelaten';
+$string['allowcomments'] = 'Opmerkingen toevoegen toelaten';
 $string['alttext'] = 'Alternatieve tekst';
 $string['approvalstatus'] = 'Goedkeuringsstatus';
 $string['approve'] = 'Goedkeuren';
@@ -46,11 +46,12 @@ $string['autogenallforms'] = 'Genereer alle standaardsjablonen';
 $string['autolinkurl'] = 'Maak automatisch links van URL\'s';
 $string['availablefromdate'] = 'Beschikbaar van';
 $string['availabletags'] = 'Beschikbare tags';
-$string['availabletags_help'] = '<p align="center"><strong>Beschikbare tags</strong></p>
-<p>Tags houden een plaats vrij in een sjabloon, die later vervangen zal worden door velden of knoppen wanneer de items bewerkt of bekeken worden.</p>
-<p>Velden maak je met volgende opmaak: [[veldnaam]]</p>
-<p>Knoppen maak je met volgende opmaak: ##eenknop##</p>
-<p>Enkel de tags die je terugvindt in de "Beschikbare tags" lijst kunnen voor het huidige sjabloon gebruikt worden.</p>';
+$string['availabletags_help'] = 'Tags houden een plaats vrij in een sjabloon, die later vervangen zal worden door velden of knoppen wanneer de items bewerkt of bekeken worden.
+
+Velden maak je met volgende opmaak: [[veldnaam]]</p>
+<p>Knoppen maak je met volgende opmaak: ##eenknop##
+
+Enkel de tags die je terugvindt in de "Beschikbare tags" lijst kunnen voor het huidige sjabloon gebruikt worden.';
 $string['availabletodate'] = 'Beschikbaar tot';
 $string['availabletodatevalidation'] = 'De \'beschikbaar tot\'-datum kan niet voor de \'beschikbaar vanaf\'-datum liggen.';
 $string['bynameondate'] = 'door {$a->name} - {$a->date}';
@@ -70,13 +71,13 @@ $string['chooseorupload'] = 'Kies bestand';
 $string['choosepreset'] = 'Voorinstellingenbestand';
 $string['closebeforeopen'] = 'Je hebt een einddatum opgegeven voor de startdatum';
 $string['columns'] = 'Kolommen';
-$string['comment'] = 'Commentaar';
-$string['commentdeleted'] = 'Commentaar verwijderd';
-$string['commentempty'] = 'Commentaar was leeg';
+$string['comment'] = 'Opmerkingen';
+$string['commentdeleted'] = 'Opmerking verwijderd';
+$string['commentempty'] = 'Opmerking was leeg';
 $string['comments'] = 'Commentaren';
-$string['commentsaved'] = 'Notitie bewaard';
-$string['commentsn'] = '{$a} notitie(s)';
-$string['commentsoff'] = 'De commentaarfunctie is niet ingeschakeld.';
+$string['commentsaved'] = 'Opmerking bewaard';
+$string['commentsn'] = '{$a} opmerking(en)';
+$string['commentsoff'] = 'De opmerkingsfunctie is niet ingeschakeld.';
 $string['completiondetail:entries'] = 'Items toevoegen: {$a}';
 $string['completionentries'] = 'Items invoeren vereist';
 $string['completionentriescount'] = 'Voeg vermeldingen toe';
@@ -96,7 +97,7 @@ $string['csvimport_help'] = 'Items kunnen toegevoegd worden via een tekstbestand
 $string['csvwithselecteddelimiter'] = '<abbr title="Comma Separated Values">CSV</abbr> tekst met het gekozen scheidingsteken:';
 $string['data:addinstance'] = 'Voeg een nieuwe databank toe';
 $string['data:approve'] = 'Keur nieuwe items goed en verwerp goedgekeurde items';
-$string['data:comment'] = 'Schrijf commentaar';
+$string['data:comment'] = 'Schrijf opmerkingen';
 $string['data:exportallentries'] = 'Exporteer alle databankitems';
 $string['data:exportentry'] = 'Exporteer een databankitem';
 $string['data:exportownentry'] = 'Exporteer je databankitem';
@@ -123,7 +124,7 @@ $string['defaultsortfield'] = 'Standaard sorteerveld';
 $string['delcheck'] = 'Selectievakje voor bulk verwijderen';
 $string['delete'] = 'Verwijder';
 $string['deleteallentries'] = 'Alle items';
-$string['deletecomment'] = 'Weet je zeker dat je deze commentaar wil verwijderen?';
+$string['deletecomment'] = 'Weet je zeker dat je deze opmerking wil verwijderen?';
 $string['deleteconfirm'] = 'Sjabloonsets verwijderen {$a}?';
 $string['deleted'] = 'verwijderd';
 $string['deleteentry'] = 'Verwijder item';
@@ -136,7 +137,7 @@ $string['directorynotapreset'] = '{$a->directory} Geen voorinstelling: ontbreken
 $string['disapprove'] = 'Verwerp';
 $string['download'] = 'Download';
 $string['edit'] = 'Bewerk';
-$string['editcomment'] = 'Bewerk commentaar';
+$string['editcomment'] = 'Bewerk opmerking';
 $string['editentry'] = 'Bewerk item';
 $string['editfield'] = 'Bewerk veld';
 $string['editordisable'] = 'Editor uitschakelen';
@@ -170,8 +171,7 @@ $string['excel'] = 'Excel';
 $string['expired'] = 'Deze activiteit is gesloten op {$a} en is niet langer beschikbaar';
 $string['export'] = 'Exporteer';
 $string['exportaszip'] = 'Exporteer als zip';
-$string['exportaszip_help'] = '<p align="center"><strong>Exporteren als Zip</strong></p>
-<p>Hiermee kun je de sjabloonsets downloaden naar je computer, van waar je ze later terug kunt uploaden naar een andere database met de Importeren van Zip mogelijkheid.</p>';
+$string['exportaszip_help'] = 'Met de export als zip-functie kun je de sjabloonsets downloaden naar je computer, van waar je ze later terug kunt uploaden naar een andere cursus.';
 $string['exportedtozip'] = 'Geëxporteerd naar tijdelijke zip ...';
 $string['exportentries'] = 'Exporteer items';
 $string['exportformat'] = 'Export formaat';
@@ -217,8 +217,7 @@ $string['forcelinkname'] = 'Geforceerde naam voor de link';
 $string['foundnorecords'] = 'Geen items gevonden (<a href="{$a->reseturl}">Wis filters</a>)';
 $string['foundrecords'] = '{$a->num} van {$a->max} items gevonden. (<a href="{$a->reseturl}">Wis filter</a>)';
 $string['fromfile'] = 'Importeer met zip-bestand';
-$string['fromfile_help'] = '<p align=\'center\'><strong>Sjabloonsets importeren vanuit Zip</strong></p>
-<p>Gebruik dit om sjabloonsets die je op je computer bewaard hebt met de exportfunctie te uploaden .</p>';
+$string['fromfile_help'] = 'Met de import van zip-bestandfunctie kun je bladeren naar sjabloonsets die je op je computer bewaard hebt. Je kunt die sjaboonset met sjablonen en velden dan uploaden.';
 $string['generateerror'] = 'Niet alle bestanden gegenereerd!';
 $string['header'] = 'Koptekst';
 $string['headeraddtemplate'] = 'Definieert de interface voor het toevoegen of bewerken van items.';
@@ -332,7 +331,7 @@ $string['nofields'] = 'Nog geen velden';
 $string['nolisttemplate'] = 'Lijstsjabloon is nog niet gedefinieerd';
 $string['nomatch'] = 'Geen overeenkomende items gevonden';
 $string['nomaximum'] = 'Geen maximum';
-$string['nopreviewavailable'] = 'Geen voorbeeld beschikbaar voor {$a}';
+$string['nopreviewavailable'] = 'Geen voorbeeldweergave beschikbaar voor {$a}';
 $string['norecords'] = 'Nog geen items';
 $string['notapproved'] = 'Wachten op goedkeuring';
 $string['notapprovederror'] = 'Item item is nog niet goedgekeurd.';
@@ -343,7 +342,7 @@ $string['number'] = 'Getal';
 $string['numberrssarticles'] = 'Items in de RSS-feed';
 $string['numnotapproved'] = 'Wachtend';
 $string['numrecords'] = '{$a} items';
-$string['ods'] = '<acronym title="OpenDocument Spreadsheet">ODS</acronym> (OpenOffice)';
+$string['ods'] = '<abbr title="OpenDocument Spreadsheet">ODS</abbr>&nbsp;(OpenOffice)';
 $string['openafterclose'] = 'Je hebt een startdatum opgegeven na de einddatum';
 $string['optionaldescription'] = 'Korte beschrijving (optioneel)';
 $string['optionalfilename'] = 'Bestandsnaam (optioneel)';
@@ -364,8 +363,8 @@ $string['presetinfo'] = 'Bewaren als voorinstelling zal dit sjabloon publiceren.
 $string['presetnotselected'] = 'Er is geen voorinstelling geselecteerd.';
 $string['presets'] = 'Voorinstellingen';
 $string['presetshelp'] = 'Kies een voorinstelling als startpunt';
-$string['preview'] = 'Voorbeeld van {$a}';
-$string['previewaction'] = 'Voorbeeld';
+$string['preview'] = 'Voorbeeldweergave van {$a}';
+$string['previewaction'] = 'Voorbeeldweergave';
 $string['privacy:metadata:commentpurpose'] = 'Opmerkingen op databank-items.';
 $string['privacy:metadata:data_content'] = 'De inhoud van een veld';
 $string['privacy:metadata:data_content:content'] = 'Inhoud';
@@ -425,7 +424,7 @@ $string['saveaspreset_help'] = 'De bewaar als voorinstelling-functie publiceert 
 $string['saveaspresetmissingcapability'] = 'De gebruiker heeft niet de juiste rechten om de database als voorinstelling op te slaan.';
 $string['savedataaspreset'] = 'Bewaar alle velden en sjablonen en publiceer als voorinstelling op deze site';
 $string['savesettings'] = 'Bewaar instellingen';
-$string['savesuccess'] = 'Bewaren sjabloon gelukt. <a href="{$a->url}">Voorbeeld sjabloon</a>';
+$string['savesuccess'] = 'Bewaren sjabloon gelukt. <a href="{$a->url}">Voorbeeldweergave sjabloon</a>';
 $string['search'] = 'Zoek';
 $string['search:activity'] = 'Informatie databank-activiteit';
 $string['search:entry'] = 'Databank - inhoud';
@@ -474,9 +473,7 @@ $string['usedate'] = 'Ook zoeken';
 $string['usepredefinedset'] = 'Vooraf gedefinieerde set gebruiken';
 $string['usepreset'] = 'Deze voorinstelling gebruiken';
 $string['usestandard'] = 'gebruik een sjabloonset';
-$string['usestandard_help'] = '<p align="center"><strong>Gebruik sjabloonsets</strong></p>
-<p> Gebruik een sjabloon dat beschikbaar gemaakt is voor de hele site.</p>
-<p> Als de sjabloonset aan de bibliotheek is toegevoegd met de funcitie \'Bewaar als sjabloonset\', dan kun je die hier verwijderen.</p>';
+$string['usestandard_help'] = 'Om een sjabloon te gebruiken dat beschikbaar gemaakt is voor de hele site, selecteer je het uit de lijst. (Als de sjabloonset aan de lijst is toegevoegd met de functie \'Bewaar als sjabloonset\', dan kun je die hier verwijderen.)';
 $string['viewfromdate'] = 'Alleen lezen vanaf';
 $string['viewnavigation'] = 'Bekijk modus tertiaire navigatie';
 $string['viewtemplates'] = 'Sjablonen bekijken';

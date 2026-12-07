@@ -979,7 +979,6 @@ $string['presetheading_desc'] = 'テーマプリセットを使用すると、�
 $string['primaryloginsetting'] = '優先ログインプロバイダ';
 $string['primaryloginsetting_desc'] = 'この設定では、ページ読み込み時にどのログインプロバイダを最初に開くかを指定できます。この設定はタブレイアウトおよびアコーディオンレイアウトにのみ適用されます。「なし」を選択した場合、タブレイアウトではログイン順序設定で最も序数が小さいプロバイダが自動的に開かれ、アコーディオンレイアウトではどのプロバイダも自動的には開かれません。';
 $string['primarynavigationheading'] = 'プライマリナビゲーション';
-$string['privacy:metadata'] = 'Boost Union テーマはユーザの個人データを一切保存しません。';
 $string['recommendation_coreauthinstructions_description'] = 'Boost Union は auth_instructions をログインページに表示しません。未ログインユーザ向けテーマとして使用する場合、コア側の説明文は表示されないため削除が推奨されます。';
 $string['recommendation_coreauthinstructions_summary'] = 'Boost Union は独自のログイン説明文を使用するため、Moodle コアの認証説明文は空にすべきです。';
 $string['recommendation_coreauthinstructions_title'] = '認証説明文';

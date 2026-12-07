@@ -58,6 +58,8 @@ Para a súa información, as tres formas usan coordenadas do seguinte xeito:
 Ao seleccionar un texto de marcador engadirase texto á forma na vista previa.';
 $string['followingarewrong'] = 'Engadíronse os seguintes marcadores na área incorrecta: {$a}.';
 $string['followingarewrongandhighlighted'] = 'Os seguintes marcadores foron colocados incorrectamente: {$a}. Os marcadores destacados amósanse agora coas colocacións correctas.<br /> Prema no marcador para resaltar a área permitida.';
+$string['formerror_dragrequired'] = 'Ten que engadir polo menos un marcador a esta pregunta.';
+$string['formerror_droprequired'] = 'Ten que definir polo menos unha zona de solta para esta pregunta.';
 $string['formerror_nobgimage'] = 'Debe seleccionar unha imaxe para usar como fondo para a área de arrastrar e soltar.';
 $string['formerror_noitemselected'] = 'Especificou unha zona de solta mais non seleccionou un marcador que se debe arrastrar á zona.';
 $string['formerror_nosemicolons'] = 'Non hai punto e coma na cadea de coordenadas. As súas coordenadas para un {$a->shape} deberían expresarse como - {$a->coordsstring}.';
@@ -86,7 +88,10 @@ $string['pluginnamesummary'] = 'Arrástranse os marcadores e déixanse caer nunh
 Nota: Este tipo de pregunta non é accesíbel para usuarios con deficiencias visuais.';
 $string['previewareaheader'] = 'Vista previa';
 $string['previewareamessage'] = 'Seleccione un ficheiro de imaxe de fondo, introduza etiquetas de texto para marcadores e defina as zonas de solta na imaxe de fondo sobre a que se deben soltar.';
-$string['privacy:metadata'] = 'O engadido de preguntas de arrastrar e soltar marcadores non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de preguntas de arrastrar e soltar marcadores non almacena ningún dato persoal.';
+$string['privacy:preference:defaultmark'] = 'A puntuación predeterminada estabelecida para unha pregunta.';
+$string['privacy:preference:penalty'] = 'A penalización por cada intento incorrecto cando se executan preguntas mediante o comportamento «Interactivo con intentos múltiples» ou «Modo adaptativo».';
+$string['privacy:preference:shuffleanswers'] = 'Se as respostas se deben mesturar automaticamente.';
 $string['refresh'] = 'Actualizar a vista previa';
 $string['shape'] = 'Forma';
 $string['shape_circle'] = 'Círculo';

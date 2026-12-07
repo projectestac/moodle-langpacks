@@ -157,10 +157,10 @@ $string['couldnotdeletereplies'] = 'Helaas, dit kan niet worden verwijderd omdat
 $string['couldnotupdate'] = 'Kon je bericht niet bijwerken door een onbekende fout.';
 $string['created'] = 'Gemaakt';
 $string['crontask'] = 'Forum-mails en onderhoudstaken';
-$string['cutoffdate'] = 'Afsluitdatum';
+$string['cutoffdate'] = 'Uiterste inleverdatum';
 $string['cutoffdate_help'] = 'Indien ingesteld, accepteert het forum geen berichten na deze datum.';
-$string['cutoffdatereached'] = 'Dit forum is gesloten omdat de afsluitdatum voorbij is. Je kunt hier niet langer posten.';
-$string['cutoffdatevalidation'] = 'Afsluitdatum kan niet voor einddatum zijn.';
+$string['cutoffdatereached'] = 'Dit forum is gesloten omdat de uiterste inleverdatum voorbij is. Je kunt hier niet langer posten.';
+$string['cutoffdatevalidation'] = 'Uiterste inleverdatum kan niet voor de inleverdatum zijn.';
 $string['delete'] = 'Verwijder';
 $string['deleteddiscussion'] = 'De discussie is verwijderd';
 $string['deletedpost'] = 'Het bericht  is verwijderd';
@@ -192,7 +192,7 @@ $string['discussionlistsortbyrepliesasc'] = 'Sorteer op het aantal antwoorden in
 $string['discussionlistsortbyrepliesdesc'] = 'Sorteer op het aantal antwoorden in aflopende volgorde';
 $string['discussionlistsortbystarterasc'] = 'Sorteer op discussie startersnaam in oplopende volgorde';
 $string['discussionlistsortbystarterdesc'] = 'Sorteer op discussie startnaam in aflopende volgorde';
-$string['discussionlocked'] = 'Deze discussie is geblokkeerd, zodat u niet meer kan antwoorden.';
+$string['discussionlocked'] = 'Deze discussie is vergrendeld, zodat u niet meer kan antwoorden.';
 $string['discussionlockingdisabled'] = 'Discussies niet blokkeren';
 $string['discussionlockingheader'] = 'Discussies blokkeren';
 $string['discussionmoved'] = 'Deze discussie is verplaatst naar \'{$a}\'.';
@@ -220,25 +220,17 @@ $string['discussionunsubscribed'] = 'Je bent nu afgemeld voor deze discussie.';
 $string['discussthistopic'] = 'Draag bij aan de discussie';
 $string['discusstopicname'] = 'Bespreek het onderwerp: {$a}';
 $string['displayend'] = 'Toon einde';
-$string['displayend_help'] = '<p>Je kunt kiezen of je forumbericht pas vanaf een bepaalde datum getoond wordt, tot een bepaalde datum getoond wordt of gedurende een bepaalde periode getoond wordt.</p>
-
-<p>Deselecteer de gewenste schakelopties om een start en/of einddatum te kunnen kiezen.</p>
-
-<p>Merk op dat gebruikers met beheerrechten de berichten ook kunnen zien voor en na de zichtbare periode.</p>';
+$string['displayend_help'] = 'Deze instelling bepaalt of een forumbericht verborgen moet worden na een bepaalde tijd. Merk op dat beheerders je bericht altijd kunnen zien.';
 $string['displayenddate'] = 'Toon einde: {$a}.';
 $string['displaymode'] = 'Toon modus';
 $string['displayperiod'] = 'Toon periode';
 $string['displaystart'] = 'Toon start';
-$string['displaystart_help'] = '<p>Je kunt kiezen of je forumbericht pas vanaf een bepaalde datum getoond wordt, tot een bepaalde datum getoond wordt of gedurende een bepaalde periode getoond wordt.</p>
-
-<p>Deselecteer de gewenste schakelopties om een start en/of einddatum te kunnen kiezen.</p>
-
-<p>Merk op dat gebruikers met beheerrechten de berichten ook kunnen zien voor en na de zichtbare periode.</p>';
+$string['displaystart_help'] = 'Deze instelling bepaalt of een forumbericht zichtbaar moet worden vanaf een bepaald tijdstip. Merk op dat beheerders altijd je forumberichten kunnen zien.';
 $string['displaystartdate'] = 'Toon start: {$a}.';
 $string['displaywordcount'] = 'Toon woorden tellen';
 $string['displaywordcount_help'] = 'Deze instelling bepaalt of het aantal woorden voor elk bericht getoond moet worden of niet.';
-$string['duedate'] = 'Uiterste inleverdatum';
-$string['duedate_help'] = 'Dit is het moment waarvoor berichten op het forum verwacht worden. Hoewel deze datum in de kalender wordt weergegeven als de vervaldatum voor het forum, blijft het posten na deze datum nog steeds toegestaan. Stel een datum voor het afsluiten van het forum in om te voorkomen dat berichten na een bepaalde datum op het forum worden geplaatst.';
+$string['duedate'] = 'Inleverdatum';
+$string['duedate_help'] = 'Dit is het moment waarvoor berichten op het forum verwacht worden. Hoewel deze datum in de kalender wordt weergegeven als de inleverdatum voor het forum, blijft het posten na deze datum nog steeds toegestaan. Stel een uiterste inleverdatum van het forum in om te voorkomen dat berichten na een bepaalde datum op het forum worden geplaatst.';
 $string['duedatetodisplayincalendar'] = 'Vervaldatum om in devkalender te tonen';
 $string['eachuserforum'] = 'Iedereen voegt één discussie toe';
 $string['edit'] = 'Wijzig';
@@ -360,7 +352,7 @@ $string['forumsubjectdeleted'] = 'Dit forumbericht is verwijderd';
 $string['forumsubjecthidden'] = 'Onderwerp (verborgen)';
 $string['forumtracked'] = 'Volgen ongelezen post ingeschakeld';
 $string['forumtrackednot'] = 'Volgen ongelezen post uitgeschakeld';
-$string['forumtype'] = 'Soort forum';
+$string['forumtype'] = 'Forumtype';
 $string['forumtype_help'] = 'Er zijn 5 forumtypes
 
 * Eén eenvoudige discussie - Eén enkel discussie-onderwerp waarop iedereen kan antwoorden (kan niet gebruikt worden met gescheiden groepen)
@@ -420,8 +412,8 @@ $string['lastpost'] = 'Laatste bericht';
 $string['learningforums'] = 'Leerforums';
 $string['lockdiscussion'] = 'Vergrendel deze discussie';
 $string['lockdiscussionafter'] = 'Blokkeer discussies na een periode zonder activiteit';
-$string['lockdiscussionafter_help'] = 'Discussies kunnen automatisch worden geblokkeerd nadat een bepaalde tijd is verstreken sinds het laatste antwoord.
-Gebruikers met de mogelijkheid om te antwoorden op gesloten discussies kunnen een discussie ontgrendelen door een antwoord te plaatsen.';
+$string['lockdiscussionafter_help'] = 'Discussies kunnen automatisch worden vergrendeld nadat een bepaalde tijd is verstreken sinds het laatste antwoord.
+Gebruikers met de mogelijkheid om te antwoorden op vergrendelde discussies kunnen een discussie ontgrendelen door een antwoord te plaatsen.';
 $string['locked'] = 'Vergrendeld';
 $string['lockupdated'] = 'De vergrendelingsoptie is bijgewerkt.';
 $string['longpost'] = 'Lang bericht';
@@ -669,18 +661,12 @@ $string['resetforumsall'] = 'Alle berichten';
 $string['resetsubscriptions'] = 'Alle foruminschrijvingen';
 $string['resettrackprefs'] = 'Alle voorkeuren voor berichtenopvolging';
 $string['rssarticles'] = 'Aantal recente RSS artikels';
-$string['rssarticles_help'] = '<p>Met deze instelling kun je kiezen hoeveel artikels je in de RSS-feed wil zetten.</p>
-
-<p>Een getal tussen 5 en 20 zou goed moeten zijn voor de meeste forums. Verhoog het getal als het forum erg veel gebruikt wordt.</p>';
+$string['rssarticles_help'] = 'Deze instelling bepaalt het aantal artikels (discussies of berichten) je in de RSS-feed wil zetten.
+Tussen 5 en 20 is over het algemeen acceptabel.';
 $string['rsssubscriberssdiscussions'] = 'RSS-feed van discussies';
 $string['rsssubscriberssposts'] = 'RSS-feed van berichten';
 $string['rsstype'] = 'RSS-feed voor deze activiteit';
-$string['rsstype_help'] = '<p>Met deze optie kun je een RSS-feed maken van dit forum.</p>
-<p>Je kunt kiezen tussen twee forumtypes:</p>
-<ul>
-<li><b>Discussies:</b> Als je deze instelling gebruikt, dan zal de RSS-feed nieuwe discussies met hun eerste bericht bevatten.</li>
-<li><b>Berichten:</b> Als je deze instelling gebruikt, dan zal de RSS-feed elk nieuw bericht van dit forum bevatten.</li>
-</ul>';
+$string['rsstype_help'] = 'Om RSS-feeds voor deze activiteit in te schakelen, selecteer je ofwel discussies ofwel berichten die in de feed moeten opgenomen worden.';
 $string['rsstypedefault'] = 'RSS feed type';
 $string['search'] = 'Zoek';
 $string['search:activity'] = 'Forum - activiteitsinformatie';

@@ -38,3 +38,4 @@ $string['privacy:metadata'] = 'O tema Clásico non almacena ningún dato persoal
 $string['region-side-post'] = 'Dereita';
 $string['region-side-pre'] = 'Esquerda';
 $string['sitetitle'] = 'Título do sitio';
+$string['totop'] = 'Ir ao principio';

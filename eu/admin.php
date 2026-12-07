@@ -65,7 +65,7 @@ $string['allowguestmymoodle'] = 'Baimendu gonbidatuei Aginte-panelerako sarbidea
 $string['allowindexing'] = 'Baimendu bilaketa-motorrek indexatzea';
 $string['allowindexing_desc'] = 'Ezarpen honek bilaketa-motorrek zure gunea indexatzea ahalbidetzen du. "Nonahi" aukeratuz gero, bilaketa-motorrek nonahi bilatuko dute, sarbide- eta matrikula-orriak barne direlarik. Horrek esan nahi du sarbidea behartzen duten guneak ere indexatzen direla. Matrikula-orrian bilatu ahal izateak ekar dezakeen spamaren arazoa saihesteko, erabil ezazu "Nonahi sarbide- eta matrikula-orrietan izan ezik". "Inon ez" ezarpenak bilaketa-motorrei esaten die orririk ez indexatzeko. Ohar zaitez hori gunearen goialdeko etiketa baino ez dela. Etiketa errespetatzea bilaketa-motorraren araberakoa da.';
 $string['allowindexingeverywhere'] = 'Toki guztietan';
-$string['allowindexingexceptlogin'] = 'Nonahi sarbide- eta matrikula-orrietan izan ezik';
+$string['allowindexingexceptlogin'] = 'Nonahi saioa hasteko eta kontua sortzeko orrietan izan ezik';
 $string['allowindexingnowhere'] = 'Inora ere ez';
 $string['allowobjectembed'] = 'Baimendu EMBED eta OBJECT etiketak';
 $string['allowthemechangeonurl'] = 'Baimendu azal-aldaketa URLan';
@@ -372,7 +372,7 @@ $string['configproxyport'] = 'Zerbitzari honek proxy-ordenagailua behar badu, id
 $string['configproxytype'] = 'Web proxy mota (PHP5 eta cURL hedapena behar dira SOCKS5 euskarrirako)';
 $string['configproxyuser'] = 'Internetera proxy-ren bidez sartzeko behar den erabiltzaile-izena; bestela, zuri utzi (PHP cURL hedapena behar da).';
 $string['configrecaptchaprivatekey'] = 'Zure Moodle zerbitzariaren eta recaptcha zerbitzariaren arteko komunikatzeko erabilitako karaktere-katea (gako pribatua). ReCAPTCHA gakoak <a target="_blank" href="https://www.google.com/recaptcha">Google reCAPTCHA</a> helbidetik eskura daitezke.';
-$string['configrecaptchapublickey'] = 'Izena emateko formularioan eta guneko laguntza-zerbitzurako formularioan reCAPTCHA elementua erakusteko karaktere-multzoa (gako publikoa). ReCAPTCHA gakoak <a target="_blank" href="https://www.google.com/recaptcha">Google reCAPTCHA</a> gunean lor daitezke.';
+$string['configrecaptchapublickey'] = 'Kontua sortzeko formularioan eta guneko laguntza-zerbitzurako formularioan reCAPTCHA elementua erakusteko karaktere-multzoa (gako publikoa). ReCAPTCHA gakoak <a target="_blank" href="https://www.google.com/recaptcha">Google reCAPTCHA</a> gunean lor daitezke.';
 $string['configrequestedstudentname'] = 'Eskatutako ikastaroetan \'ikaslea\' izendatzeko erabilitako hitza';
 $string['configrequestedstudentsname'] = 'Eskatutako ikastaroetan  \'ikasleak\' izendatzeko erabilitako hitza';
 $string['configrequestedteachername'] = 'Eskatutako ikastaroetan  \'irakaslea\' izendatzeko erabilitako hitza';
@@ -853,7 +853,7 @@ Zure \'{$a->sitename}\' zerbitzariko {$a->username} erabiltzailearen kontua blok
 
 Kontua berehala desblokeatzeko, egin klik hurrengo estekan:
 
-{$a->link}
+<a href="{$a->link}">Desblokeatu kontua</a>
 
 Laguntza behar baduzu, mesedez jarri harremanetan zure guneko kudeatzailearekin,
 {$a->admin}';
@@ -1132,7 +1132,7 @@ $string['profilesforenrolledusersonly'] = 'Profilak soilik matrikulatutako erabi
 $string['profileshortname'] = 'Izen laburra (bakarra izan behar du)';
 $string['profileshortnameinvalid'] = 'Izen labur honek soilik karaktere alfanumerikoak (letra eta zenbakiak) eta beheko gidoia (_) eduki ditzake.';
 $string['profileshortnamenotunique'] = 'Izen labur hau dagoeneko erabiltzen ari da';
-$string['profilesignup'] = 'Orria erakutsi behar da saioa hastean?';
+$string['profilesignup'] = 'Erakutsi kontua sortzeko orrian?';
 $string['profilespecificsettings'] = 'Ezarpen espezifikoak';
 $string['profilevisible'] = 'Zeinek ikus dezake eremu hau?';
 $string['profilevisible_help'] = '* Ez ikusgai - soilik guneko kudeatzaileek eta kudeatzaileek ikusi dezakeen datu pribatuetarako.
@@ -1617,7 +1617,7 @@ Abisua ere gerta daiteke amaitu gabeko Git biltegiko azterketa edo eguneratzeaga
 Eguneraketako dokumentazioan informazio gehiago aurkituko duzu: <a href="{$a}">{$a}</a>.';
 $string['upgradestart'] = 'Eguneratu orain Moodleko datu-basea';
 $string['upgradesure'] = '<p>Moodleko zure fitxategiak aldatu dira, eta zure zerbitzaria bertsio honetara eguneratzear zaude:</p>
-<p><b>{$a}</b></p>
+<p><strong>{$a}</strong></p>
 <p>Hori egin eta gero, ezingo duzu atzera jo. Kontuan izan prozesu honek denbora luzea eraman dezakeela.</p>
 <p>Ziur zaude zerbitzari hau bertsio horretara eguneratu nahi duzula?</p>';
 $string['upgradetimedout'] = 'Bukatu da eguneratzerako denbora; mesedez, ekin berriz eguneratzeari.';

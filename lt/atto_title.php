@@ -31,5 +31,5 @@ $string['h5'] = 'Antraštė (maža)';
 $string['p'] = 'Pastraipa';
 $string['pluginname'] = 'Pastraipos stiliai';
 $string['pre'] = 'Suformatuotas';
-$string['privacy:metadata'] = 'Atto_title papildinys nesaugo jokių asmeninių duomenų.';
+$string['privacy:metadata'] = 'Papildinys atto_title nesaugo jokių asmeninių duomenų.';
 $string['title'] = 'Pastraipos stiliai';

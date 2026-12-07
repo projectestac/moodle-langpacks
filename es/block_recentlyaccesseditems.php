@@ -34,4 +34,4 @@ $string['privacy:metadata:courseid'] = 'Curso al cual pertenece el elemento';
 $string['privacy:metadata:timeaccess'] = 'La hora de la última vez que el usuario accedió al elemento';
 $string['privacy:metadata:userid'] = 'El ID del usuario que accedió al elemento';
 $string['privacy:recentlyaccesseditemspath'] = 'Elementos accedidos recientemente';
-$string['recentlyaccesseditems:myaddinstance'] = 'Añadir un nuevo bloque de elementos accedidos recientemente al Tablero';
+$string['recentlyaccesseditems:myaddinstance'] = 'Añadir un nuevo bloque de elementos accedidos recientemente al Área personal';

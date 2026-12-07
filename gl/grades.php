@@ -46,9 +46,9 @@ $string['aggregatemin'] = 'Cualificación máis baixa';
 $string['aggregatemode'] = 'Moda de cualificacións';
 $string['aggregatenotonlygraded'] = 'Incluír as cualificacións baleiras';
 $string['aggregateonlygraded'] = 'Engadir só as cualificacións non baleiras';
-$string['aggregateonlygraded_help'] = 'Unha cualificación baleira é unha cualificación que non se atopa no libro de cualificacións. Pode ser dende unha entrega de tarefa que aínda non foi cualificada ou un cuestionario que aínda non foi intentada, etc.
+$string['aggregateonlygraded_help'] = 'Unha cualificación baleira é unha cualificación que falta no libro de cualificacións. Pode ser dunha entrega dunha tarefa que aínda non se cualificou ou dunha proba que aínda non se intentou, etc.
 
-Este axuste determina cando as cualificacións baleiras non están incluídas na agregación ou se contabilizan como cualificacións mínimas, por exemplo 0 para unha tarefa cualificada entre 0 e 100.';
+Este axuste determina se as cualificacións baleiras non se inclúen na agregación ou se contan como cualificacións mínimas, por exemplo 0 nunha tarefa cualificada entre 0 e 100.';
 $string['aggregateoutcomes'] = 'Incluír os resultados na agregación';
 $string['aggregateoutcomes_help'] = 'Se está activado, os resultados inclúense na agregación. Isto pode dar como resultado un total de categoría non agardado.';
 $string['aggregatesonly'] = 'Amosar só os totais';
@@ -70,7 +70,7 @@ $string['aggregationcoef'] = 'Coeficiente de agregación';
 $string['aggregationcoefextra'] = 'Puntos adicionais';
 $string['aggregationcoefextra_help'] = 'Se a agregación é a suma das cualificacións ou a media ponderada simple e está marcada a caixa de puntos adicionais, o elemento de cualificación de máxima cualificación non será sumado a cualificación máxima da categoría, resultando na posibilidade de acadar a cualificación máxima (ou cualificacións por riba da máxima, se está activado polo administrador do sitio) na categoría sen ter a cualificación máxima en todos os elementos de cualificación.
 
-Se a agregación é a Media das cualificacións (con puntos adicionais) e o punto adicional estabelecese nun valor maior que cero, o punto adicional é o factor polo que se multiplica a cualificación antes de sumalo ao total após o cálculo da media.';
+Se a agregación é a Media das cualificacións (con puntos adicionais) e o punto adicional estabelecese nun valor maior que cero, o punto adicional é o factor polo que se multiplica a cualificación antes de sumalo ao total despois do cálculo da media.';
 $string['aggregationcoefextra_link'] = 'grade/aggregation';
 $string['aggregationcoefextrasum'] = 'Puntos adicionais';
 $string['aggregationcoefextrasum_help'] = 'Se está marcada a caixa de punto adicional, o elemento de cualificación máxima non se suma a cualificación máxima da categoría, dando lugar á posibilidade de acadar a cualificación máxima (ou cualificacións por riba da máxima, se está activado polo administrador do sitio) na categoría sen ter a cualificación máxima grado en todos os elementos de cualificación.';
@@ -261,7 +261,7 @@ $string['finalgrade_help'] = 'Se está marcada a caixa de «Anulado», pode enga
 $string['fixedstudents'] = 'Columna estática de alumnos';
 $string['fixedstudents_help'] = 'Marcándoa como estática, permite que as cualificacións se despracen horizontalmente sen perder de vista a columna de alumnos.';
 $string['forceimport'] = 'Forzar a importación';
-$string['forceimport_help'] = 'Forzar a importación de cualificacións aínda que as cualificacións xa tivesen sido actualizadas após que o ficheiro de importación fose exportado.';
+$string['forceimport_help'] = 'Forzar a importación de cualificacións aínda que as cualificacións xa tivesen sido actualizadas despois de que o ficheiro de importación fose exportado.';
 $string['forceoff'] = 'Forzar: Desconectar';
 $string['forceon'] = 'Forzar: Conectar';
 $string['forelementtypes'] = 'para {$a} seleccionado';
@@ -378,6 +378,7 @@ $string['gradetype_help'] = 'Hai 4 tipos de cualificación:
 
 Só os tipos de cualificación de valor e escala poden ser agregados. O tipo de cualificación por elemento de cualificación baseado na actividade atopase na páxina de axustes da actividade.';
 $string['gradevaluetoobig'] = 'Un dos valores de cualificación é maior que a cualificación máxima permitida de {$a}';
+$string['gradevaluetoosmall'] = 'Un dos valores das cualificacións é menor ca a cualificación mínima permitida, {$a}';
 $string['gradeview'] = 'Ver a cualificación';
 $string['gradewasmodifiedduringediting'] = 'A cualificación feita por {$a->itemname} para {$a->username} foi ignorada, porque foi actualizada más recentemente por alguén.';
 $string['gradeweighthelp'] = 'Axuda sobre a ponderación da cualificación';
@@ -436,7 +437,7 @@ $string['importdata_help'] = 'As cualificacións pódense pegar directamente den
 
 Pódese obter unha folla de cálculo con formato correcto exportando primeiro algunhas cualificacións. A folla de cálculo pódese editar para engadir máis cualificacións e gardarse.
 
-Seleccione e copie as columnas que quere importar da folla de cálculo e após pégueas neste campo.';
+Seleccione e copie as columnas que quere importar da folla de cálculo e despois pégueas neste campo.';
 $string['importerror'] = 'produciuse un erro, este script non foi invocado cos parámetros correctos.';
 $string['importfailed'] = 'Non foi posíbel importar';
 $string['importfeedback'] = 'Importar comentarios';
@@ -484,7 +485,7 @@ $string['letterreal'] = 'Letra (real)';
 $string['letters'] = 'Letras';
 $string['linkedactivity'] = 'Actividade ligada';
 $string['linkedactivity_help'] = 'Este axuste especifica unha actividade á que este elemento de resultado está ligada. Pode utilizarse para medir o rendemento do alumno sobre criterios non avaliados coa cualificación da actividade.';
-$string['linktoactivity'] = 'Ligar coa actividade {$a->name}';
+$string['linktoactivity'] = 'Actividade {$a->name} {$a->title}';
 $string['lock'] = 'Bloquear';
 $string['locked'] = 'Bloqueado';
 $string['locked_help'] = 'Se está marcada esta opción, as cualificacións xa non poderán seren actualizadas automaticamente pola actividade relacionada.';
@@ -649,7 +650,7 @@ $string['percentascending'] = 'Ordenación ascendente por porcentaxe';
 $string['percentdescending'] = 'Ordenación descendente por porcentaxe';
 $string['percentshort'] = '%';
 $string['plusfactor'] = 'Compensación';
-$string['plusfactor_help'] = 'A compensación é un número que sumarase a cada cualificación deste elemento de cualificación, após ter aplicado o multiplicador.';
+$string['plusfactor_help'] = 'A compensación é un número que sumarase a cada cualificación deste elemento de cualificación, despois de ter aplicado o multiplicador.';
 $string['plusfactorvalue'] = 'Valor de marxe para {$a}';
 $string['points'] = 'puntos';
 $string['pointsascending'] = 'Ordenación ascendente por puntos';
@@ -782,7 +783,7 @@ $string['showaverages_help'] = 'Se está activado, o informe do cualificador con
 $string['showcalculations'] = 'Amosar os cálculos';
 $string['showcalculations_help'] = 'Se está activado, cando se activa a edición, aparecerá unha icona para cada elemento de cualificación e categoría, con consellos sobre os elementos calculados e un indicador visual de que se está a calcular unha columna.';
 $string['showcontributiontocoursetotal'] = 'Amosar a achega ao total do curse';
-$string['showcontributiontocoursetotal_help'] = 'Determina se amosar ou non unha columna que indica canto achega cada elemento de cualificación cara a porcentaxe total do curso do usuario (após aplicar a ponderación).';
+$string['showcontributiontocoursetotal_help'] = 'Determina se amosar ou non unha columna que indica canto achega cada elemento de cualificación cara a porcentaxe total do curso do usuario (despois de aplicar a ponderación).';
 $string['showeyecons'] = 'Amosar as iconas «Amosar/Agochar»';
 $string['showeyecons_help'] = 'Se está activado, cando se activa a edición, aparecerá unha icona Amosar/Agochar a carón de cada cualificación  para que o alumno controle a súa visibilidade.';
 $string['showfeedback'] = 'Amosar comentario';
@@ -794,7 +795,7 @@ $string['showhiddenitems'] = 'Amosar os elementos agochados';
 $string['showhiddenitems_help'] = 'Cando os elementos de cualificación están totalmente agochados ou se os nomes dos elementos de cualificación agochados son visíbeis para os alumnos.
 
 * Amosar agochados - os nomes dos elementos de cualificación agochados amósanse, mais as cualificacións dos alumnos están agochadas
-* Agochar só ata - os elementos de cualificación con «agochar ata» a data estabelecida agóchanse por completo ata a data indicada, após ela amosase todo o elemento
+* Agochar só ata - os elementos de cualificación con «agochar ata» a data estabelecida agóchanse por completo ata a data indicada, despois dela amosase todo o elemento
 * Non amosar - os elementos de cualificación agochados estarán completamente agochados';
 $string['showhiddenuntilonly'] = 'Agochar só ata';
 $string['showingaggregatesonly'] = 'Amosando só os totais';
@@ -807,7 +808,7 @@ $string['showlocks_help'] = 'Se está activado, cando se activa a edición está
 $string['shownohidden'] = 'Non amosar';
 $string['shownooutcomes'] = 'Agochar os resultados';
 $string['shownumberofgrades'] = 'Amosar o número de cualificacións nas medias';
-$string['shownumberofgrades_help'] = 'Se está activado, o número de cualificacións empregadas no cálculo da media presentase entre parénteses após cada media.';
+$string['shownumberofgrades_help'] = 'Se está activado, o número de cualificacións empregadas no cálculo da media presentase entre parénteses despois de cada media.';
 $string['showonlyactiveenrol'] = 'Amosar soamente as matriculacións activas';
 $string['showonlyactiveenrol_help'] = 'Este axuste determina que estean visíbeis soamente os alumnos con matriculación activa no informe de cualificación. De estar activa, os alumnos con matriculación suspensa non se amosarán no libreo de cualificacións.';
 $string['showpercentage'] = 'Amosar porcentaxe';
@@ -890,7 +891,7 @@ $string['usermappingerrorusernotfound'] = 'Produciuse un erro de asignación do 
 $string['userpreferences'] = 'Preferencias do usuario';
 $string['useweighted'] = 'Empregar a ponderación';
 $string['verbosescales'] = 'Escalas detalladas';
-$string['verbosescales_help'] = 'Una escala detallada usa palabras en lugar de números. Estabeleza a «Si» cando se vaian importar tanto escalas numéricas como detalladas. Estabeleza a «Non» se só se van importar escalas numéricas.';
+$string['verbosescales_help'] = 'Unha escala descritiva usa palabras en vez de números. Escolla «Si» se se van importar tanto escalas numéricas como descritivas. Escolla «Non» se só se van importar escalas numéricas.';
 $string['viewas'] = 'Ver informe como';
 $string['viewbygroup'] = 'Grupo';
 $string['viewfeedback'] = 'Ver comentario';

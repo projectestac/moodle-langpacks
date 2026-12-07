@@ -30,4 +30,4 @@ $string['dimensioncommentfor'] = 'Comentario para {$a}';
 $string['dimensiondescription'] = 'Descripción';
 $string['dimensionnumber'] = 'Aspecto {$a}';
 $string['pluginname'] = 'Comentarios';
-$string['privacy:metadata'] = 'El plugin de comentarios de Calificación  sólo almacena los detalles del formulario de evaluación. Los datos personales reales de cómo se ha rellenado el formulario son almacenados por el propio módulo Taller y se adjuntan a las evaluaciones exportadas';
+$string['privacy:metadata'] = 'La extensión de calificación por comentarios solo almacena los detalles del formulario de evaluación. Los datos personales reales sobre cómo se ha rellenado el formulario los almacena el propio módulo Taller y se adjuntan a las evaluaciones exportadas.';

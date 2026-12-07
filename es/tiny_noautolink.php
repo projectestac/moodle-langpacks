@@ -32,4 +32,4 @@ $string['infoaddsuccess'] = 'Prevención de auto-enlaces añadida.';
 $string['infoemptyselection'] = 'Seleccione texto e inténtelo de nuevo.';
 $string['inforemovesuccess'] = 'Se ha eliminado la prevención de auto-enlaces.';
 $string['pluginname'] = 'Sin auto-enlaces';
-$string['privacy:metadata'] = 'El plugin tiny_noautolink no almancena ningún dato personal.';
+$string['privacy:metadata'] = 'La extensión tiny_noautolink no almacena ningún dato personal.';

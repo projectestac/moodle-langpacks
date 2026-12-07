@@ -149,7 +149,7 @@ $string['allowinternal'] = 'Leisti ir vidinius metodus';
 $string['allownone'] = 'Neleisti nieko';
 $string['allownot'] = 'Neleisti';
 $string['allowstealthmodules'] = 'Leisti slaptas veiklas';
-$string['allowstealthmodules_help'] = 'Jei įjungta, veiklos gali būti prieinamos, bet nerodomos matomose kurso puslapio sekcijose. Taip pat, nuorodos į slaptas veiklas turi būti nurodytos iš kitur, pavyzdžiui,  puslapio šaltinyje. Slaptos veiklos vis dar yra rodomos Įvertinimų knygelėje ir kitose ataskaitose.';
+$string['allowstealthmodules_help'] = 'Jei įjungta, veiklos gali būti prieinamos, bet nerodomos matomose kurso puslapio sekcijose. Taip pat, nuorodos į slaptas veiklas turi būti nurodytos iš kitur, pavyzdžiui,  puslapio ištekliuje. Slaptos veiklos vis dar yra rodomos Įvertinimų knygelėje ir kitose ataskaitose.';
 $string['allparticipants'] = 'Visi dalyviai';
 $string['allteachers'] = 'Visi dėstytojai';
 $string['alphanumerical'] = 'Gali būti sudaryta tik iš raidžių ir skaičių, brūkšnelio (-) arba taško (.)';
@@ -270,7 +270,7 @@ $string['changessaved'] = 'Pakeitimai įrašyti';
 $string['check'] = 'Tikrinti';
 $string['checkactual'] = 'Faktinis';
 $string['checkall'] = 'Tikrinti viską';
-$string['checkerror'] = 'Klaida gaunant tikrinimo rezultatą \'{$a}\'. Daugiau informacijos rasite naršyklės parametruose.';
+$string['checkerror'] = 'Klaida gaunant tikrinimo rezultatą „{$a}“. Daugiau informacijos rasite naršyklės parametruose.';
 $string['checkexpected'] = 'Laukiamas';
 $string['checkingbackup'] = 'Tikrinama atsarginė kopija';
 $string['checkingcourse'] = 'Tikrinami kursai';
@@ -281,7 +281,7 @@ $string['checklanguage'] = 'Tikrinti kalbą';
 $string['checkloading'] = 'Tikrinimo rezultato „{$a}“ gavimas';
 $string['checknone'] = 'Nieko netikrinti';
 $string['checks'] = 'Patikros';
-$string['checksok'] = 'Visi \'{$a}\' patikrinimai yra GERI';
+$string['checksok'] = 'Visi „{$a}“ patikrinimai yra GERI';
 $string['childcoursenotfound'] = 'Nerasti antriniai kursai';
 $string['childcourses'] = 'Antriniai kursai';
 $string['choose'] = 'Pasirinkite';
@@ -326,7 +326,7 @@ $string['confirm'] = 'Patvirtinti';
 $string['confirmaccount'] = 'Patvirtinti paskyrą';
 $string['confirmcheckfull'] = 'Ar esate visiškai tikri, kad norite patvirtinti {$a}?';
 $string['confirmcoursemove'] = 'Ar Jūs tikras, kad norite perkelti šį kursą ({$a->course}) į šią kategoriją ({$a->category})?';
-$string['confirmdeletesection'] = 'Ar esate visiškai tikras, kad norite visiškai panaikinti "{$a}" ir visas veiklas, esančias joje?';
+$string['confirmdeletesection'] = 'Ar esate visiškai tikras, kad norite visiškai panaikinti „{$a}“ ir visas veiklas, esančias joje?';
 $string['confirmed'] = 'Jūsų registracija patvirtinta';
 $string['confirmednot'] = 'Jūsų registracija dar nepatvirtinta. Prašome ieškoti patvirtinimo laiško el. pašto dėžutėje.';
 $string['considereddigitalminor'] = 'Esate per jaunas, kad galėtumėte sukurti paskyrą šioje svetainėje.';
@@ -340,7 +340,7 @@ $string['contentexport_viewfilename'] = 'Peržiūrėti failą {$a}';
 $string['context'] = 'Kontekstas';
 $string['contextlevel'] = 'Konteksto lygmuo';
 $string['contextname'] = 'Konteksto pavadinimas';
-$string['contextparent'] = 'Šakninis';
+$string['contextparent'] = 'Pirminis';
 $string['contexturl'] = 'Konteksto URL';
 $string['continue'] = 'Tęsti';
 $string['continuetocourse'] = 'Spustelėkite čia, kad įvestumėte kursus';
@@ -402,7 +402,7 @@ $string['coursedisplay_multi'] = 'Rodyti vieną dalį puslapyje';
 $string['coursedisplay_single'] = 'Rodyti visas dalis puslapyje';
 $string['courseduration'] = 'Kurso trukmė';
 $string['courseduration_desc'] = 'Kurso trukmė yra naudojama apskaičiuoti numatytą kurso pabaigos datą. Kurso pabaigos data yra naudojama nustatant ar kursas turėtų būti įtrauktas naudotojo kursų sąraše bei taip pat gali būti naudojama ataskaitose. Naudotojai po kurso pabaigos datos vis dar gali patekti į kursą.';
-$string['courseenddateenabled'] = 'Kurso pabaigos data įjungta pagal numatymą';
+$string['courseenddateenabled'] = 'Kurso pabaigos data įjungta pagal numatytuosius nustatymus';
 $string['courseenddateenabled_desc'] = 'Parinktis nustato, ar kursų pabaigos data pagal numatytuosius nustatymus bus įtraukta į naujus kursus ir nustatoma pagal datą, apskaičiuotą pagal kurso trukmę.';
 $string['courseextendednamedisplay'] = '{$a->shortname} {$a->fullname}';
 $string['coursefiles'] = 'Senstelėję kursų failai';
@@ -453,7 +453,7 @@ $string['courserequestdetails'] = 'Informacija apie kursą';
 $string['courserequestfailed'] = 'Dėl tam tikrų priežasčių jūsų kurso sukūrimo prašymo nepavyko išsaugoti';
 $string['courserequestintro'] = 'Naudokite šią formą norėdami užklausti jums sukurti kursus.<br />Pabandykite užpildyti kiek galite daugiau informacijos, kad<br />administratoriams būtų aišku, dėl kokių priežasčių jums reikalingi šie kursai.';
 $string['courserequestreason'] = 'Priežastys, kodėl reikalingas šis kursas';
-$string['courserequestroleerror'] = 'Kūrėjo vaidmuo naujų kursų konfigūracijoje negalioja. Žr. <a href=„{$a}“>naudotojų politika</a>.';
+$string['courserequestroleerror'] = 'Kūrėjo vaidmuo naujų kursų konfigūracijoje negalioja. Žr. <a href="{$a}">naudotojų politiką</a>.';
 $string['courserequestsuccess'] = 'Naujo kurso sukūrimo prašymas pateiktas.';
 $string['courserequestsupport'] = 'Papildoma informacija, padedanti administratoriui įvertinti šį prašymą';
 $string['courserequestwarning'] = 'Naudotojas, prašantis šio kurso bus automatiškai įregistruotas ir jam bus priskirtas {$a} vaidmuo.';
@@ -536,7 +536,7 @@ $string['databaseupgradeblocks'] = 'Dabartinė blokų versija yra {$a}';
 $string['databaseupgradegroups'] = 'Dabartinė grupių versija yra {$a}';
 $string['databaseupgradelocal'] = 'Vietinės duomenų bazės tinkinimo versija yra {$a}';
 $string['databaseupgrades'] = 'Duomenų bazės atnaujinimas';
-$string['dataformats'] = 'Datos formatai';
+$string['dataformats'] = 'Duomenų formatai';
 $string['date'] = 'Data';
 $string['datechanged'] = 'Data pakeista';
 $string['datemostrecentfirst'] = 'Data: visų pirma pateikiami naujausi';
@@ -572,7 +572,7 @@ $string['deletecategorycheck2'] = 'Jei panaikinsite šią kategoriją, turėsite
 $string['deletecategoryempty'] = 'Ši kategorija yra tuščia.';
 $string['deletecheck'] = 'Naikinti {$a}?';
 $string['deletecheckfiles'] = 'Ar tikrai norite naikinti šiuos failus?';
-$string['deletecheckfull'] = 'Ar esate įsitikinę, kad norite visiškai pašalinti naudotoją {$a}, įskaitant registraciją, veiklas ir kitus naudotojo duomenis?';
+$string['deletecheckfull'] = 'Ar tikrai norite pašalinti naudotoją {$a} kartu su jo duomenimis: profilio informacija, registracijomis, naryste grupėse ir junginiuose bei dalimi veiklos duomenų?';
 $string['deletechecktype'] = 'Ar tikrai norite naikinti šį {$a->type}?';
 $string['deletechecktypename'] = 'Ar tikrai norite naikinti {$a->type} "{$a->name}"?';
 $string['deletecheckwarning'] = 'Jūs ruošiatės panaikinti šiuos failus';
@@ -596,7 +596,7 @@ $string['deprecatedeventname'] = '{$a} (nebenaudojamas)';
 $string['desc'] = 'Mažėjimo tvarka';
 $string['description'] = 'Aprašas';
 $string['deselectall'] = 'Naikinti visų žymėjimą';
-$string['deselectnos'] = 'Panaikinkite visų "Ne" pasirinkimą';
+$string['deselectnos'] = 'Panaikinkite visų „Ne“ pasirinkimą';
 $string['detailedless'] = 'Mažiau informacijos';
 $string['detailedmore'] = 'Daugiau informacijos';
 $string['details'] = 'Išsami informacija';
@@ -613,7 +613,7 @@ $string['displayonpage'] = 'Rodyti puslapyje';
 $string['dndcourse'] = 'Galite vilkti ir palikti šį kursą, kad pakeisti rikiavimą arba perkelti į kitą kategoriją.';
 $string['dndenabled_inbox'] = 'Norėdami įkelti failus, Jūs galite nutempti juos čia.';
 $string['dndnotsupported'] = 'Drag and drop įkėlimas yra nepalaikomas';
-$string['dndnotsupported_help'] = 'Jūsų naršyklė nepalaiko "drag and drop (vilkti ir palikti)" įkėlimo. Ši funkcija pasiekiama visose naujausiose „Chrome“, „Firefox“ ir „Safari“ versijose, taip pat „Internet Explorer“ 10 ir naujesnėse versijose.';
+$string['dndnotsupported_help'] = 'Jūsų naršyklė nepalaiko įkėlimo vilkimu. Ši funkcija pasiekiama visose naujausiose „Chrome“, „Firefox“ ir „Safari“ versijose, taip pat „Internet Explorer“ 10 ir naujesnėse versijose.';
 $string['dndnotsupported_insentence'] = '"drag and drop (vilkti ir palikti)" nepalaikomas';
 $string['dnduploadwithoutcontent'] = 'Šiame įkėlime nėra turinio';
 $string['dndworkingfile'] = 'Nutempkite failus į paskaitos sekcijas, norėdami juos įkelti';
@@ -677,12 +677,12 @@ $string['editsummary'] = 'Redaguoti suvestinę';
 $string['editthisactivity'] = 'Redaguoti šią veiklą';
 $string['editthiscategory'] = 'Redaguoti šią kategoriją';
 $string['edittitle'] = 'Keisti antraštę';
-$string['edittitleinstructions'] = '"Escape" klavišas - atšaukti, "Enter" - kada baigsit';
+$string['edittitleinstructions'] = '„Escape“ klavišas - atšaukti, „Enter“ - kada baigsit';
 $string['edituser'] = 'Redaguoti naudotojų paskyras';
 $string['edulevel'] = 'Visi įvykiai';
 $string['edulevel_help'] = '* Mokymas - dėstytojo atliekami veiksmai, pvz.: atnaujinti išteklių
 * Dalyvavimas - besimokančiojo atliekami veiksmai, pavyzdžiui, skelbimas forume
-* Kiti -  kitų vaidmenų naudototojų nei mokytojas ar studentas atliekami veiksmai';
+* Kiti -  kitų vaidmenų naudototojų nei dėstytojas ar besimokantysis atliekami veiksmai';
 $string['edulevelother'] = 'Kita';
 $string['edulevelparticipating'] = 'Dalyvavimas';
 $string['edulevelteacher'] = 'Mokymas';
@@ -755,15 +755,14 @@ Daugumoje pašto programų tai turi būti rodoma kaip mėlynas saitas, kurį spu
 Jei reikia pagalbos, kreipkitės į svetainės administratorių {$a->admin}.';
 $string['emailpasswordchangeinfodisabled'] = 'Sveiki, {$a->firstname},
 
-kažkas (tikriausiai Jūs) paprašė naujo Jūsų paskyros, esančios \'{$a->sitename}\', slaptažodžio.
+Gautas prašymas (tikėtina, kad jį pateikėte jūs) sukurti naują jūsų paskyros svetainėje „{$a->sitename}“ slaptažodį.
 
-Deja, Jūsų paskyra šioje svetainėje išjungta ir jos negalima nustatyti iš naujo.
-Kreipkitės į svetainės administratorių {$a->admin}.';
+Deja, jūsų paskyra šioje svetainėje išjungta, todėl slaptažodžio iš naujo nustatyti negalima. Kreipkitės į svetainės administratorių {$a->admin}.';
 $string['emailpasswordchangeinfofail'] = 'Sveiki, {$a->firstname},
 
-kažkas (tikriausiai Jūs) paprašė naujo Jūsų paskyros, esančios \'{$a->sitename}\', slaptažodžio.
+Gautas prašymas (tikėtina, kad jį pateikėte jūs) sukurti naują jūsų paskyros svetainėje „{$a->sitename}“ slaptažodį.
 
-Deja, šioje svetainėje negalima iš naujo nustatyti slaptažodžių. Kreipkitės į svetainės administratorių {$a->admin}.';
+Deja, šioje svetainėje slaptažodžių iš naujo nustatyti negalima. Kreipkitės į svetainės administratorių {$a->admin}.';
 $string['emailpasswordchangeinfosubject'] = '{$a}: slaptažodžio keitimo informacija';
 $string['emailpasswordconfirmation'] = 'Sveiki, {$a->firstname}, kažkas (tikriausiai jūs) paprašė naujo jūsų paskyros {$a->sitename} slaptažodžio. Norėdami tai patvirtinti ir el. paštu gauti naują slaptažodį, eikite šiuo žiniatinklio adresu: {$a->link} Daugumoje pašto programų tai turi būti rodoma kaip mėlynas saitas, kurį galite spustelėti. Jei nepavyksta, įklijuokite šį adresą į jūsų naršyklės lango viršuje esančią adreso eilutę. Jei reikia pagalbos, kreipkitės į svetainės administratorių {$a->admin}.';
 $string['emailpasswordconfirmationsubject'] = '{$a}: slaptažodžio keitimo patvirtinimas';
@@ -778,16 +777,18 @@ $string['emailpasswordconfirmsent'] = 'Turėjo būti išsiųstas el. laiškas j�
 $string['emailpasswordsent'] = 'Dėkojame, kad patvirtinote slaptažodžio keitimą. El. laiškas su nauju slaptažodžiu jums buvo išsiųstas adresu <br /><b>{$a->email}</b>.<br /> Naujasis slaptažodis sugeneruotas automatiškai. Galite <a href="{$a->link}">pakeisti savo slaptažodį</a> į lengviau įsimenamą.';
 $string['emailresetconfirmation'] = 'Sveiki, {$a->firstname},
 
-{$a->sitename} Jūsų paskyrai \'{$a->username}\' buvo paprašyta atnaujinti slaptažodį.
+Gautas prašymas iš naujo nustatyti jūsų paskyros „{$a->username}“ svetainėje „{$a->sitename}“ slaptažodį.
 
-Norėdami patvirtinti šį prašymą, ir iš naujo nustatyti savo paskyros slaptažodį, eikite šiuo adresu:
-<a href="{$a->link}">{$a->link}</a>
+Norėdami patvirtinti šį prašymą ir nustatyti naują paskyros slaptažodį, spustelėkite toliau pateiktą nuorodą:
 
-(Ši nuoroda galioja {$a->resetminutes} minutes (-ių) nuo to laiko, kai pirmą kartą buvo prašoma atnaujinti)
+<a href="{$a->link}">Nustatyti slaptažodį iš naujo</a>
 
-Jei neprašėte slaptažodžio atnaujinimo, Jums nereikia imtis jokių veiksmų.
 
-Jei Jums reikia pagalbos, kreipkitės į svetainės administratorių,
+(Ši nuoroda galioja {$a->resetminutes} min. nuo pirmojo prašymo pateikimo.)
+
+Jei šio prašymo nepateikėte, nieko daryti nereikia.
+
+Jei reikia pagalbos, kreipkitės į svetainės administratorių.
 {$a->admin}';
 $string['emailresetconfirmationsubject'] = '{$a}: Naujo slaptažodžio prašymas';
 $string['emailresetconfirmsent'] = 'El. laiškas buvo išsiųstas adresu <b>{$a}</b>.
@@ -813,7 +814,7 @@ $string['emptysectionids'] = 'Tuščias skyriaus ID';
 $string['enable'] = 'Įjungti';
 $string['encryptedcode'] = 'Užšifruotas kodas';
 $string['enddate'] = 'Kurso pabaigos data';
-$string['enddate_help'] = 'Kurso pabaigos data neriboja besimokančiųjų prieigos prie kurso. Ji lemia, ar kursas yra įtrauktas į "Mano kursai" sąrašą kaip praėjęs.';
+$string['enddate_help'] = 'Kurso pabaigos data neriboja besimokančiųjų prieigos prie kurso. Ji lemia, ar kursas yra įtrauktas į „Mano kursai“ sąrašą kaip praėjęs.';
 $string['enddatewithtaskenabled'] = 'Kurso pabaigos data';
 $string['enddatewithtaskenabled_help'] = 'Data, kai kursas tampa paslėptas nuo besimokančiųjų ir jie nebegali jo pasiekti.';
 $string['english'] = 'Anglų kalba';
@@ -824,8 +825,8 @@ $string['enteremailaddress'] = 'Įveskite savo el. pašto adresą, kad būtų ga
 $string['enterusername'] = 'Įveskite savo naudotojo vardą';
 $string['entries'] = 'Įrašai';
 $string['error'] = 'Klaida';
-$string['errorcreatingactivity'] = 'Nepavyko sukurti veiklos "{$a}"';
-$string['errorfiletoobig'] = 'Failas yra didesnis nei nustatytas {$a} baitų limitas';
+$string['errorcreatingactivity'] = 'Nepavyko sukurti veiklos „{$a}“';
+$string['errorfiletoobig'] = 'Failas viršija nustatytą dydžio limitą ({$a} B)';
 $string['errornouploadrepo'] = 'Šioje svetainėje neįgalinta įkėlimo saugykla';
 $string['errorwhenconfirming'] = 'Jūsų dar nepatvirtino, nes įvyko klaida. Jei čia patekote el. laiške spustelėję saitą, įsitikinkite, kad eilutė jūsų el. laiške nebuvo pertraukta ar sulaužyta. Jums gali tekti iškirpti ir įklijuoti norint atkurti tinkamą saitą.';
 $string['eventcommentcreated'] = 'Komentaras sukurtas';
@@ -867,7 +868,7 @@ $string['eventemailfailed'] = 'El. laiško nepavyko išsiųsti';
 $string['eventmycoursesviewed'] = 'Mano peržiūrėti kursai';
 $string['eventname'] = 'Įvykio pavadinimas';
 $string['eventrecentactivityviewed'] = 'Naujausia veikla peržiūrėta';
-$string['eventsearchindexed'] = 'Paieškos duomenys pažymėti';
+$string['eventsearchindexed'] = 'Paieškos duomenys indeksuoti';
 $string['eventsearchresultsviewed'] = 'Paieškos rezultatai peržiūrėti';
 $string['eventsectionviewed'] = 'Dalis peržiūrėta';
 $string['eventunknownlogged'] = 'Nežinomas įvykis';
@@ -884,7 +885,7 @@ $string['eventuserinfofielddeleted'] = 'Naudotojo profilio laukas pašalintas';
 $string['eventuserinfofieldupdated'] = 'Naudotojo profilio laukas atnaujintas';
 $string['eventuserlistviewed'] = 'Naudotojų sąrašas peržiūrėtas';
 $string['eventuserloggedout'] = 'Naudotojas atsijungęs';
-$string['eventuserpasswordpolicyfailed'] = 'Naudotojo slaptažodis neatitiko reikalavimų slaptažodžiui.';
+$string['eventuserpasswordpolicyfailed'] = 'Naudotojo slaptažodis neatitiko slaptažodžių politikos';
 $string['eventuserpasswordupdated'] = 'Naudotojo slaptažodis atnaujintas';
 $string['eventuserprofileviewed'] = 'Naudotojo profilis peržiūrėtas';
 $string['eventuserupdated'] = 'Naudotojas atnaujintas';
@@ -910,11 +911,11 @@ $string['failedtaskbody'] = '<p>Sveiki, {$a->firstname},</p>
 <p>Užduotis <b>{$a->taskname}</b> keletą kartų nepavyko ir į ją reikėtų atkreipti dėmesį.</p>
 <p><a href="{$a->link}">Žiūrėti užduotį</a></p>';
 $string['failedtaskcontexturlname'] = 'Būsenos ataskaita';
-$string['failedtasksubject'] = 'Užduotis nepavyko: {$a}';
+$string['failedtasksubject'] = 'Nepavyko vykdyti užduoties: {$a}';
 $string['favourites'] = 'Pažymėti žvaigždute';
 $string['feedback'] = 'Atsiliepimas';
 $string['file'] = 'Failas';
-$string['fileexists'] = 'Failas, kurio pavadinimas "{$a}", jau sukurtas';
+$string['fileexists'] = 'Failas, kurio pavadinimas „{$a}“, jau sukurtas';
 $string['filemissing'] = '{$a} nėra';
 $string['filereaderror'] = 'Nepavyko nuskaityti failo „{$a}“. Patikrinkite, ar tai tikrai failas, o ne aplankas.';
 $string['files'] = 'Failai';
@@ -946,13 +947,13 @@ $string['force'] = 'Vykdyti priverstinai';
 $string['forcelanguage'] = 'Reikalauti naudoti kalbą';
 $string['forceno'] = 'Nevykdyti priverstinai';
 $string['forcepasswordchange'] = 'Reikalauti keisti slaptažodį';
-$string['forcepasswordchange_help'] = 'Jei šis žymės langelis pažymėtas, naudotoją paragins pakeisti slaptažodį jam prisijungus kitą kartą';
+$string['forcepasswordchange_help'] = 'Jei pažymėta, kitą kartą prisijungus naudotojo bus paprašyta pakeisti slaptažodį.';
 $string['forcepasswordchangecheckfull'] = 'Ar esate visiškai tikri, kad norite reikalauti pakeisti slaptažodį į {$a}?';
 $string['forcepasswordchangenot'] = 'Nepavyko reikalauti pakeisti slaptažodį į {$a}';
 $string['forcepasswordchangenotice'] = 'Norėdami tęsti, turite pakeisti slaptažodį.';
-$string['forcepasswordresetfailurenotice'] = 'Dabartinis slaptažodis nebeatitinka nustatytų reikalavimų slaptažodžiui. Pagalbos galite kreiptis į „Moodle“ administratorių.
+$string['forcepasswordresetfailurenotice'] = 'Dabartinis slaptažodis nebeatitinka nustatytos slaptažodžių politikos. Pagalbos galite kreiptis į „Moodle“ administratorių.
     {$a}';
-$string['forcepasswordresetnotice'] = 'Jūsų dabartinis slaptažodis nebeatitinka nustatytų reikalavimų slaptažodžiui turite iš naujo nustatyti slaptažodį, norėdami prisijungti.
+$string['forcepasswordresetnotice'] = 'Jūsų dabartinis slaptažodis nebeatitinka slaptažodžių politikos. Norėdami prisijungti, turite iš naujo nustatyti slaptažodį.
     {$a}';
 $string['forcetheme'] = 'Priverstinai naudoti temą';
 $string['forgotaccount'] = 'Pamiršote slaptažodį?';
@@ -1006,7 +1007,7 @@ $string['gpl'] = 'Autoriaus teisės (C) nuo 1999 m. priklauso Martin Dougiamas (
 
 Ši programa platinama tikintis, kad ji bus naudinga, bet BE JOKIŲ GARANTIJŲ, netgi be numanomos garantijos DĖL TINKAMUMO PARDUOTI ar TINKAMUMO KONKREČIAM TIKSLUI.
 
-Išsamią informaciją rasite "Moodle" licencijos informacijos puslapyje: https://moodledev.io/general/license';
+Išsamią informaciją rasite „Moodle“ licencijos informacijos puslapyje: https://moodledev.io/general/license';
 $string['gpl3'] = 'Autorių teisės (C) nuo 1999 m. Martin Dougiamas (https://moodle.com)
 
 Ši programa yra nemokama programinė įranga: galite ją platinti ir (arba) modifikuoti pagal GNU bendrosios viešosios licencijos sąlygas, paskelbtas Free Software Foundation, 3 licencijos versiją arba (jūsų pasirinkimu) bet kurią vėlesnę versiją.
@@ -1099,9 +1100,9 @@ $string['idnumbergroup_help'] = 'Grupės ID numeris yra naudojamas tik tuomet, k
 $string['idnumbergrouping'] = 'Grupavimo ID numeris';
 $string['idnumbergrouping_help'] = 'Grupavimo  ID numeris yra naudojamas tik tuomet, kai grupavimas lyginamas su išorinėmis sistemomis ir jis nėra matomas šioje svetainėje. Jei grupavimas turi oficialų kodinį pavadinimą, jis gali būti įvestas čia. Priešingu atveju palikite šį lauką tuščią.';
 $string['idnumbermod'] = 'ID numeris';
-$string['idnumbermod_help'] = 'Nustačius ID numerį, galima identifikuoti veiklą arba išteklių tokiais tikslais kaip įverčių skaičiavimas arba pasirinktinėms ataskaitoms. Priešingu atveju laukas gali būti paliktas tuščias.
+$string['idnumbermod_help'] = 'Nustačius ID numerį, galima identifikuoti veiklą arba išteklių tokiais tikslais kaip įvertinimų skaičiavimas arba pasirinktinėms ataskaitoms. Priešingu atveju laukas gali būti paliktas tuščias.
 
-Vertinamų veiklų ID numerį taip pat galima nustatyti įverčių knygelėje, tačiau jį redaguoti galima tik veiklos nustatymų puslapyje.';
+Vertinamų veiklų ID numerį taip pat galima nustatyti įvertinimų knygelėje, tačiau jį redaguoti galima tik veiklos nustatymų puslapyje.';
 $string['idnumbertaken'] = 'Šis ID numeris jau naudojamas';
 $string['imagealt'] = 'Paveikslėlio aprašas';
 $string['import'] = 'Importuoti';
@@ -1127,10 +1128,10 @@ $string['includesubcategories'] = 'Įtraukti subkategorijas';
 $string['includeuserfiles'] = 'Įtraukti naudotojo failus';
 $string['increasesections'] = 'Padidinti sekcijų skaičių';
 $string['indicator:accessesafterend'] = 'Kursas pasiekiamas po pabaigos datos';
-$string['indicator:accessesafterend_help'] = 'Šis rodiklis parodo, ar besimokantysis įstojo į kursą po kurso pabaigos datos.';
+$string['indicator:accessesafterend_help'] = 'Šis rodiklis parodo, ar besimokantysis pasiekė kursą po kurso pabaigos datos.';
 $string['indicator:accessesbeforestart'] = 'Kursas pasiekiamas prieš pradžios datą';
-$string['indicator:accessesbeforestart_help'] = 'Šis rodiklis parodo, ar besimokantysis įstojo į kursą prieš kurso pradžios datą.';
-$string['indicator:activitiesdue'] = 'Veiklos įvykdyti';
+$string['indicator:accessesbeforestart_help'] = 'Šis rodiklis parodo, ar besimokantysis pasiekė kursą prieš kurso pradžios datą.';
+$string['indicator:activitiesdue'] = 'Veiklų terminai';
 $string['indicator:activitiesdue_help'] = 'Naudotojas turi įvykdyti veiklas.';
 $string['indicator:anycourseaccess'] = 'Bet kokia prieiga prie kurso';
 $string['indicator:anycourseaccess_help'] = 'Šis indikatorius rodo prieigą prie bet kurio kurso, kuriame naudotojas užsiregistravo.';
@@ -1149,7 +1150,7 @@ $string['indicator:nostudent_help'] = 'Šis indikatorius parodo besimokančiųj�
 $string['indicator:noteacher'] = 'Dėstytojų prieinamumas';
 $string['indicator:noteacher_help'] = 'Šis indikatorius parodo dėstytojų prieinamumą kurse.';
 $string['indicator:potentialcognitive'] = 'Kurso potencialus pažinimo gylis';
-$string['indicator:potentialcognitive_help'] = 'Šis rodiklis pagrįstas potencialiu pažinimo gyliu, kurį galėtų pasiekti studentas, dalyvaujantis kurso veikloje.';
+$string['indicator:potentialcognitive_help'] = 'Šis rodiklis pagrįstas potencialiu pažinimo gyliu, kurį galėtų pasiekti besimokantysis, dalyvaujantis kurso veikloje.';
 $string['indicator:potentialcognitivedef'] = 'Kurso potencialus pažinimo gylis';
 $string['indicator:potentialcognitivedef_help'] = 'Kurso „gilaus“ pažinimo įsitraukimo laipsnis, pvz. darbo pateikimas atsiliepimui gauti, galimybė peržiūrėti kitų darbus ir galimybė peržiūrėti bei pateikti darbus iš naujo.';
 $string['indicator:potentialcognitivedef_link'] = 'Learning_analytics_indicators#Cognitive_depth';
@@ -1165,6 +1166,7 @@ $string['indicator:userforumstracking_help'] = 'Šis rodiklis parodo, ar besimok
 $string['info'] = 'Informacija';
 $string['inprogress'] = 'Vykdoma';
 $string['insertcontentbefore'] = 'Įtraukti turinį prieš „{$a->activityname}“';
+$string['insertcontentsection'] = 'Įtraukti turinį į dalį „{$a->sectionname}“';
 $string['insertresourceoractivitybefore'] = 'Įterpti veiklą arba išteklių prieš „{$a->activityname}“';
 $string['institution'] = 'Institucija';
 $string['instudentview'] = 'besimokančiojo rodinyje';
@@ -1224,7 +1226,7 @@ $string['loggedinasguest'] = 'Šiuo metu naudojatės svečio prieiga';
 $string['loggedinnot'] = 'Esate neprisijungę.';
 $string['login'] = 'Prisijungti';
 $string['login_failure_logs'] = 'Nepavykusių prisijungimų žurnalai';
-$string['loginactivity'] = 'Naudotojo veikla';
+$string['loginactivity'] = 'Prisijungimo veikla';
 $string['loginagain'] = 'Prisijungti dar kartą';
 $string['loginalready'] = 'Jau esate prisijungę';
 $string['loginas'] = 'Prisijungti kaip';
@@ -1259,7 +1261,7 @@ $string['managecombined'] = 'Tvarkykite kursų kategorijas ir kursus';
 $string['managecontentbanktypes'] = 'Tvarkyti turinio tipus';
 $string['managecourses'] = 'Valdyti kursus';
 $string['managedatabase'] = 'Duomenų bazė';
-$string['managedataformats'] = 'Valdyti duomenų formatus';
+$string['managedataformats'] = 'Tvarkyti duomenų formatus';
 $string['manageeditorfiles'] = 'Valdyti rengyklės naudojamus failus';
 $string['managefilters'] = 'Filtrai';
 $string['managemodules'] = 'Moduliai';
@@ -1272,7 +1274,7 @@ $string['matchingsearchandrole'] = '{$a->search} ir {$a->role} gretinimas';
 $string['matchofthefollowing'] = 'iš šių:';
 $string['maxareabytesreached'] = 'Failas (arba bendras kelių failų dydis) yra didesnis nei šioje srityje likusi erdvė.';
 $string['maxfilesize'] = 'Maksimalus naujų failų dydis: {$a}';
-$string['maxfilesreached'] = 'Jums leidžiama prikabinti maksimaliai {$a} failų (-ą) prie šio elemento';
+$string['maxfilesreached'] = 'Prie šio elemento galima pridėti ne daugiau failų nei {$a}';
 $string['maximumchars'] = 'Maksimalus simbolių skaičius: {$a}';
 $string['maximumgrade'] = 'Didžiausias įvertinimas';
 $string['maximumgradex'] = 'Didžiausias įvertinimas: {$a}';
@@ -1319,7 +1321,7 @@ $string['messageprovider:messagecontactrequests'] = 'Žinutės kontakto užklaus
 $string['messageprovider:newlogin'] = 'Nauji prisijungimo pranešimai';
 $string['messageprovider:notices'] = 'Pranešimai apie nedideles problemas';
 $string['messageprovider:notices_help'] = 'Pranešimai, kuriuos gali norėti pamatyti administratorius.';
-$string['messageprovider:reportbuilderschedule'] = 'Tinkinti ataskaitų kūrimo priemonės tvarkaraščiai';
+$string['messageprovider:reportbuilderschedule'] = 'Pasirinktinių ataskaitų tvarkaraščiai';
 $string['messageselect'] = 'Pasirinkti šį naudotoją kaip žinutės gavėją';
 $string['messageselectadd'] = 'Siųsti žinutę';
 $string['middlename'] = 'Antrasis vardas';
@@ -1361,14 +1363,14 @@ $string['modulesetup'] = 'Nustatomos modulių lentelės';
 $string['modulesuccess'] = '{$a} lentelės buvo sėkmingai nustatytos';
 $string['modulesused'] = 'Naudojami moduliai';
 $string['modvisible'] = 'Pasiekiamumas';
-$string['modvisible_help'] = '* Rodyti kurso puslapyje: prieinama besimokantiesiems (atsižvelgiant į prieigos apribojimus, kurie gali būti nustatyti).
-* Slėpti kurso puslapyje: neprieinama besimokantiesiems.';
+$string['modvisible_help'] = '* Rodyti kurso puslapyje: pasiekiama besimokantiesiems (atsižvelgiant į prieigos apribojimus, kurie gali būti nustatyti).
+* Slėpti kurso puslapyje: nepasiekiama besimokantiesiems.';
 $string['modvisiblehiddensection'] = 'Pasiekiamumas';
-$string['modvisiblehiddensection_help'] = '* Slėpti kurso puslapyje: neprieinama besimokantiesiems.
+$string['modvisiblehiddensection_help'] = '* Slėpti kurso puslapyje: nepasiekiama besimokantiesiems.
 * Padaryti prieinamą, bet nerodyti kurso puslapyje: pasiekiama besimokantiesiems, jei pateikiate nuorodą. Veikla vis tiek bus rodoma įvertinimų knygelėje ir kitose ataskaitose.';
 $string['modvisiblewithstealth'] = 'Pasiekiamumas';
-$string['modvisiblewithstealth_help'] = '* Rodyti kurso puslapyje: prieinama besimokantiesiems (atsižvelgiant į prieigos apribojimus, kurie gali būti nustatyti).
-* Slėpti kurso puslapyje: neprieinama besimokantiesiems.
+$string['modvisiblewithstealth_help'] = '* Rodyti kurso puslapyje: pasiekiama besimokantiesiems (atsižvelgiant į prieigos apribojimus, kurie gali būti nustatyti).
+* Slėpti kurso puslapyje: nepasiekiama besimokantiesiems.
 * Padaryti prieinamą, bet nerodyti kurso puslapyje: pasiekiama besimokantiesiems, jei pateikiate nuorodą. Veikla vis tiek bus rodoma įvertinimų knygelėje ir kitose ataskaitose.';
 $string['month'] = 'Mėnuo';
 $string['months'] = 'Mėnesiai';
@@ -1445,6 +1447,7 @@ $string['moveselectedcategoriesto'] = 'Perkelti pasirinktas kategorijas į';
 $string['moveselectedcoursesto'] = 'Pasirinktus kursus perkelti į...';
 $string['movetoanotherfolder'] = 'Perkelti į kitą aplanką';
 $string['moveup'] = 'Perkelti aukštyn';
+$string['multipleitemsfound'] = 'Rasta elementų: {$a}.';
 $string['mustchangepassword'] = 'Naujas slaptažodis turi skirtis nuo dabartinio';
 $string['mustconfirm'] = 'Turite patvirtinti savo paskyrą';
 $string['mycourses'] = 'Mano kursai';
@@ -1454,7 +1457,7 @@ $string['myhome'] = 'Mano pagrindinis';
 $string['mymoodledashboard'] = 'Mano „Moodle“ ataskaitų sritis';
 $string['myprofile'] = 'Mano profilis';
 $string['name'] = 'Pavadinimas';
-$string['namedfiletoolarge'] = 'Failas \'{$a->filename}\' yra per didelis ir negali būti įkeltas';
+$string['namedfiletoolarge'] = 'Failas „{$a->filename}“ yra per didelis ir negali būti įkeltas';
 $string['nameforlink'] = 'Kaip Jūs norite pavadinti šį puslapį?';
 $string['nameforpage'] = 'Pavadinimas';
 $string['navigation'] = 'Naršymas';
@@ -1468,17 +1471,17 @@ $string['newaccount'] = 'Nauja paskyra';
 $string['newactivityname'] = 'Naujas veiklos vardas {$a}';
 $string['newcourse'] = 'Naujas kursas';
 $string['newloginnotificationbodyfull'] = '<p>Sveiki, {$a->userfullname},</p>
-<p>Prie jūsų „{$a->sitename}“ paskyros ką tik buvo prisijungta iš naujo įrenginio.</p>
+<p>Prie jūsų paskyros svetainėje „{$a->sitename}“ ką tik prisijungta iš naujo įrenginio.</p>
 <ul>
 <li>Jūsų paskyra: {$a->username} {$a->useremail}</li>
 <li>{$a->logintime}</li>
 <li>Įrenginys: {$a->logindevice}</li>
 <li>IP: {$a->loginip}</li>
 </ul>
-<p>Jei tai buvote jūs, jums nereikia nieko daryti.</p>
-<p>Jei neatpažįstate šios veiklos, <a href="{$a->changepasswordlink}">pakeiskite slaptažodį</a>.</p>';
-$string['newloginnotificationbodysmall'] = 'Prie jūsų {$a} paskyros ką tik prisijungta iš naujo įrenginio.';
-$string['newloginnotificationtitle'] = 'Naujas prisijungimas prie jūsų {$a} paskyros';
+<p>Jei prisijungėte jūs, nieko daryti nereikia.</p>
+<p>Jei šio prisijungimo neatpažįstate, <a href="{$a->changepasswordlink}">pakeiskite slaptažodį</a>.</p>';
+$string['newloginnotificationbodysmall'] = 'Prie jūsų paskyros svetainėje „{$a}“ ką tik prisijungta iš naujo įrenginio.';
+$string['newloginnotificationtitle'] = 'Naujas prisijungimas prie jūsų paskyros svetainėje „{$a}“';
 $string['newpassword'] = 'Naujas slaptažodis';
 $string['newpassword_help'] = 'Įveskite naują slaptažodį arba palikite tuščią, kad naudotumėte dabartinį slaptažodį.';
 $string['newpasswordfromlost'] = '<strong>PRANEŠIMAS:</strong> jūsų <strong>dabartinis slaptažodis</strong> turėjo būti jums išsiųstas <strong>antruoju</strong> iš dviejų el. laiškų, išsiųstų vykdant prarasto slaptažodžio atkūrimo procesą. Įsitikinkite, kad jau gavote savo pakaitinį slaptažodį prieš toliau atlikdami veiksmus šiame ekrane.';
@@ -1572,7 +1575,7 @@ $string['noreplybouncesubject'] = '{$a} – atmestas el. laiškas.';
 $string['noreplyname'] = 'Neatsakykite į šį el. laišką';
 $string['noresetrecord'] = 'Nėra įrašo apie šią užklausą dėl atkūrimo. Pateikite naują slaptažodžio nustatymo iš naujo užklausą.';
 $string['noresults'] = 'Nėra rezultatų';
-$string['noresultsfor'] = '"{$a}" rezultatų nerasta';
+$string['noresultsfor'] = '„{$a}“ rezultatų nerasta';
 $string['normal'] = 'Įprasta';
 $string['normalfilter'] = 'Įprasta ieška';
 $string['nosite'] = 'Nepavyko rasti kursų svetainės lygiu';
@@ -1594,7 +1597,7 @@ $string['notice'] = 'Įspėjimas';
 $string['noticenewerbackup'] = 'Šis atsarginės kopijos failas buvo sukurtas naudojant „Moodle“ {$a->backuprelease} ({$a->backupversion}), o tai naujesnė versija, nei jūsų šiuo metu įdiegto „Moodle“ {$a->serverrelease} ({$a->serverversion}). Dėl to gali būti nenuoseklumų, nes negalima garantuoti atsarginės kopijos failų atvirkštinio suderinamumo.';
 $string['notifications'] = 'Pranešimai';
 $string['notifyloginfailuresmessage'] = '{$a->time}, IP: {$a->ip}, naudotojas: {$a->info}, naudotojo pilnas vardas: {$a->name}';
-$string['notifyloginfailuresmessageend'] = 'Šiuos žurnalus galite peržiūrėti {$a}/course/report/log/index.php?id=1&amp;chooselog=1&amp;modid=site_errors.';
+$string['notifyloginfailuresmessageend'] = 'Šiuos žurnalus galite peržiūrėti adresu {$a}';
 $string['notifyloginfailuresmessagestart'] = 'Čia pateikiamas nepavykusių bandymų prisijungti {$a} skaičius nuo paskutinio pranešimo jums';
 $string['notifyloginfailuressubject'] = '{$a} :: pranešimas apie nepavykusius bandymus prisijungti';
 $string['notincluded'] = 'Neįtraukta';
@@ -1637,7 +1640,7 @@ $string['optional'] = 'pasirinktinai';
 $string['options'] = 'Parinktys';
 $string['order'] = 'Eilės tvarka';
 $string['originalpath'] = 'Originalusis adresas';
-$string['orphanedactivitiesinsectionno'] = 'Liekamoji veikla (section {$a})';
+$string['orphanedactivitiesinsectionno'] = 'Liekamoji veikla (dalis {$a})';
 $string['other'] = 'Kita';
 $string['outline'] = 'Struktūra';
 $string['outlinereport'] = 'Struktūros ataskaita';
@@ -1665,7 +1668,7 @@ $string['passwordforgotten'] = 'Pamirštas slaptažodis';
 $string['passwordforgotteninstructions'] = 'Pirma jūsų informaciją reikia rasti naudotojų duomenų bazėje. Į atitinkamą lauką įveskite <strong>arba</strong> savo naudotojo vardą, arba užregistruotą el. pašto adresą. Abiejų įvesti nereikia.';
 $string['passwordforgotteninstructions2'] = 'Jei norite iš naujo nustatyti slaptažodį, toliau pateikite savo naudotojo vardą arba el. pašto adresą. Jei jus rasime duomenų bazėje, jūsų el. pašto adresu bus išsiųstas el. laiškas su nurodymais, kaip vėl gauti prieigą.';
 $string['passwordnohelp'] = 'Nėra žinyno informacijos, kaip rasti jūsų prarastą slaptažodį. Kreipkitės į savo „Moodle“ administratorių.';
-$string['passwordpolicynomatch'] = 'Dabartinis slaptažodis nebeatitinka nustatytų reikalavimų slaptažodžiui.
+$string['passwordpolicynomatch'] = 'Dabartinis slaptažodis nebeatitinka nustatytos slaptažodžių politikos.
    {$a}';
 $string['passwordrecovery'] = 'Taip, padėkite man prisijungti';
 $string['passwordsdiffer'] = 'Šie slaptažodžiai neatitinka';
@@ -1679,7 +1682,7 @@ $string['paymentinstant'] = 'Naudokite toliau pateiktą mygtuką, kad sumokėtum
 $string['paymentpending'] = '(<small><b><u>{$a}</u></b> laukia</small>)';
 $string['paymentrequired'] = 'Už šiuos kursus reikia mokėti.';
 $string['payments'] = 'Mokėjimas';
-$string['paymentsorry'] = 'Dėkojame už jūsų mokėjimą. Deja, jūsų mokėjimas dar nebuvo visiškai apdorotas ir jūs dar neužregistruoti dalyvauti kursuose „{$a->fullname}“. Bandykite įeiti į kursus po kelių sekundžių, bet jei ir toliau turėsite problemų, apie tai įspėkite {$a->teacher} ar svetainės administratorių.';
+$string['paymentsorry'] = 'Dėkojame už mokėjimą. Kai jis bus apdorotas, galėsite įeiti į kursą {$a->fullname}. Palaukite ir bandykite dar kartą. Jei problemų kils ir toliau, kreipkitės į svetainės administratorių arba naudotoją, kurio vaidmuo yra {$a->teacher}.';
 $string['paymentthanks'] = 'Dėkojame už Jūsų mokėjimą. Jau esate įregistruoti į kursą: „{$a}“';
 $string['pendingrequests'] = 'Laukiančios užklausos';
 $string['percents'] = '{$a}%';
@@ -1727,7 +1730,7 @@ $string['preprocessingbackupfile'] = 'Iš anksto apdorojamas atsarginės kopijos
 $string['prev'] = 'Perž.';
 $string['preview'] = 'Peržiūra';
 $string['previeworchoose'] = 'Peržiūrėti arba pasirinkti temą';
-$string['previewthemename'] = 'Peržiūrėti temą \'{$a}\'';
+$string['previewthemename'] = 'Peržiūrėti temą „{$a}“';
 $string['previous'] = 'Ankstesnis';
 $string['previouslyselectedusers'] = 'Anksčiau pasirinkti naudotojai neatitinka {$a}';
 $string['previouspage'] = 'Ankstesnis puslapis';
@@ -1762,7 +1765,7 @@ $string['privacy:metadata:moodlenet_share_progress:resourceurl'] = 'URL, kurį g
 $string['privacy:metadata:moodlenet_share_progress:timecreated'] = 'Laikas, kada pasidalijimas buvo atlikta';
 $string['privacy:metadata:moodlenet_share_progress:type'] = 'Atlikto pasidalijimo tipas';
 $string['privacy:metadata:moodlenet_share_progress:userid'] = 'Naudotojas, atlikęs bendrinimą';
-$string['privacy:metadata:oauth2_refresh_token'] = 'Atnaujinti prieigos raktą, naudojamą „OAuth 2.0“ ryšiui';
+$string['privacy:metadata:oauth2_refresh_token'] = 'Atnaujinimo prieigos raktas, naudojamas „OAuth 2.0“ ryšiui';
 $string['privacy:metadata:oauth2_refresh_token:issuerid'] = 'Išdavėjo, kurį atitinka prieigos raktas, ID';
 $string['privacy:metadata:oauth2_refresh_token:scopehash'] = 'Naudotojo, kurį atitinka prieigos raktas, ID';
 $string['privacy:metadata:oauth2_refresh_token:timecreated'] = 'Laikas, kai buvo sukurtas prieigos raktas';
@@ -1821,7 +1824,7 @@ $string['registrationemail'] = 'El. pašto pranešimai';
 $string['registrationinfo'] = '<p>Šis puslapis leidžia registruoti „Moodle“ svetainę moodle.org. Registracija yra nemokama. Pagrindinis šios registracijos pranašumas yra tas, kad būsite įtraukti į mažos apimties prenumeratos sąrašą ir gausite svarbius pranešimus, pvz., saugos įspėjimus arba informaciją apie naujus „Moodle“ leidimus.</p> <p>Numatyta, kad jūsų duomenys bus konfidencialūs ir niekada nebus parduoti arba perduoti niekam kitam. Informacija gali būti renkama tik palaikymo tikslais ir siekiant padėti kurti bendrą statistinį „Moodle“ bendruomenės vaizdą. </p> <p>Galite pasirinkti leisti savo svetainės pavadinimą, šalį ir URL įtraukti į viešąjį „Moodle“ svetainių sąrašą.</p> <p>Prieš įtraukiant į sąrašą, visi registracijos duomenys tikrinami rankiniu būdu, tačiau jei jau esate įtraukti, savo registracijos informaciją (taip pat savo įrašą viešajame sąraše) galite atnaujinti bet kuriuo metu iš naujo pateikdami šią formą.</p>';
 $string['registrationinfotitle'] = 'Registracijos informacija';
 $string['registrationsend'] = 'Siųsti registracijos informaciją į moodle.org';
-$string['registrationyes'] = 'Taip, praneškite man apie naujus „Moodle“ leidimus, saugos įspėjimus ir kitas svarbias naujienas';
+$string['registrationyes'] = 'Taip, praneškite man apie naujus „Moodle“ leidimus, saugumo įspėjimus ir kitas svarbias naujienas';
 $string['reject'] = 'Atmesti';
 $string['rejectdots'] = 'Atmesti...';
 $string['relativedatesmode'] = 'Santykinių datų režimas';
@@ -1894,7 +1897,7 @@ $string['restoredaccount'] = 'Atkurta paskyra';
 $string['restoredaccountinfo'] = 'Ši paskyra importuota iš kito serverio, o slaptažodis prarastas. Jei norite naują slaptažodį nustatyti el. paštu, spustelėkite Tęsti.';
 $string['restorefinished'] = 'Atkūrimas sėkmingai baigtas';
 $string['restoreinfo'] = 'Naudokite atsarginę kopiją norėdami atkurti ankstesnę kurso versiją arba sukurti naują kursą.';
-$string['restoremnethostidmismatch'] = 'Naudotojo \'{$a}\' MNet prieglobos ID neatitinka vietinio MNet prieglobos ID.';
+$string['restoremnethostidmismatch'] = 'Naudotojo „{$a}“ MNet prieglobos ID neatitinka vietinio MNet prieglobos ID.';
 $string['restoreto'] = 'Atkurti';
 $string['restoretositeadding'] = 'Įspėjimas: ketinate atkurti svetainės pradinį puslapį, pridėdami prie jo duomenų!';
 $string['restoretositedeleting'] = 'Įspėjimas: ketinate atkurti svetainės pradinį puslapį, pirmiausia ištrindami duomenis!';
@@ -1973,7 +1976,7 @@ $string['secondstotime86400'] = '1 diena';
 $string['secretalreadyused'] = 'Slaptažodžio keitimo patvirtinimo saitas jau panaudotas, slaptažodis nebuvo pakeistas.';
 $string['secs'] = 'sek.';
 $string['section'] = 'Dalis';
-$string['sectionactionnotsupported'] = 'Sekcijos veiksmas "{$a}" čia yra nepalaikomas';
+$string['sectionactionnotsupported'] = 'Sekcijos veiksmas „{$a}“ čia yra nepalaikomas';
 $string['sectionname'] = 'Dalies pavadinimas';
 $string['sectionoutline'] = 'Dalies kontūras';
 $string['sections'] = 'Dalys';
@@ -1987,7 +1990,7 @@ $string['selectacoursesite'] = 'Pasirinkti kursą ar nuorodą';
 $string['selectagroup'] = 'Pasirinkti grupę';
 $string['selectall'] = 'Pasirinkti viską';
 $string['selectallusersonpage'] = 'Pasirinkti visus naudotojus šiame puslapyje';
-$string['selectalluserswithcount'] = 'Pasirinkti visus {$a} naudotojus';
+$string['selectalluserswithcount'] = 'Pasirinkti visus naudotojus ({$a})';
 $string['selectamodule'] = 'Pasirinkite veiklos modulį';
 $string['selectanaction'] = 'Pasirinkite veiklą';
 $string['selectanoptions'] = 'Pasirinkti parinktį';
@@ -2010,7 +2013,7 @@ Dukart spustelėkite ant veiklos ar išteklio vardo norėdami greitai jį įtrau
 $string['selectnos'] = 'Pasirinkti visus „ne“';
 $string['selectperiod'] = 'Pasirinkti laikotarpį';
 $string['selecttheme'] = 'Pasirinkti temą';
-$string['selectthemename'] = 'Pasirinkti temą \'{$a}\'';
+$string['selectthemename'] = 'Pasirinkti temą „{$a}“';
 $string['senddetails'] = 'Siųsti mano informaciją el. paštu';
 $string['sent'] = 'Išsiųsta';
 $string['separate'] = 'Atsietas';
@@ -2054,7 +2057,7 @@ $string['showdescription'] = 'Rodyti aprašymą kurso puslapyje';
 $string['showdescription_help'] = 'Jei įgalinta, aprašymas, esantis aukščiau, bus rodomas kurso puslapyje iš karto po nuoroda į veiklą ar išteklių.';
 $string['showgrades'] = 'Rodyti įvertinimų knygelę besimokantiesiems';
 $string['showgrades_help'] = 'Leisti besimokantiesiems peržiūrėti visų jų kurso įvertinimų sąrašą.';
-$string['showingacourses'] = 'Rodomi visi {$a} kursai';
+$string['showingacourses'] = 'Rodomi visi kursai ({$a})';
 $string['showingxofycourses'] = 'Rodomi kursai nuo {$a->start} iki {$a->end} iš {$a->total} kursų';
 $string['showless'] = 'Rodyti mažiau';
 $string['showlistofcourses'] = 'Rodyti kursų sąrašą';
@@ -2072,7 +2075,7 @@ $string['showtheselogs'] = 'Rodyti šiuos žurnalus';
 $string['showthishelpinlanguage'] = 'Rodyti žinyną šia kalba: {$a}';
 $string['sidepanel'] = 'Šoninis skydelis';
 $string['signoutofotherservices'] = 'Atsijungti nuo visų žiniatinklio programų';
-$string['signoutofotherservices_help'] = 'Atsijunkite nuo visų įrenginių ir sistemų, kuriose naudojamos žiniatinklio paslaugos, pvz., mobiliosios programėlės. Naršyklės sesijos išliks aktyvios.';
+$string['signoutofotherservices_help'] = 'Atsijunkite nuo visų įrenginių ir sistemų, kuriose naudojamos interneto paslaugos, pvz., mobiliosios programėlės. Naršyklės sesijos išliks aktyvios.';
 $string['since'] = 'Nuo';
 $string['sincelast'] = 'nuo paskutinio prisijungimo';
 $string['site'] = 'Svetainė';
@@ -2224,11 +2227,11 @@ $string['textellipsis'] = '{$a}...';
 $string['textformat'] = 'Paprastojo teksto formatas';
 $string['thanks'] = 'Ačiū';
 $string['theme'] = 'Apipavidalinimas';
-$string['themepreviewdescription'] = '{$a} temos aprašymas';
+$string['themepreviewdescription'] = 'Temos „{$a}“ aprašymas';
 $string['themepreviewimage'] = '{$a} peržiūros paveikslėlis';
 $string['themes'] = 'Apipavidalinimai';
 $string['themesaved'] = 'Įrašyta nauja tema';
-$string['therearecourses'] = 'Čia yra {$a} paskaitų';
+$string['therearecourses'] = 'Kursų: {$a}';
 $string['thereareno'] = 'Nėra {$a} šiuose kursuose';
 $string['thiscategory'] = 'Ši kategorija';
 $string['thiscategorycontains'] = 'Ši kategorija apima';
@@ -2276,7 +2279,7 @@ $string['toeveryone'] = 'visiems';
 $string['toggleemojipicker'] = 'Perjungti jaustukų rinkiklį';
 $string['togglesearch'] = 'Perjungti paieškos įvestį';
 $string['toomanybounces'] = 'Šiuo el. pašto adresu nepristatyta per daug laiškų. Norėdami tęsti, <b>turite</b> jį pakeisti.';
-$string['toomanytags'] = 'Ši paieška apima per daug žymų; kai kurios bus ignoruojamos.';
+$string['toomanytags'] = 'Ši paieška apima per daug žymių; kai kurios bus ignoruojamos.';
 $string['toomanytoshow'] = 'Yra per daug naudotojų, kad būtų galima parodyti.';
 $string['toomanyusersmatchsearch'] = 'Per daug naudotojų ({$a->count}) atitinka {$a->search}';
 $string['toomanyuserstoshow'] = 'Per daug naudotojų ({$a}), kad būtų galima parodyti';

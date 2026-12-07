@@ -33,4 +33,4 @@ $string['pluginname_link'] = 'question/type/calculatedmulti';
 $string['pluginnameadding'] = 'Engadindo unha pregunta calculada de escolla múltiple';
 $string['pluginnameediting'] = 'Editando unha pregunta calculada de escolla múltiple';
 $string['pluginnamesummary'] = 'As preguntas calculadas de opción múltiple parécense ás preguntas de opción múltiple nas que se poden incluír resultados numéricos de fórmula a partir de valores numéricos que son escollidos aleatoriamente dun conxunto cando se presente a proba.';
-$string['privacy:metadata'] = 'O engadido de opción múltiple calculada non almacena ningún dato persoal.';
+$string['privacy:metadata'] = 'O complemento de opción múltiple calculada non almacena ningún dato persoal.';
